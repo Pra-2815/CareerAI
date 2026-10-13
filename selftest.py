@@ -24,7 +24,7 @@ def check(name, fn):
 
 
 def t_imports():
-    import numpy, pandas, sklearn, pdfplumber, docx  # noqa
+    import numpy, pandas, sklearn, pdfplumber, docx, reportlab  # noqa
     try:
         import streamlit
         return f"streamlit {streamlit.__version__}"
@@ -144,7 +144,49 @@ def t_skill_gap_table():
         f"All statuses in full table: {sorted({r['Status'] for r in rows_all})}"
     )
 
-    return f"{len(rows)} rows; statuses={statuses}"
+    # 6) priorities must NOT all be the same value (rank-based variety check)
+    rows_many = skill_gap_table(career, svec, kg, explicit_skills=True, n_rows=200)
+    pri_vals = {r["Priority"] for r in rows_many}
+    assert len(pri_vals) > 1, (
+        f"Priority values are all identical: {pri_vals}. "
+        "Rank-based assignment should produce High, Medium, AND Low."
+    )
+    assert pri_vals == {"High", "Medium", "Low"}, (
+        f"Expected all three priority bands; got {pri_vals}"
+    )
+
+    # 7) near-duplicate removal: 'Amazon Elastic Compute Cloud EC2' when 'AWS' is listed
+    from services_gap import _is_near_duplicate
+    specific_pairs = [
+        ("Amazon Elastic Compute Cloud EC2", "AWS"),
+        ("Amazon Simple Storage Service S3", "AWS"),
+    ]
+    for a, b in specific_pairs:
+        assert _is_near_duplicate(a, [b]) or _is_near_duplicate(b, [a]), (
+            f"Expected near-duplicate between '{a}' and '{b}'"
+        )
+    # And verify distinct Amazon services are NOT considered duplicates of each other
+    distinct_pairs = [
+        ("Amazon DynamoDB", "AWS"),
+        ("Amazon Redshift", "AWS"),
+        ("MySQL", "SQL"),
+        ("PostgreSQL", "SQL"),
+    ]
+    for a, b in distinct_pairs:
+        assert not _is_near_duplicate(a, [b]), (
+            f"'{a}' should NOT be a near-duplicate of '{b}'"
+        )
+
+    # 8) default n_rows is 12
+    rows_default = skill_gap_table(career, svec, kg)
+    assert len(rows_default) <= 12, f"Default should return <=12 rows, got {len(rows_default)}"
+
+    # 9) Recommended action must not be identical for all rows (type-specific check)
+    rows_ex12 = skill_gap_table(career, svec, kg, explicit_skills=True, n_rows=12)
+    actions = [r["Recommended action"] for r in rows_ex12]
+    assert len(set(actions)) > 1, "All recommended actions are identical; type-specific logic not working"
+
+    return f"{len(rows)} rows; statuses={statuses}; priorities={pri_vals}"
 
 
 def t_learning_roadmap():
@@ -178,11 +220,74 @@ def t_learning_roadmap():
     return f"5 phases validated at 3 different hours-per-week settings"
 
 
+def t_pdf_report():
+    from kg import get_kg
+    from recommender import rank_careers
+    from services_gap import skill_gap_table, learning_roadmap
+    import rag, llm
+    from report_pdf import build_pdf
+
+    kg = get_kg()
+    skills = ["Python", "SQL", "Git"]
+    resolved = kg.resolve_skills(skills)
+    svec = kg.student_vector(resolved)
+    ranked_all = rank_careers(svec, top_k=None, w_demand=0.25)
+    cards = []
+    for rec in ranked_all[:3]:
+        career = rec["career"]
+        matched = kg.matched_entities(career, svec)
+        gap = kg.skill_gap(career, svec, n=8)
+        evidence, idx = rag.retrieve_for_career(
+            career, [m["name"] for m in matched if m["type"] == "tech"],
+            [g["name"] for g in gap], top_k=3, backend="tfidf",
+        )
+        info = {
+            "description": kg.occ_info[career]["description"],
+            "knowledge": kg.top_knowledge(career, 4),
+            "skills": kg.top_skills(career, 4),
+        }
+        scores = {
+            "match": rec["match_score"],
+            "content": rec["content_score"],
+            "graph": rec["graph_score"],
+            "demand": rec["india_demand"],
+        }
+        text, src = llm.generate_explanation(
+            {"name": "Student", "skills": skills}, career, info, evidence,
+            matched, gap, scores, provider="offline",
+        )
+        gt = skill_gap_table(career, svec, kg, explicit_skills=True)
+        rm = learning_roadmap(career, gt, 10)
+        cards.append({
+            "rec": rec, "matched": matched, "gap": gap, "evidence": evidence,
+            "info": info, "explanation": text, "source": src, "gap_table": gt, "roadmap": rm,
+        })
+
+    res = {
+        "profile": {"name": "Test Student", "gpa": 8.5, "experience_years": 1},
+        "skills": skills,
+        "cards": cards,
+        "all": ranked_all,
+        "w_demand": 0.25,
+        "hours_per_week": 10,
+        "rag_label": idx.label,
+        "rag_note": idx.note,
+    }
+
+    pdf_bytes = build_pdf(res)
+    assert isinstance(pdf_bytes, bytes), f"Expected bytes, got {type(pdf_bytes)}"
+    assert pdf_bytes.startswith(b"%PDF"), "Generated PDF does not start with %PDF header"
+    assert len(pdf_bytes) > 1000, f"Generated PDF unexpectedly small: {len(pdf_bytes)} bytes"
+
+    return f"valid PDF generated ({len(pdf_bytes):,} bytes, starts with %PDF)"
+
+
 print("CareerAI self-test\n" + "-" * 40)
 for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("Skill normalisation", t_resolve),
              ("Career ranking", t_rank), ("RAG retrieval", t_rag), ("Resume parsing", t_resume),
              ("Offline explanation", t_llm_offline), ("LLM connectivity (optional)", t_llm_online),
-             ("Skill-gap table", t_skill_gap_table), ("Learning roadmap", t_learning_roadmap)]:
+             ("Skill-gap table", t_skill_gap_table), ("Learning roadmap", t_learning_roadmap),
+             ("PDF report generation", t_pdf_report)]:
     check(n, f)
 print("-" * 40)
 print("ALL CHECKS PASSED - you are ready to run:  python -m streamlit run app.py" if all(results)

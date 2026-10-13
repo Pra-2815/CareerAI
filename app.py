@@ -21,6 +21,7 @@ try:
     from recommender import rank_careers
     from resume_parser import extract_text, parse_resume
     from services_gap import skill_gap_table, learning_roadmap
+    from report_pdf import build_pdf
 except Exception as _e:                                    # pragma: no cover
     st.error(f"Could not load the project modules: {_e}\n\nRun the app from inside the CareerAI "
              f"folder after `pip install -r requirements.txt`.")
@@ -389,8 +390,9 @@ with tab_main:
                                 "India demand %": round(a["india_demand"] * 100, 1)} for a in res["all"]])
             st.dataframe(df)
 
-        st.download_button("📄 Download report", data=build_report(res),
-                           file_name="career_report.txt", mime="text/plain")
+        st.download_button("📄 Download PDF report", data=build_pdf(res),
+                           file_name=f"{res['profile'].get('name', 'career')}_report.pdf",
+                           mime="application/pdf")
 
 with tab_about:
     st.markdown("""

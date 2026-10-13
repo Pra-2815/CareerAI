@@ -12,16 +12,16 @@ Public API:
         practice_tasks | portfolio_task | milestone
 
 Status vocabulary:
-  "Possessed"                 - student already has this skill (score >= 1.0)
-  "Needs improvement"         - student has partial/concept credit (0 < score < 1.0)
-  "Missing"                   - student explicitly entered a skills list and it is absent
-  "Unknown - needs verification" - resume-based input and skill is not mentioned
-                                   (we cannot confirm absence from resume text alone)
+  "Possessed"                    - student already has this skill (score >= 1.0)
+  "Needs improvement"            - student has partial/concept credit (0 < score < 1.0)
+  "Missing"                      - student explicitly entered a skills list and it is absent
+  "Unknown - needs verification" - resume-based input; skill not found in resume text
+                                   (cannot confirm absence from a resume scan alone)
 
-Priority:
-  High    - In-Demand OR Hot flag in O*NET, or O*NET importance >= 4.0
-  Medium  - In-Demand/Hot not set, importance 2.5-3.9
-  Low     - importance < 2.5 and no market flags
+Priority (rank-based, not threshold-based):
+  High    - top 5 by KG composite weight for this career (includes Hot/In-Demand boost)
+  Medium  - ranks 6-12 by KG composite weight
+  Low     - rest
 """
 
 from __future__ import annotations
@@ -35,9 +35,12 @@ if TYPE_CHECKING:
 _PARTIAL_LO = 0.01   # above this counts as "Needs improvement"
 _PARTIAL_HI = 1.0    # at or above this counts as "Possessed"
 
-# O*NET importance thresholds for priority assignment
-_PRIORITY_HIGH_IMP = 4.0
-_PRIORITY_MED_LO = 2.5
+# Rank-based priority bands (applied per career after sorting by composite weight)
+_HIGH_BAND = 5    # top-N entities -> High
+_MED_BAND  = 12   # next-N (up to rank 12 total) -> Medium; rest -> Low
+
+# Max rows shown in UI by default
+_DEFAULT_ROWS = 12
 
 # Minimum hours-per-week scale reference
 _BASE_HOURS = 10     # 10 h/w -> base plan length
@@ -46,6 +49,46 @@ _PHASE_WEEKS_BASE = 2    # base weeks per phase at _BASE_HOURS
 UNKNOWN_STATUS = "Unknown - needs verification"
 MISSING_STATUS = "Missing"
 
+# ---------------------------------------------------------------------------
+# Tech-type classifier (maps O*NET software category -> skill archetype)
+# ---------------------------------------------------------------------------
+# archetypes: language | cloud | library | database | security | tool | devops | other
+
+_CATEGORY_ARCHETYPE = {
+    "Object or component oriented development software":  "language",
+    "Development environment software":                   "language",
+    "Compiler and decompiler software":                   "language",
+    "Interpreter software":                               "language",
+    "Analytical or scientific software":                  "library",
+    "Data base user interface and query software":        "database",
+    "Data base management system software":               "database",
+    "Object oriented data base management software":      "database",
+    "Business intelligence and data analysis software":   "library",
+    "Categorization or classification software":          "library",
+    "Clustering software":                                "library",
+    "Cloud-based data access and sharing software":       "cloud",
+    "Cloud-based management software":                    "cloud",
+    "Cloud-based protection or security software":        "cloud",
+    "Cloud-based storage software":                       "cloud",
+    "Application server software":                        "devops",
+    "Configuration management software":                  "devops",
+    "Operating environment software":                     "devops",
+    "Communications server software":                     "devops",
+    "Network monitoring software":                        "security",
+    "Intrusion detection software":                       "security",
+    "Authentication server software":                     "security",
+    "Network security or virtual private network VPN management software": "security",
+}
+
+# Name-based heuristics for archetypes when category lookup misses
+_CLOUD_KEYWORDS  = {"aws", "azure", "gcp", "cloud", "ec2", "s3", "lambda", "heroku", "vercel"}
+_DB_KEYWORDS     = {"sql", "mysql", "postgres", "mongodb", "redis", "oracle", "cassandra",
+                    "snowflake", "teradata", "bigquery", "database", "db"}
+_DEVOPS_KEYWORDS = {"docker", "kubernetes", "jenkins", "terraform", "ansible", "k8s",
+                    "ci", "cd", "git", "github", "gitlab", "linux", "bash", "shell"}
+_SEC_KEYWORDS    = {"kali", "metasploit", "wireshark", "splunk", "nessus", "snort",
+                    "firewall", "burp", "tcpdump", "nmap"}
+
 
 # ---------------------------------------------------------------------------
 # helpers
@@ -53,8 +96,7 @@ MISSING_STATUS = "Missing"
 
 def _tech_flags(career: str, name: str, kg: "KnowledgeGraph"):
     """Return (hot, in_demand) booleans for a tech, or (False, False) if not found."""
-    tech_dict = kg.tech.get(career, {})
-    flags = tech_dict.get(name)
+    flags = kg.tech.get(career, {}).get(name)
     if flags is None:
         return False, False
     return bool(flags[0]), bool(flags[1])
@@ -71,44 +113,143 @@ def _skill_importance(career: str, name: str, kg: "KnowledgeGraph") -> float:
     return 0.0
 
 
-def _priority(career: str, entity_type: str, name: str, kg: "KnowledgeGraph") -> str:
-    """Assign High/Medium/Low priority from market flags and O*NET importance."""
-    if entity_type == "tech":
-        hot, ind = _tech_flags(career, name, kg)
-        if hot or ind:
-            return "High"
-        key = f"tech:{name}"
-        idf = kg.idf.get(key, 1.0)
-        if idf >= 1.5:
-            return "Medium"
-        return "Low"
-    else:
-        imp = _skill_importance(career, name, kg)
-        if imp >= _PRIORITY_HIGH_IMP:
-            return "High"
-        if imp >= _PRIORITY_MED_LO:
-            return "Medium"
-        return "Low"
+def _tech_archetype(name: str, kg: "KnowledgeGraph") -> str:
+    """Classify a tech name into an archetype for targeted action advice."""
+    cat = kg.tech_category.get(name, "")
+    archetype = _CATEGORY_ARCHETYPE.get(cat)
+    if archetype:
+        return archetype
+    # Fall back to keyword heuristics on the lowercased name
+    low = name.lower()
+    if any(k in low for k in _CLOUD_KEYWORDS):
+        return "cloud"
+    if any(k in low for k in _DB_KEYWORDS):
+        return "database"
+    if any(k in low for k in _DEVOPS_KEYWORDS):
+        return "devops"
+    if any(k in low for k in _SEC_KEYWORDS):
+        return "security"
+    return "tool"
 
 
-def _recommended_action(status: str, name: str, entity_type: str, priority: str) -> str:
-    """Short, actionable suggestion based on status + type."""
+def _recommended_action(status: str, name: str, entity_type: str,
+                        priority: str, kg: "KnowledgeGraph" = None) -> str:
+    """Skill-type-specific, actionable recommendation."""
     if status == "Possessed":
-        return f"Deepen expertise - work on advanced {name} projects for your portfolio."
+        return f"Deepen expertise — contribute to a real-world {name} project or write a technical blog post."
+
     if status == "Needs improvement":
         if entity_type == "tech":
-            return f"Practise {name} through hands-on mini-projects; aim for at least one portfolio item."
-        return f"Review {name} concepts; apply them in your project work."
-    if status == MISSING_STATUS:
+            arch = _tech_archetype(name, kg) if kg else "tool"
+            if arch == "language":
+                return f"Build a small end-to-end project in {name} and publish it on GitHub."
+            if arch == "library":
+                return f"Work through the official {name} tutorial, then reproduce the results on your own dataset."
+            if arch == "database":
+                return f"Practise writing and optimising queries in {name}; try the free {name} sandbox or Docker image."
+            if arch == "cloud":
+                return f"Use the {name} free tier to deploy a mini-project; follow the official Getting Started guide."
+            if arch in ("devops", "security"):
+                return f"Set up a local {name} lab environment and follow a structured hands-on guide."
+        return f"Review {name} concepts and apply them in at least one project submission."
+
+    # Missing or Unknown: action depends on entity_type, archetype, and priority
+    if entity_type == "tech":
+        arch = _tech_archetype(name, kg) if kg else "tool"
+        urgency = "this week" if priority == "High" else ("within 4 weeks" if priority == "Medium" else "when ready")
+        if arch == "language":
+            return f"Start a {name} beginner course ({urgency}); build and commit a small project to demonstrate it."
+        if arch == "library":
+            return f"Complete the {name} getting-started tutorial ({urgency}), then reproduce the examples on your own data."
+        if arch == "database":
+            return f"Practice {name} queries on a sample dataset ({urgency}); use the free Docker or cloud sandbox."
+        if arch == "cloud":
+            return f"Sign up for the {name} free tier and complete the official hands-on lab ({urgency})."
+        if arch == "devops":
+            return f"Follow a {name} tutorial and set it up in a personal project pipeline ({urgency})."
+        if arch == "security":
+            return f"Try {name} in a legal CTF/lab environment such as TryHackMe or HackTheBox ({urgency})."
+        return f"Take a structured {name} course or tutorial ({urgency})."
+    else:
+        # skill / knowledge node
         if priority == "High":
-            return f"High priority - start a structured {name} course this week."
+            return f"Study and practise {name} actively — it is core to this career path."
         if priority == "Medium":
-            return f"Take an introductory {name} course within the next month."
-        return "Add to your long-term learning queue."
-    # Unknown - needs verification
-    if priority == "High":
-        return f"Verify whether you have {name} experience; if not, begin a structured course soon."
-    return f"Self-assess your {name} proficiency; add it explicitly to your skills if you have it."
+            return f"Review {name} fundamentals and apply them in project work."
+        return f"Include {name} in your long-term development plan."
+
+
+# ---------------------------------------------------------------------------
+# Near-duplicate filter
+# ---------------------------------------------------------------------------
+
+# Vendor-alias expansions: short brand name -> extra tokens to add when computing near-dup overlap.
+# This lets "AWS" subsume "Amazon Elastic Compute Cloud EC2" (both get the "amazon" token)
+# while still keeping "Amazon DynamoDB" as a distinct service.
+_VENDOR_ALIAS_TOKENS: dict[str, set] = {
+    "aws":   {"amazon", "aws"},
+    "gcp":   {"google", "cloud"},
+    "azure": {"microsoft", "azure"},
+}
+
+# Long Amazon-service names that are SPECIFIC enough to keep alongside "AWS"
+# (adding a service here means it will NOT be filtered as an AWS near-dup)
+_AMAZON_KEEP = {
+    "amazon dynamodb", "amazon redshift", "amazon sagemaker",
+    "amazon web services aws sagemaker",   # distinct ML-platform entry
+}
+
+
+def _token_set(name: str) -> set:
+    """Lowercased word tokens, dropping pure-acronym suffixes (EC2, S3, GIS, SVN…)."""
+    tokens = set(name.lower().split())
+    # drop 2-3-char ALL-CAPS-in-original tokens that are just ID suffixes
+    cleaned = {t for t in tokens if not (len(t) <= 3 and t.isalpha())}
+    # expand vendor aliases
+    extras: set = set()
+    for alias, expansion in _VENDOR_ALIAS_TOKENS.items():
+        if alias in cleaned or alias in tokens:
+            extras |= expansion
+    cleaned |= extras
+    return cleaned
+
+
+def _is_near_duplicate(name: str, accepted: list) -> bool:
+    """Return True if `name` is subsumed by any already-accepted name.
+
+    Criteria (any):
+      1. Token-set subset: one set is a proper subset of the other.
+      2. Jaccard similarity of token sets >= 0.65.
+      3. Vendor-prefix rule: name starts with a known long vendor prefix (e.g. 'Amazon ')
+         and the short alias ('AWS') is in accepted — UNLESS the name is in _AMAZON_KEEP.
+    """
+    low = name.lower()
+
+    # Vendor-prefix rule (fast path) -----------------------------------------
+    if low.startswith("amazon ") and low not in _AMAZON_KEEP:
+        if any(a.lower() in ("aws", "amazon web services") for a in accepted):
+            return True
+    if low.startswith("google cloud ") or low.startswith("google looker"):
+        if any(a.lower() in ("gcp", "google cloud") for a in accepted):
+            return True
+    if low.startswith("microsoft ") and not low.startswith("microsoft sql"):
+        if any(a.lower() in ("azure", "microsoft azure") for a in accepted):
+            return True
+
+    # Token-overlap rule -------------------------------------------------------
+    toks = _token_set(name)
+    for acc in accepted:
+        atoks = _token_set(acc)
+        if not toks or not atoks:
+            continue
+        if toks <= atoks or atoks <= toks:
+            return True
+        inter = len(toks & atoks)
+        union = len(toks | atoks)
+        if union > 0 and inter / union >= 0.65:
+            return True
+    return False
+
 
 
 # ---------------------------------------------------------------------------
@@ -121,7 +262,7 @@ def skill_gap_table(
     kg: "KnowledgeGraph",
     *,
     explicit_skills: bool = False,
-    n_rows: int = 20,
+    n_rows: int = _DEFAULT_ROWS,
 ) -> list:
     """
     Build the skill-gap table for one career.
@@ -133,13 +274,13 @@ def skill_gap_table(
     kg              : KnowledgeGraph instance
     explicit_skills : True  -> student supplied an explicit skills list (multiselect / manual)
                       False -> input came from resume text scanning (default)
-                      When False, absence of a skill -> "Unknown - needs verification"
-                      When True,  absence of a skill -> "Missing"
-    n_rows          : max number of rows returned (sorted by priority then name)
+                      When False, absence of a skill -> UNKNOWN_STATUS
+                      When True,  absence of a skill -> MISSING_STATUS
+    n_rows          : max rows returned (default 12)
 
     Returns
     -------
-    list of dicts, each with keys:
+    list of dicts with keys:
         Skill | Type | Status | Priority | Recommended action
     """
     if career not in kg.occ_info:
@@ -147,16 +288,31 @@ def skill_gap_table(
 
     career_prof = kg.career_profile(career)   # entity_key -> weight; trivial already filtered
 
-    priority_order = {"High": 0, "Medium": 1, "Low": 2}
+    # ---- Step 1: sort all entities by KG composite weight desc ----------------
+    sorted_ents = sorted(career_prof.items(), key=lambda kv: -kv[1])
+
+    # ---- Step 2: assign rank-based priority -----------------------------------
+    #  Rank is determined over the full profile so the bands are consistent
+    #  regardless of how many rows we ultimately show.
+    rank_priority: dict[str, str] = {}
+    for rank, (key, _) in enumerate(sorted_ents, start=1):
+        if rank <= _HIGH_BAND:
+            rank_priority[key] = "High"
+        elif rank <= _MED_BAND:
+            rank_priority[key] = "Medium"
+        else:
+            rank_priority[key] = "Low"
+
+    # ---- Step 3: build rows (pre-dedup) --------------------------------------
     status_order = {MISSING_STATUS: 0, UNKNOWN_STATUS: 1,
                     "Needs improvement": 2, "Possessed": 3}
+    priority_order = {"High": 0, "Medium": 1, "Low": 2}
 
-    rows = []
-    for key, weight in career_prof.items():
+    raw_rows = []
+    for key, weight in sorted_ents:
         entity_type, name = kg.split_key(key)
         credit = student_vec.get(key, 0.0)
 
-        # determine Status
         if credit >= _PARTIAL_HI:
             status = "Possessed"
         elif credit > _PARTIAL_LO:
@@ -166,10 +322,10 @@ def skill_gap_table(
         else:
             status = UNKNOWN_STATUS
 
-        pri = _priority(career, entity_type, name, kg)
-        action = _recommended_action(status, name, entity_type, pri)
+        pri = rank_priority[key]
+        action = _recommended_action(status, name, entity_type, pri, kg)
 
-        rows.append({
+        raw_rows.append({
             "Skill": name,
             "Type": entity_type,
             "Status": status,
@@ -178,18 +334,28 @@ def skill_gap_table(
             "_weight": weight,
         })
 
-    # Sort: non-Possessed first, then by priority, then by weight desc
-    rows.sort(key=lambda r: (
+    # ---- Step 4: sort for display (gap first, then High->Low, then weight) ---
+    raw_rows.sort(key=lambda r: (
         status_order[r["Status"]],
         priority_order[r["Priority"]],
         -r["_weight"],
         r["Skill"],
     ))
 
-    for r in rows:
+    # ---- Step 5: deduplicate near-duplicates ---------------------------------
+    accepted_names: list = []
+    deduped: list = []
+    for r in raw_rows:
+        if _is_near_duplicate(r["Skill"], accepted_names):
+            continue
+        accepted_names.append(r["Skill"])
+        deduped.append(r)
+
+    # ---- Step 6: strip internal key and cap ----------------------------------
+    for r in deduped:
         r.pop("_weight", None)
 
-    return rows[:n_rows]
+    return deduped[:n_rows]
 
 
 # ---------------------------------------------------------------------------
