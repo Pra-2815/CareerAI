@@ -20,6 +20,7 @@ try:
     from kg import get_kg
     from recommender import rank_careers
     from resume_parser import extract_text, parse_resume
+    from services_gap import skill_gap_table, learning_roadmap
 except Exception as _e:                                    # pragma: no cover
     st.error(f"Could not load the project modules: {_e}\n\nRun the app from inside the CareerAI "
              f"folder after `pip install -r requirements.txt`.")
@@ -96,6 +97,9 @@ with st.sidebar:
     w_demand = st.slider("India demand weight", 0.0, 0.5, 0.25, 0.05,
                          help="How strongly the India job-market demand prior influences the ranking "
                               "(the 'India re-weighting' of this project). 0 = skills only.")
+    hours_per_week = st.slider("Study hours per week", 5, 30, 10, 5,
+                               help="Used to scale the learning roadmap phase length. "
+                                    "10 h/w ≈ 2 weeks per phase; 5 h/w ≈ 4 weeks per phase.")
     backend = "tfidf"
     if rag.minilm_available():
         if st.checkbox("Use MiniLM embeddings for RAG", value=False,
@@ -115,7 +119,7 @@ def split_custom(text: str):
     return [t.strip() for t in str(text).replace("\n", ",").split(",") if t.strip()]
 
 
-def run_recommendation(profile: dict, skills: list):
+def run_recommendation(profile: dict, skills: list, explicit_skills: bool = False):
     """Compute everything for the top-3 careers and return a plain dict (stored in session_state)."""
     resolved = KG.resolve_skills(skills)
     svec = KG.student_vector(resolved)
@@ -139,11 +143,15 @@ def run_recommendation(profile: dict, skills: list):
                                                 scores, provider=provider, api_key=api_key)
         dot = KG.subgraph_dot(profile.get("name", "You") or "You",
                               [m for m in matched if m["type"] == "tech"], career, gap)
+        gap_table = skill_gap_table(career, svec, KG, explicit_skills=explicit_skills)
+        roadmap = learning_roadmap(career, gap_table, hours_per_week)
         cards.append({"rec": rec, "matched": matched, "gap": gap, "evidence": evidence, "info": info,
                       "explanation": text, "source": source, "dot": dot,
-                      "core": KG.core_stack(career, 15)})
+                      "core": KG.core_stack(career, 15),
+                      "gap_table": gap_table, "roadmap": roadmap})
     return {"profile": profile, "skills": skills, "resolved": resolved, "cards": cards,
-            "all": ranked_all, "w_demand": w_demand, "rag_label": idx.label, "rag_note": idx.note}
+            "all": ranked_all, "w_demand": w_demand, "hours_per_week": hours_per_week,
+            "rag_label": idx.label, "rag_note": idx.note}
 
 
 def build_report(res: dict) -> str:
@@ -234,9 +242,11 @@ with tab_main:
         st.caption("Add at least one skill that the knowledge graph recognises to continue.")
 
     if go and n_recognised > 0:
+        # explicit_skills = True when user used the manual entry or explicitly picked from multiselect
+        _explicit = (mode.startswith("✍️") or (mode.startswith("📁") and skills))
         try:
             with st.spinner("Ranking careers, retrieving job-market evidence, writing explanations…"):
-                st.session_state["results"] = run_recommendation(profile, skills)
+                st.session_state["results"] = run_recommendation(profile, skills, explicit_skills=_explicit)
         except Exception as e:                                         # never show a traceback in a demo
             st.session_state.pop("results", None)
             st.error(f"Something went wrong while computing the recommendation: {type(e).__name__}: {e}")
@@ -296,6 +306,57 @@ with tab_main:
                     st.graphviz_chart(c["dot"])
                 except Exception:
                     st.caption("Graph view unavailable in this environment.")
+
+                # ---- Skill-gap table ----------------------------------------
+                st.markdown("**📋 Skill-gap analysis**")
+                if c.get("gap_table"):
+                    import pandas as _pd
+                    _df_gap = _pd.DataFrame([
+                        {k: v for k, v in row.items() if k != "Type"}
+                        for row in c["gap_table"]
+                    ])
+                    # Colour-code Status column with a styler
+                    _status_colors = {
+                        "Possessed": "background-color:#e6f4ea;color:#1e7e34",
+                        "Needs improvement": "background-color:#fff3e0;color:#b45309",
+                        "Missing": "background-color:#fce8e6;color:#c0392b",
+                        "Unknown - needs verification": "background-color:#f3f4f6;color:#4b5563",
+                    }
+                    def _style_status(val):
+                        return _status_colors.get(val, "")
+                    st.dataframe(
+                        _df_gap.style.applymap(_style_status, subset=["Status"]),
+                        use_container_width=True, hide_index=True
+                    )
+                    if not res.get("explicit_skills"):
+                        st.caption(
+                            "ℹ️ *Status 'Unknown – needs verification' means the skill was not found in your "
+                            "resume text — it does not prove you lack it. Use the manual entry mode or add the "
+                            "skill to the multiselect to get a definitive 'Missing' or 'Possessed' label.*"
+                        )
+                else:
+                    st.caption("Skill-gap table unavailable.")
+
+                # ---- Learning roadmap ---------------------------------------
+                st.markdown(f"**🗺️ Learning roadmap — {esc(r['career'])}** "
+                            f"({res.get('hours_per_week', 10)} h/week)")
+                if c.get("roadmap"):
+                    for phase in c["roadmap"]:
+                        with st.expander(
+                            f"Phase {phase['phase']}: {phase['label']} — {phase['goal']}",
+                            expanded=(phase["phase"] == 1),
+                        ):
+                            st.markdown(f"**🎯 Goal:** {phase['goal']}")
+                            st.markdown("**🛠️ Core skills this phase:** " +
+                                        ", ".join(f"`{s}`" for s in phase["core_skills"]))
+                            st.markdown(f"**💻 Project:** {phase['project']}")
+                            st.markdown("**📝 Practice tasks:**")
+                            for task in phase["practice_tasks"]:
+                                st.markdown(f"  - {task}")
+                            st.markdown(f"**🗂️ Portfolio task:** {phase['portfolio_task']}")
+                            st.markdown(f"**✅ Milestone:** _{phase['milestone']}_")
+                else:
+                    st.caption("Roadmap unavailable.")
 
                 st.markdown("**📰 Job-market evidence retrieved (RAG)**")
                 if c["evidence"]:

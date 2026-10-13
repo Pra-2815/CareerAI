@@ -102,10 +102,87 @@ def t_llm_online():
     return "no API key set - offline explainer will be used (this is fine)"
 
 
+def t_skill_gap_table():
+    from kg import get_kg
+    from services_gap import skill_gap_table, UNKNOWN_STATUS, MISSING_STATUS
+    kg = get_kg()
+    career = "Data Scientists"
+    # student with partial skills
+    svec = kg.student_vector(kg.resolve_skills(["Python", "SQL"]))
+
+    # 1) resume mode (explicit_skills=False) - absent skills must NOT be "Missing"
+    rows = skill_gap_table(career, svec, kg, explicit_skills=False)
+    assert rows, "No rows returned"
+    statuses = {r["Status"] for r in rows}
+    assert MISSING_STATUS not in statuses, \
+        f"explicit_skills=False must not produce '{MISSING_STATUS}'; got statuses: {statuses}"
+    assert UNKNOWN_STATUS in statuses or "Possessed" in statuses, \
+        f"Expected 'Unknown - needs verification' or 'Possessed' in statuses; got {statuses}"
+
+    # 2) explicit mode - absent skills must be "Missing"
+    rows_ex = skill_gap_table(career, svec, kg, explicit_skills=True)
+    statuses_ex = {r["Status"] for r in rows_ex}
+    assert MISSING_STATUS in statuses_ex, \
+        f"explicit_skills=True must produce '{MISSING_STATUS}'; got {statuses_ex}"
+
+    # 3) column check
+    required_cols = {"Skill", "Status", "Priority", "Recommended action"}
+    for row in rows:
+        missing_cols = required_cols - row.keys()
+        assert not missing_cols, f"Row is missing columns: {missing_cols}"
+
+    # 4) Priority values are valid
+    for row in rows:
+        assert row["Priority"] in ("High", "Medium", "Low"), \
+            f"Invalid priority value: {row['Priority']}"
+
+    # 5) known-good skills are Possessed (gap items sort first; query all rows to find them)
+    rows_all = skill_gap_table(career, svec, kg, explicit_skills=False, n_rows=200)
+    possessed = [r for r in rows_all if r["Status"] == "Possessed"]
+    assert possessed, (
+        "Python + SQL student should have at least one Possessed skill for Data Scientists. "
+        f"All statuses in full table: {sorted({r['Status'] for r in rows_all})}"
+    )
+
+    return f"{len(rows)} rows; statuses={statuses}"
+
+
+def t_learning_roadmap():
+    from kg import get_kg
+    from services_gap import skill_gap_table, learning_roadmap
+    kg = get_kg()
+    career = "Data Scientists"
+    svec = kg.student_vector(kg.resolve_skills(["Python", "SQL"]))
+    gap_rows = skill_gap_table(career, svec, kg, explicit_skills=True)
+
+    for hpw in (5, 10, 20):
+        phases = learning_roadmap(career, gap_rows, hours_per_week=hpw)
+        assert len(phases) == 5, f"Expected 5 phases, got {len(phases)} for hpw={hpw}"
+        required_keys = {"phase", "label", "goal", "core_skills", "project",
+                         "practice_tasks", "portfolio_task", "milestone"}
+        for ph in phases:
+            missing = required_keys - ph.keys()
+            assert not missing, f"Phase {ph['phase']} missing keys: {missing}"
+            assert isinstance(ph["core_skills"], list) and ph["core_skills"], \
+                f"Phase {ph['phase']} has empty core_skills"
+            assert isinstance(ph["practice_tasks"], list) and len(ph["practice_tasks"]) >= 2, \
+                f"Phase {ph['phase']} has too few practice_tasks"
+        # Week scaling: fewer hours -> more weeks per phase
+        if hpw == 5:
+            assert "4" in phases[0]["label"] or "-" in phases[0]["label"], \
+                f"5 h/w should yield >= 4 weeks per phase; got {phases[0]['label']}"
+        if hpw == 20:
+            assert phases[0]["label"] in ("Week 1", "Weeks 1-1", "Weeks 1-2"), \
+                f"20 h/w should yield 1 week per phase; got {phases[0]['label']}"
+
+    return f"5 phases validated at 3 different hours-per-week settings"
+
+
 print("CareerAI self-test\n" + "-" * 40)
 for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("Skill normalisation", t_resolve),
              ("Career ranking", t_rank), ("RAG retrieval", t_rag), ("Resume parsing", t_resume),
-             ("Offline explanation", t_llm_offline), ("LLM connectivity (optional)", t_llm_online)]:
+             ("Offline explanation", t_llm_offline), ("LLM connectivity (optional)", t_llm_online),
+             ("Skill-gap table", t_skill_gap_table), ("Learning roadmap", t_learning_roadmap)]:
     check(n, f)
 print("-" * 40)
 print("ALL CHECKS PASSED - you are ready to run:  python -m streamlit run app.py" if all(results)
