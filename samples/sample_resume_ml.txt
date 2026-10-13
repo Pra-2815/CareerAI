@@ -1,0 +1,20 @@
+AARAV SHARMA
+aarav.sharma@example.com | +91 90000 00000 | Hyderabad, India
+
+EDUCATION
+B.Tech in Information Technology, 2027 - CGPA: 8.6
+
+TECHNICAL SKILLS
+Programming Languages: Python, C, SQL
+Machine Learning: scikit-learn, TensorFlow, Keras, pandas, NumPy
+Tools: Git, GitHub, Jupyter Notebook, Tableau, Docker
+
+PROJECTS
+Student Performance Predictor - built a regression model with scikit-learn and pandas; deployed a demo using Docker.
+Sentiment Analysis using LSTM - trained a deep learning model in TensorFlow and visualised results in Tableau.
+
+EXPERIENCE
+Data Science Intern, 3 months
+
+SOFT SKILLS
+Communication, Problem Solving
