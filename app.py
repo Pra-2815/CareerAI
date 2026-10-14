@@ -120,12 +120,27 @@ with st.sidebar:
                                help="Used to scale the learning roadmap phase length. "
                                     "10 h/w ≈ 2 weeks per phase; 5 h/w ≈ 4 weeks per phase.")
     backend = "tfidf"
-    if rag.minilm_available():
-        if st.checkbox("Use MiniLM embeddings for RAG", value=False,
-                       help="Needs internet on the first run to download the model."):
+    _chroma_ok = rag.chroma_available()
+    _minilm_ok = rag.minilm_available()
+    _backend_opts = ["TF-IDF (default, offline)"]
+    if _minilm_ok:
+        _backend_opts.append("MiniLM (in-memory, neural)")
+    if _chroma_ok:
+        _backend_opts.append("ChromaDB (persistent, neural)")
+    if len(_backend_opts) > 1:
+        _sel = st.selectbox(
+            "RAG retrieval backend",
+            _backend_opts,
+            index=0,
+            help="ChromaDB / MiniLM need `pip install -r requirements-full.txt`. "
+                 "Run `python scripts/index_documents.py` to build the ChromaDB index.",
+        )
+        if "ChromaDB" in _sel:
+            backend = "chroma"
+        elif "MiniLM" in _sel:
             backend = "minilm"
     else:
-        st.caption("RAG retrieval: TF-IDF. Run `pip install -r requirements-full.txt` for MiniLM embeddings.")
+        st.caption("RAG retrieval: TF-IDF. Run `pip install -r requirements-full.txt` for ChromaDB / MiniLM.")
 
     st.markdown("---")
     stt = KG.stats()
@@ -154,7 +169,7 @@ def run_recommendation(profile: dict, skills: list, explicit_skills: bool = Fals
         gap = KG.skill_gap(career, svec, n=8)
         evidence, idx = rag.retrieve_for_career(
             career, [m["name"] for m in matched if m["type"] == "tech"], [g["name"] for g in gap],
-            top_k=3, backend=backend)
+            top_k=5, backend=backend)
         info = {"description": KG.occ_info[career]["description"],
                 "knowledge": KG.top_knowledge(career, 4), "skills": KG.top_skills(career, 4)}
         scores = {"match": rec["match_score"], "content": rec["content_score"],
@@ -394,11 +409,30 @@ with tab_main:
 
                 st.markdown("**📰 Job-market evidence retrieved (RAG)**")
                 if c["evidence"]:
-                    for e in c["evidence"][:2]:
+                    _source_type_badge = {
+                        "sample":   ("b-grey",   "sample"),
+                        "imported": ("b-blue",   "imported"),
+                        "onet":     ("b-green",  "O*NET"),
+                    }
+                    for e in c["evidence"][:5]:
+                        _st = str(e.get("source_type", "sample"))
+                        _badge_cls, _badge_lbl = _source_type_badge.get(_st, ("b-grey", _st))
+                        _source_name = esc(e.get("source", ""))
+                        _loc = esc(e.get("location", ""))
+                        _company = esc(e.get("company_type", ""))
+                        _meta_parts = [p for p in [_company, _loc] if p]
+                        _meta = " · ".join(_meta_parts)
                         st.markdown(
-                            f'<div class="evidence"><b>{esc(e["title"])}</b> · {esc(e["company_type"])} · '
-                            f'{esc(e["location"])} &nbsp;<span class="badge b-grey">sim {e["score"]:.2f}</span><br>'
-                            f'<i>{esc(e["skills"])}</i><br>{esc(e["description"])}</div>', unsafe_allow_html=True)
+                            f'<div class="evidence">'
+                            f'<b>{esc(e["title"])}</b>'
+                            + (f' · {_meta}' if _meta else '')
+                            + f' &nbsp;<span class="badge {_badge_cls}">{_badge_lbl}</span>'
+                            + (f'<br><span style="font-size:.75rem;color:#6b7280">'  
+                               f'source: {_source_name}</span>' if _source_name else '')
+                            + f' &nbsp;<span class="badge b-grey">sim {e["score"]:.2f}</span><br>'
+                            + (f'<i>{esc(e["skills"])}</i><br>' if e.get("skills") else '')
+                            + f'{esc(e["description"][:300])}</div>',
+                            unsafe_allow_html=True)
                 else:
                     st.caption("No evidence retrieved.")
 

@@ -1,3 +1,5 @@
 # Optional: real neural embeddings (MiniLM) for the RAG module. Large download (~1-2 GB with PyTorch).
 -r requirements.txt
 sentence-transformers
+# Optional: ChromaDB persistent vector store for the RAG module.
+chromadb
