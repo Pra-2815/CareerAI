@@ -18,7 +18,7 @@ try:
     import llm
     import rag
     from kg import get_kg
-    from recommender import rank_careers
+    from recommender import rank_careers, rank_careers_fused
     from resume_parser import extract_text, parse_resume
     from services_gap import skill_gap_table, learning_roadmap
     from report_pdf import build_pdf
@@ -85,12 +85,27 @@ st.markdown("""
 # --------------------------------------------------------------------------- sidebar
 with st.sidebar:
     st.markdown("### ⚙️ Settings")
-    default_idx = 1 if llm.env_key("gemini") else (2 if llm.env_key("claude") else 0)
+    engine_options = ["Ollama (local)", "Offline (no API key needed)", "Gemini", "Claude"]
+    # Default order preference: Ollama -> Gemini/Claude if key set -> Offline
+    default_idx = 0
+    if not (llm.provider_status("ollama").startswith("Ollama connected")):
+        if llm.env_key("gemini"):
+            default_idx = 2
+        elif llm.env_key("claude"):
+            default_idx = 3
+        else:
+            default_idx = 1
     engine = st.selectbox("Explanation engine (LLM module)",
-                          ["Offline (no API key needed)", "Gemini", "Claude"], index=default_idx)
-    provider = {"Offline (no API key needed)": "offline", "Gemini": "gemini", "Claude": "claude"}[engine]
+                          engine_options, index=default_idx)
+    provider_map = {
+        "Ollama (local)": "ollama",
+        "Offline (no API key needed)": "offline",
+        "Gemini": "gemini",
+        "Claude": "claude",
+    }
+    provider = provider_map[engine]
     api_key = ""
-    if provider != "offline":
+    if provider in ("gemini", "claude"):
         api_key = st.text_input(f"{engine} API key", type="password",
                                 help="Or set the GEMINI_API_KEY / ANTHROPIC_API_KEY environment variable.")
     st.caption(llm.provider_status(provider, api_key))
@@ -98,6 +113,9 @@ with st.sidebar:
     w_demand = st.slider("India demand weight", 0.0, 0.5, 0.25, 0.05,
                          help="How strongly the India job-market demand prior influences the ranking "
                               "(the 'India re-weighting' of this project). 0 = skills only.")
+    alpha = st.slider("Fusion weight alpha (GCN vs GMF)", 0.0, 1.0, 0.6, 0.05,
+                      help="Weight given to GCN (graph embeddings) vs GMF (collaborative filtering on skills). "
+                           "1.0 = pure GCN, 0.0 = pure GMF, 0.6 = recommended hybrid.")
     hours_per_week = st.slider("Study hours per week", 5, 30, 10, 5,
                                help="Used to scale the learning roadmap phase length. "
                                     "10 h/w ≈ 2 weeks per phase; 5 h/w ≈ 4 weeks per phase.")
@@ -120,12 +138,13 @@ def split_custom(text: str):
     return [t.strip() for t in str(text).replace("\n", ",").split(",") if t.strip()]
 
 
-def run_recommendation(profile: dict, skills: list, explicit_skills: bool = False):
+def run_recommendation(profile: dict, skills: list, explicit_skills: bool = False, alpha: float = 0.6):
     """Compute everything for the top-3 careers and return a plain dict (stored in session_state)."""
     resolved = KG.resolve_skills(skills)
     svec = KG.student_vector(resolved)
-    ranked_all = rank_careers(svec, top_k=None, w_demand=w_demand)
+    ranked_all = rank_careers_fused(svec, top_k=None, alpha=alpha, w_demand=w_demand)
     top = ranked_all[:3]
+    active_mode = top[0].get("mode", "GCN + GMF (trained on synthetic data)") if top else "Baseline (not trained)"
     skills_profile = dict(profile)
     skills_profile["skills"] = sorted({KG.split_key(k)[1] for k in resolved["direct"]})
     cards = []
@@ -140,18 +159,20 @@ def run_recommendation(profile: dict, skills: list, explicit_skills: bool = Fals
                 "knowledge": KG.top_knowledge(career, 4), "skills": KG.top_skills(career, 4)}
         scores = {"match": rec["match_score"], "content": rec["content_score"],
                   "graph": rec["graph_score"], "demand": rec["india_demand"]}
-        text, source = llm.generate_explanation(skills_profile, career, info, evidence, matched, gap,
-                                                scores, provider=provider, api_key=api_key)
-        dot = KG.subgraph_dot(profile.get("name", "You") or "You",
-                              [m for m in matched if m["type"] == "tech"], career, gap)
         gap_table = skill_gap_table(career, svec, KG, explicit_skills=explicit_skills)
         roadmap = learning_roadmap(career, gap_table, hours_per_week)
+        text, source = llm.generate_explanation(skills_profile, career, info, evidence, matched, gap,
+                                                scores, provider=provider, api_key=api_key,
+                                                gap_table=gap_table)
+        dot = KG.subgraph_dot(profile.get("name", "You") or "You",
+                              [m for m in matched if m["type"] == "tech"], career, gap)
         cards.append({"rec": rec, "matched": matched, "gap": gap, "evidence": evidence, "info": info,
                       "explanation": text, "source": source, "dot": dot,
                       "core": KG.core_stack(career, 15),
                       "gap_table": gap_table, "roadmap": roadmap})
     return {"profile": profile, "skills": skills, "resolved": resolved, "cards": cards,
             "all": ranked_all, "w_demand": w_demand, "hours_per_week": hours_per_week,
+            "alpha": alpha, "mode": active_mode,
             "rag_label": idx.label, "rag_note": idx.note}
 
 
@@ -247,7 +268,7 @@ with tab_main:
         _explicit = (mode.startswith("✍️") or (mode.startswith("📁") and skills))
         try:
             with st.spinner("Ranking careers, retrieving job-market evidence, writing explanations…"):
-                st.session_state["results"] = run_recommendation(profile, skills, explicit_skills=_explicit)
+                st.session_state["results"] = run_recommendation(profile, skills, explicit_skills=_explicit, alpha=alpha)
         except Exception as e:                                         # never show a traceback in a demo
             st.session_state.pop("results", None)
             st.error(f"Something went wrong while computing the recommendation: {type(e).__name__}: {e}")
@@ -259,24 +280,30 @@ with tab_main:
         pname = res["profile"].get("name", "Student")
         st.markdown(f'<div class="section-label">Top 3 career matches for {esc(pname)}</div>',
                     unsafe_allow_html=True)
+        active_mode = res.get("mode", "GCN + GMF (trained on synthetic data)")
+        active_alpha = res.get("alpha", 0.6)
+        st.caption(f"**Recommendation Mode:** `{esc(active_mode)}` &nbsp;|&nbsp; "
+                   f"**Fusion weight α (GCN):** {active_alpha:.2f} &nbsp;|&nbsp; **(1 - α) GMF:** {1.0 - active_alpha:.2f}")
         for c in res["cards"]:
             r = c["rec"]
+            final_val = r.get("final_score", r["match_score"])
             left, mid, right = st.columns([5, 2, 2])
             left.markdown(f"**#{r['rank']} &nbsp; {esc(r['career'])}**")
-            mid.markdown(f"Match **{r['match_score']:.0%}**")
+            mid.markdown(f"Match **{final_val:.0%}**")
             right.markdown(f"India demand **{r['india_demand']:.0%}**")
-            st.progress(float(min(max(r["match_score"], 0.0), 1.0)))
-        st.caption(f"Ranking = {res['cards'][0]['rec']['weights']['content']:.2f} × skill similarity + "
-                   f"{res['cards'][0]['rec']['weights']['graph']:.2f} × graph affinity + "
-                   f"{res['cards'][0]['rec']['weights']['demand']:.2f} × India demand. "
-                   "Change the demand weight in the sidebar and press the button again.")
+            st.progress(float(min(max(final_val, 0.0), 1.0)))
+        st.caption(f"Score calculation = {active_alpha:.2f} × GCN score + {1.0 - active_alpha:.2f} × GMF score. "
+                   "Change the fusion weight α in the sidebar to re-balance graph structure vs skill collaborative filtering.")
 
         for c in res["cards"]:
             r, info = c["rec"], c["info"]
             core_n = len(c["core"])
             have_core = sum(1 for k in c["core"] if any(m["name"] == k["name"] for m in c["matched"]))
+            gcn_val = r.get("gcn_score", r.get("content_score", 0.0))
+            gmf_val = r.get("gmf_score", r.get("graph_score", 0.0))
+            final_val = r.get("final_score", r.get("match_score", 0.0))
             st.markdown(f"""<div class="career-card"><h3>#{r['rank']} &nbsp; {esc(r['career'])}</h3>
-{badges([f"Match {r['match_score']:.0%}"], 'b-blue')}{badges([f"Skill similarity {r['content_score']:.0%}"], 'b-green')}{badges([f"Graph affinity {r['graph_score']:.0%}"], 'b-grey')}{badges([f"India demand {r['india_demand']:.0%}"], 'b-orange')}
+{badges([f"Match {r['match_score']:.0%}"], 'b-blue')}{badges([f"Final Fused {final_val:.0%}"], 'b-blue')}{badges([f"GCN Score {gcn_val:.0%}"], 'b-green')}{badges([f"GMF Score {gmf_val:.0%}"], 'b-grey')}{badges([f"India demand {r['india_demand']:.0%}"], 'b-orange')}
 </div>""", unsafe_allow_html=True)
 
             with st.expander(f"🔍 Full breakdown — {r['career']}", expanded=(r["rank"] == 1)):
@@ -325,10 +352,16 @@ with tab_main:
                     }
                     def _style_status(val):
                         return _status_colors.get(val, "")
-                    st.dataframe(
-                        _df_gap.style.applymap(_style_status, subset=["Status"]),
-                        use_container_width=True, hide_index=True
-                    )
+                    # Pandas >= 2.1 deprecated applymap in favor of map
+                    _styler = _df_gap.style
+                    if hasattr(_styler, "map"):
+                        _styled_df = _styler.map(_style_status, subset=["Status"])
+                    else:
+                        _styled_df = _styler.applymap(_style_status, subset=["Status"])
+                    try:
+                        st.dataframe(_styled_df, width="stretch", hide_index=True)
+                    except TypeError:
+                        st.dataframe(_styled_df, use_container_width=True, hide_index=True)
                     if not res.get("explicit_skills"):
                         st.caption(
                             "ℹ️ *Status 'Unknown – needs verification' means the skill was not found in your "
@@ -384,11 +417,22 @@ with tab_main:
 
         with st.expander("📊 Full ranking of all 24 careers"):
             df = pd.DataFrame([{"Rank": a["rank"], "Career": a["career"],
-                                "Match %": round(a["match_score"] * 100, 1),
-                                "Skill similarity %": round(a["content_score"] * 100, 1),
-                                "Graph affinity %": round(a["graph_score"] * 100, 1),
+                                "Match %": round(a.get("final_score", a["match_score"]) * 100, 1),
+                                "GCN Score %": round(a.get("gcn_score", a["content_score"]) * 100, 1),
+                                "GMF Score %": round(a.get("gmf_score", a["graph_score"]) * 100, 1),
                                 "India demand %": round(a["india_demand"] * 100, 1)} for a in res["all"]])
             st.dataframe(df)
+
+        with st.expander("🔬 Model details (GCN + GMF evaluation on SYNTHETIC data)"):
+            metrics_path = os.path.join(os.path.dirname(__file__), "models", "metrics.json")
+            if os.path.exists(metrics_path):
+                import json
+                with open(metrics_path, "r", encoding="utf-8") as _mf:
+                    _mdata = json.load(_mf)
+                st.warning(f"⚠️ **SYNTHETIC DATA WARNING**: {_mdata.get('warning', 'Metrics evaluated on synthetic student data.')}")
+                st.json(_mdata)
+            else:
+                st.info("No trained models/metrics.json found.")
 
         st.download_button("📄 Download PDF report", data=build_pdf(res),
                            file_name=f"{res['profile'].get('name', 'career')}_report.pdf",

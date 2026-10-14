@@ -18,7 +18,14 @@ Score(student, career) = W_CONTENT * content + W_GRAPH * graph + W_DEMAND * indi
 
 The final system replaces content+graph with a trained GCN and the demand prior with a trained
 GMF; the output format of rank_careers() stays the same.
+
+rank_careers_fused() uses the trained GCN+GMF checkpoints when available, falling back to
+rank_careers() transparently if the checkpoints are missing or broken.
 """
+
+import os
+import sys
+from pathlib import Path
 
 import numpy as np
 
@@ -160,6 +167,225 @@ def get_skill_gap(student_vec: dict, career: str, n: int = 8):
 def get_matched_skills(student_vec: dict, career: str):
     return get_kg().matched_entities(career, student_vec)
 
+
+# ---------------------------------------------------------------------------
+# Trained GCN + GMF fusion
+# ---------------------------------------------------------------------------
+
+_HERE = Path(__file__).parent
+_CKPT_DIR = _HERE / "models" / "checkpoints"
+
+# Module-level cache for loaded model objects so checkpoints are read once.
+_FUSED_CACHE: dict = {}   # keys: "gcn", "gmf", "graph_data", "ok", "mode"
+
+
+def _minmax(arr: np.ndarray) -> np.ndarray:
+    """Min-max normalise an array to [0, 1].  Returns zeros if range is 0."""
+    lo, hi = arr.min(), arr.max()
+    if hi - lo < 1e-12:
+        return np.zeros_like(arr)
+    return (arr - lo) / (hi - lo)
+
+
+def _load_fused_models() -> dict:
+    """Load GCN + GMF checkpoints once; cache result in _FUSED_CACHE.
+
+    Returns a dict with keys:
+        ok         : bool  – True if models loaded successfully
+        mode       : str   – human-readable label
+        gcn_model  : GCNModel | None
+        gmf_model  : GMFModel | None
+        graph_data : GraphData | None
+    """
+    global _FUSED_CACHE
+    if _FUSED_CACHE:
+        return _FUSED_CACHE
+
+    gcn_path = _CKPT_DIR / "gcn.pt"
+    gmf_path = _CKPT_DIR / "gmf.pt"
+
+    if not gcn_path.exists() or not gmf_path.exists():
+        _FUSED_CACHE = {"ok": False, "mode": "Baseline (not trained)",
+                        "gcn_model": None, "gmf_model": None, "graph_data": None}
+        return _FUSED_CACHE
+
+    try:
+        import torch
+        # Add models package to path so imports work regardless of cwd
+        _models_parent = str(_HERE)
+        if _models_parent not in sys.path:
+            sys.path.insert(0, _models_parent)
+
+        from models.gcn_model import GCNModel, build_graph_data
+        from models.gmf_model import GMFModel
+
+        kg = get_kg()
+
+        gcn_ck = torch.load(str(gcn_path), map_location="cpu", weights_only=True)
+        graph_data = build_graph_data(kg)
+        gcn_model = GCNModel(
+            graph_data,
+            hidden_dim=gcn_ck.get("hidden_dim", 64),
+            out_dim=gcn_ck.get("out_dim", 32),
+            dropout=gcn_ck.get("dropout", 0.2),
+        )
+        gcn_model.load_state_dict(gcn_ck["model_state"])
+        gcn_model.eval()
+
+        gmf_ck = torch.load(str(gmf_path), map_location="cpu", weights_only=True)
+        gmf_model = GMFModel(
+            n_ents=gmf_ck["n_ents"],
+            n_occs=gmf_ck["n_occs"],
+            emb_dim=gmf_ck.get("emb_dim", 32),
+            dropout=gmf_ck.get("dropout", 0.2),
+        )
+        gmf_model.load_state_dict(gmf_ck["model_state"])
+        gmf_model.eval()
+
+        backend = gcn_ck.get("backend", "torch")
+        _FUSED_CACHE = {
+            "ok": True,
+            "mode": "GCN + GMF (trained on synthetic data)",
+            "backend": backend,
+            "gcn_model": gcn_model,
+            "gmf_model": gmf_model,
+            "graph_data": graph_data,
+        }
+    except Exception as exc:  # noqa: BLE001
+        _FUSED_CACHE = {
+            "ok": False,
+            "mode": "Baseline (not trained)",
+            "gcn_model": None,
+            "gmf_model": None,
+            "graph_data": None,
+        }
+    return _FUSED_CACHE
+
+
+def rank_careers_fused(
+    student_vec: dict,
+    top_k: int = 3,
+    alpha: float = 0.6,
+    w_demand: float = W_DEMAND,
+) -> list[dict]:
+    """
+    Rank careers using trained GCN + GMF models fused with fixed alpha.
+
+    final_score = alpha * gcn_norm + (1 - alpha) * gmf_norm
+
+    Both GCN and GMF scores are min-max normalised across all 24 careers before
+    fusion so they are on the same scale.
+
+    Falls back silently to rank_careers() if checkpoints are missing or broken.
+    Never crashes the calling app.
+
+    Returns the same dict format as rank_careers() with extra fields:
+        gcn_score   : float  normalised GCN score (0-1)
+        gmf_score   : float  normalised GMF score (0-1)
+        final_score : float  fused score (= match_score)
+        mode        : str    which model was used
+    """
+    alpha = float(min(max(alpha, 0.0), 1.0))  # clamp
+
+    cache = _load_fused_models()
+    if not cache["ok"]:
+        # Fallback: use baseline recommender and annotate
+        baseline = rank_careers(student_vec, top_k=top_k, w_demand=w_demand)
+        mode = cache["mode"]
+        for r in baseline:
+            r["gcn_score"] = float(r["content_score"])   # best proxy available
+            r["gmf_score"] = float(r["graph_score"])
+            r["final_score"] = float(r["match_score"])
+            r["mode"] = mode
+        return baseline
+
+    try:
+        import torch
+        import torch.nn.functional as F
+
+        kg = get_kg()
+        occ_list = kg.occupations
+        gcn_model  = cache["gcn_model"]
+        gmf_model  = cache["gmf_model"]
+        graph_data = cache["graph_data"]
+        out_dim    = gcn_model.out_dim
+
+        # ---- GCN scores (cosine similarity) ---------------------------------
+        with torch.no_grad():
+            Z = gcn_model.forward()                              # (N_nodes, out_dim)
+            career_embs = F.normalize(Z[:graph_data.n_occs], dim=1)  # (n_occs, out_dim)
+
+        skill_keys = list(student_vec.keys())
+        node_idxs = [graph_data.node_index[k] for k in skill_keys
+                     if k in graph_data.node_index]
+        if node_idxs:
+            s_emb = Z[node_idxs].mean(dim=0)
+        else:
+            s_emb = torch.zeros(out_dim)
+        s_norm = F.normalize(s_emb.unsqueeze(0), dim=1)
+        gcn_raw = (s_norm @ career_embs.T).squeeze(0).cpu().numpy()  # (n_occs,)
+
+        # ---- GMF scores (sigmoid) -------------------------------------------
+        from models.gmf_model import build_skill_matrix
+        import pandas as pd
+        # Build a 1-row DataFrame to reuse the existing helper
+        skills_str = ";".join(skill_keys)
+        tmp_df = pd.DataFrame([{"student_id": "__tmp__",
+                                  "skills": skills_str,
+                                  "target_career": "",
+                                  "data_source": "SYNTHETIC"}])
+        skill_mat, _ = build_skill_matrix(tmp_df, kg)
+        with torch.no_grad():
+            gmf_raw = gmf_model.score_batch_students(skill_mat)[0].cpu().numpy()  # (n_occs,)
+
+        # ---- Normalise & fuse -----------------------------------------------
+        gcn_norm = _minmax(gcn_raw)   # (n_occs,)
+        gmf_norm = _minmax(gmf_raw)   # (n_occs,)
+        fused = alpha * gcn_norm + (1.0 - alpha) * gmf_norm  # (n_occs,)
+
+        # ---- Build result list (same schema as rank_careers) ----------------
+        mode = cache["mode"]
+        results = []
+        for i, occ in enumerate(occ_list):
+            demand = kg.occ_info[occ]["india_demand"]
+            results.append({
+                "career":      occ,
+                "match_score": float(round(fused[i], 4)),
+                "content_score": float(round(gcn_norm[i], 4)),  # GCN norm used as primary
+                "graph_score": float(round(gmf_norm[i], 4)),    # GMF norm for compat
+                "cosine_raw":  float(round(float(gcn_raw[i]), 4)),
+                "india_demand": demand,
+                "readiness":   kg.readiness(occ, student_vec),
+                "n_matched":   len(kg.matched_entities(occ, student_vec)),
+                "weights":     {"gcn": round(alpha, 3), "gmf": round(1.0 - alpha, 3),
+                                "demand": 0.0},
+                # Extra fields
+                "gcn_score":   float(round(gcn_norm[i], 4)),
+                "gmf_score":   float(round(gmf_norm[i], 4)),
+                "final_score": float(round(fused[i], 4)),
+                "mode":        mode,
+            })
+
+        results.sort(key=lambda r: (-r["match_score"], r["career"]))
+        for idx, r in enumerate(results):
+            r["rank"] = idx + 1
+        return results if top_k is None else results[:top_k]
+
+    except Exception as exc:  # noqa: BLE001  – never crash the app
+        baseline = rank_careers(student_vec, top_k=top_k, w_demand=w_demand)
+        mode = "Baseline (not trained)"
+        for r in baseline:
+            r["gcn_score"] = float(r["content_score"])
+            r["gmf_score"] = float(r["graph_score"])
+            r["final_score"] = float(r["match_score"])
+            r["mode"] = mode
+        return baseline
+
+
+def reset_fused_cache():
+    """Clear the module-level model cache (useful for testing fallback paths)."""
+    global _FUSED_CACHE
+    _FUSED_CACHE = {}
 
 if __name__ == "__main__":
     kg = get_kg()

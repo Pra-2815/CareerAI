@@ -91,15 +91,26 @@ def t_llm_offline():
 
 def t_llm_online():
     import llm
+    # Test Ollama check
+    ollama_status = "Ollama not running"
+    try:
+        import urllib.request
+        req = urllib.request.Request(llm.ollama_endpoint().replace("/generate", "/tags"))
+        with urllib.request.urlopen(req, timeout=1) as resp:
+            if resp.status == 200:
+                ollama_status = f"Ollama reachable ({llm.ollama_model_name()})"
+    except Exception:
+        pass
+
     for prov in ("gemini", "claude"):
         key = llm.env_key(prov)
         if key:
             try:
                 text, src = llm._call_gemini("Say OK", key) if prov == "gemini" else llm._call_claude("Say OK", key)
-                return f"{src} reachable"
+                return f"{ollama_status}; {src} reachable"
             except Exception as e:
-                return f"{prov} key set but call failed ({e}) - app will use the offline explainer"
-    return "no API key set - offline explainer will be used (this is fine)"
+                return f"{ollama_status}; {prov} key set but call failed ({e}) - app will use offline"
+    return f"{ollama_status}; no cloud API key set (offline explainer ready)"
 
 
 def t_skill_gap_table():
@@ -282,12 +293,319 @@ def t_pdf_report():
     return f"valid PDF generated ({len(pdf_bytes):,} bytes, starts with %PDF)"
 
 
+# ── ML models (SYNTHETIC data) ────────────────────────────────────────────────
+
+def t_synthetic_csv():
+    """Check that the SYNTHETIC student CSV exists and is correctly labelled."""
+    csv_path = os.path.join(HERE, "data", "synthetic_students.csv")
+    if not os.path.exists(csv_path):
+        # Acceptable if training has not been run yet
+        return "not trained yet – run: python -m models.train"
+    import pandas as pd
+    df = pd.read_csv(csv_path)
+    required_cols = {"student_id", "skills", "target_career", "data_source"}
+    missing = required_cols - set(df.columns)
+    assert not missing, f"CSV missing columns: {missing}"
+    assert (df["data_source"] == "SYNTHETIC").all(), \
+        "data_source column must be 'SYNTHETIC' for all rows"
+    assert len(df) >= 100, f"Expected >= 100 students, got {len(df)}"
+    return f"{len(df)} SYNTHETIC students, data_source column OK"
+
+
+def t_checkpoints_load():
+    """Check that GCN and GMF checkpoints can be loaded (or report not-trained)."""
+    import torch
+    gcn_path = os.path.join(HERE, "models", "checkpoints", "gcn.pt")
+    gmf_path = os.path.join(HERE, "models", "checkpoints", "gmf.pt")
+    if not os.path.exists(gcn_path) or not os.path.exists(gmf_path):
+        return "not trained yet – run: python -m models.train"
+    gcn_ck = torch.load(gcn_path, map_location="cpu", weights_only=True)
+    gmf_ck = torch.load(gmf_path, map_location="cpu", weights_only=True)
+    assert gcn_ck["data_source"] == "SYNTHETIC", "GCN checkpoint not labelled SYNTHETIC"
+    assert gmf_ck["data_source"] == "SYNTHETIC", "GMF checkpoint not labelled SYNTHETIC"
+    assert "model_state" in gcn_ck, "GCN checkpoint missing model_state"
+    assert "model_state" in gmf_ck, "GMF checkpoint missing model_state"
+    backend = gcn_ck.get("backend", "unknown")
+    return f"GCN+GMF checkpoints loaded  (backend={backend}, data_source=SYNTHETIC)"
+
+
+def t_model_scores_shape():
+    """Check GCN+GMF produce scores of the right shape on a sample student."""
+    import torch
+    gcn_path = os.path.join(HERE, "models", "checkpoints", "gcn.pt")
+    gmf_path = os.path.join(HERE, "models", "checkpoints", "gmf.pt")
+    if not os.path.exists(gcn_path) or not os.path.exists(gmf_path):
+        return "not trained yet – run: python -m models.train"
+    from kg import get_kg
+    from models.gcn_model import GCNModel, build_graph_data, BACKEND
+    from models.gmf_model import GMFModel, build_skill_matrix
+    import pandas as pd
+
+    kg = get_kg()
+    n_occs = len(kg.occupations)
+
+    # --- GCN ---
+    gcn_ck = torch.load(gcn_path, map_location="cpu", weights_only=True)
+    graph_data = build_graph_data(kg)
+    gcn_model = GCNModel(graph_data,
+                         hidden_dim=gcn_ck.get("hidden_dim", 64),
+                         out_dim=gcn_ck.get("out_dim", 32),
+                         dropout=gcn_ck.get("dropout", 0.2))
+    gcn_model.load_state_dict(gcn_ck["model_state"])
+    sample_keys = ["tech:Python", "tech:SQL"]
+    s_emb = gcn_model.student_embedding(sample_keys)
+    gcn_scores = gcn_model.score_all_careers(s_emb)
+    assert gcn_scores.shape == (n_occs,), \
+        f"GCN scores shape {gcn_scores.shape} != ({n_occs},)"
+
+    # --- GMF ---
+    gmf_ck = torch.load(gmf_path, map_location="cpu", weights_only=True)
+    gmf_model = GMFModel(n_ents=gmf_ck["n_ents"],
+                         n_occs=gmf_ck["n_occs"],
+                         emb_dim=gmf_ck.get("emb_dim", 32),
+                         dropout=gmf_ck.get("dropout", 0.2))
+    gmf_model.load_state_dict(gmf_ck["model_state"])
+    # Build a tiny 1-row skill matrix for the sample student
+    sample_df = pd.DataFrame([{"student_id": "TEST",
+                                "skills": "tech:Python;tech:SQL",
+                                "target_career": "Data Scientists",
+                                "data_source": "SYNTHETIC"}])
+    skill_mat, _ = build_skill_matrix(sample_df, kg)
+    gmf_scores = gmf_model.score_student(skill_mat[0])
+    assert gmf_scores.shape == (n_occs,), \
+        f"GMF scores shape {gmf_scores.shape} != ({n_occs},)"
+
+    return (f"GCN scores shape={tuple(gcn_scores.shape)} OK; "
+            f"GMF scores shape={tuple(gmf_scores.shape)} OK")
+
+
+def t_fused_ranking_returns_3():
+    """Verify rank_careers_fused returns 3 careers with all required fields."""
+    from kg import get_kg
+    from recommender import rank_careers_fused
+    kg = get_kg()
+    svec = kg.student_vector(kg.resolve_skills(["Python", "SQL", "Pandas"]))
+    recs = rank_careers_fused(svec, top_k=3, alpha=0.6)
+    assert len(recs) == 3, f"Expected 3 recommendations, got {len(recs)}"
+    for r in recs:
+        assert "career" in r, "Missing 'career'"
+        assert "final_score" in r, "Missing 'final_score'"
+        assert "gcn_score" in r, "Missing 'gcn_score'"
+        assert "gmf_score" in r, "Missing 'gmf_score'"
+        assert "mode" in r, "Missing 'mode'"
+        assert 0.0 <= r["final_score"] <= 1.0, f"final_score out of range: {r['final_score']}"
+    return f"3 careers returned, mode='{recs[0]['mode']}'"
+
+
+def t_fused_alpha_changes_scores():
+    """Verify different alpha values change recommendation scores."""
+    from kg import get_kg
+    from recommender import rank_careers_fused
+    kg = get_kg()
+    svec = kg.student_vector(kg.resolve_skills(["Python", "SQL", "Machine Learning", "Pandas"]))
+    recs_gcn = rank_careers_fused(svec, top_k=3, alpha=1.0)
+    recs_gmf = rank_careers_fused(svec, top_k=3, alpha=0.0)
+    assert len(recs_gcn) == 3 and len(recs_gmf) == 3
+    scores_gcn = [r["final_score"] for r in recs_gcn]
+    scores_gmf = [r["final_score"] for r in recs_gmf]
+    assert scores_gcn != scores_gmf or recs_gcn[0]["career"] != recs_gmf[0]["career"], \
+        "Different alpha values (1.0 vs 0.0) should produce different scores or ranking"
+    return f"alpha=1.0 vs 0.0 changed scores: pure GCN top={recs_gcn[0]['career']} ({scores_gcn[0]:.2f}), pure GMF top={recs_gmf[0]['career']} ({scores_gmf[0]:.2f})"
+
+
+def t_fused_fallback_missing_checkpoints():
+    """Verify fallback to baseline when checkpoints are missing or renamed."""
+    from kg import get_kg
+    from recommender import rank_careers_fused, reset_fused_cache
+    ckpt_dir = os.path.join(HERE, "models", "checkpoints")
+    ckpt_tmp = os.path.join(HERE, "models", "checkpoints_selftest_temp")
+    if not os.path.exists(ckpt_dir):
+        return "checkpoints directory not found, skipping fallback test"
+
+    try:
+        os.rename(ckpt_dir, ckpt_tmp)
+        reset_fused_cache()
+        kg = get_kg()
+        svec = kg.student_vector(kg.resolve_skills(["Python", "SQL"]))
+        recs = rank_careers_fused(svec, top_k=3, alpha=0.6)
+        assert len(recs) == 3, f"Expected fallback to return 3 careers, got {len(recs)}"
+        assert recs[0]["mode"] == "Baseline (not trained)", \
+            f"Expected fallback mode 'Baseline (not trained)', got '{recs[0]['mode']}'"
+    finally:
+        if os.path.exists(ckpt_tmp):
+            if os.path.exists(ckpt_dir):
+                import shutil
+                shutil.rmtree(ckpt_dir)
+            os.rename(ckpt_tmp, ckpt_dir)
+        reset_fused_cache()
+    return "fallback returned 3 careers with mode='Baseline (not trained)' when checkpoints missing"
+
+
+def t_llm_step_evidence_filter():
+    """Verify that action steps naming unsupported skills are removed with note, and prompt has evidence IDs."""
+    import llm
+    sample_text = (
+        "**Why this fits you**\n"
+        "You have Python and SQL.\n\n"
+        "**What the market asks for**\n"
+        "Sample job postings [JP001] ask for Python and SQL.\n\n"
+        "**Your next 30 days**\n"
+        "1. Learn the fundamentals of PyTorch through a hands-on course (10 days).\n"
+        "2. Master Rust and WebAssembly to build high-performance microservices (15 days).\n"
+        "3. Update your resume and apply to matching roles on LinkedIn (last 5 days).\n"
+    )
+    # Allowed skills: PyTorch in gap_table, Python/SQL in evidence, no Rust or WebAssembly
+    gap_table = [{"Skill": "PyTorch", "Status": "Missing", "Priority": "High"}]
+    evidence = [{"id": "JP001", "skills": "Python, SQL"}]
+    filtered = llm.filter_unsupported_action_steps(sample_text, gap_table=gap_table, evidence=evidence)
+
+    assert "step removed: not supported by evidence" in filtered, \
+        "Expected unsupported step to be replaced by note"
+    assert "Rust" not in filtered, "Unsupported skill 'Rust' should not be present"
+    assert "PyTorch" in filtered, "Supported skill 'PyTorch' must remain"
+    assert "LinkedIn" in filtered, "General job application step must remain"
+
+    # Verify build_prompt contains evidence IDs and priority ordering
+    p = llm.build_prompt({"name": "Test"}, "Data Scientists", {"description": ""},
+                         [{"id": "JP012", "title": "ML Eng", "location": "Bengaluru", "skills": "Python", "description": "desc"}],
+                         [], [], {"match": 0.5, "content": 0.5, "graph": 0.5, "demand": 0.5},
+                         gap_table=gap_table)
+    assert "[JP012]" in p, "Evidence ID [JP012] missing from prompt"
+    assert "High Priority" in p, "High Priority missing from prompt"
+    return "evidence IDs cited in prompt; unsupported skill (Rust) removed with note"
+
+
+def t_llm_filter_alias_match():
+    """
+    Alias match: gap_table contains "IBM Terraform" and "Amazon Web Services AWS SageMaker";
+    LLM writes "Terraform" and "SageMaker" (short forms).  Both steps must be KEPT.
+    """
+    import llm
+    sample_text = (
+        "**Why this fits you**\n"
+        "You know Python.\n\n"
+        "**What the market asks for**\n"
+        "Roles ask for cloud skills [JP001].\n\n"
+        "**Your next 30 days**\n"
+        "1. Learn **Terraform** for infrastructure-as-code (10 days).\n"
+        "2. Study **SageMaker** to deploy ML models on AWS (15 days).\n"
+        "3. Apply to cloud roles on LinkedIn (last 5 days).\n"
+    )
+    # Gap table uses the full KG names; LLM uses short aliases
+    gap_table = [
+        {"Skill": "IBM Terraform", "Status": "Missing", "Priority": "High",
+         "Recommended action": "Complete HashiCorp Learn path"},
+        {"Skill": "Amazon Web Services AWS SageMaker", "Status": "Missing", "Priority": "High",
+         "Recommended action": "Complete AWS ML Specialty prep"},
+    ]
+    evidence = [{"id": "JP001", "skills": "Python, AWS"}]
+    filtered = llm.filter_unsupported_action_steps(sample_text, gap_table=gap_table, evidence=evidence)
+
+    assert "step removed" not in filtered, (
+        f"Alias-matched steps (Terraform, SageMaker) must NOT be removed.\nGot:\n{filtered}"
+    )
+    assert "Terraform" in filtered, "'Terraform' step must survive alias matching"
+    assert "SageMaker" in filtered, "'SageMaker' step must survive alias matching"
+    assert "LinkedIn" in filtered, "Job-application step must always survive"
+    return "Terraform->IBM Terraform and SageMaker->AWS SageMaker alias matched and kept"
+
+
+def t_llm_filter_rust_removed():
+    """
+    Explicit unsupported skill: LLM mentions Rust which is not in any allowed source.
+    The step containing Rust must be removed with the evidence note.
+    """
+    import llm
+    sample_text = (
+        "**Why this fits you**\n"
+        "You know Python.\n\n"
+        "**What the market asks for**\n"
+        "Postings ask for Python [JP002].\n\n"
+        "**Your next 30 days**\n"
+        "1. Learn **PyTorch** for deep learning (10 days).\n"
+        "2. Master **Rust** for systems programming (15 days).\n"
+        "3. Apply on Naukri (last 5 days).\n"
+    )
+    gap_table = [{"Skill": "PyTorch", "Status": "Missing", "Priority": "High",
+                  "Recommended action": "Do fast.ai course"}]
+    evidence = [{"id": "JP002", "skills": "Python, PyTorch"}]
+    filtered = llm.filter_unsupported_action_steps(sample_text, gap_table=gap_table, evidence=evidence)
+
+    assert "Rust" not in filtered, "'Rust' is not in allowed set and must be removed"
+    assert "step removed: not supported by evidence" in filtered, \
+        "Removed step must be replaced by the standard note"
+    assert "PyTorch" in filtered, "Supported skill 'PyTorch' must remain"
+    assert "Naukri" in filtered, "Naukri job-search step must always survive"
+    return "Rust correctly removed; PyTorch kept; Naukri step unchanged"
+
+
+def t_llm_filter_deterministic_fallback():
+    """
+    Deterministic fallback: ALL three LLM steps mention unsupported skills.
+    The function must replace the section with 3 steps built from the top-3 High-priority
+    gap table rows and use the prescribed fallback label.
+    """
+    import llm
+    # All steps name skills NOT in gap_table or evidence -> 0 steps survive -> fallback
+    sample_text = (
+        "**Why this fits you**\n"
+        "You know a little Python.\n\n"
+        "**What the market asks for**\n"
+        "Postings ask for cloud skills [JP003].\n\n"
+        "**Your next 30 days**\n"
+        "1. Learn **Rust** for performance (10 days).\n"
+        "2. Master **Haskell** for functional programming (15 days).\n"
+        "3. Study **Cobol** for legacy modernisation (last 5 days).\n"
+    )
+    gap_table = [
+        {"Skill": "Docker", "Status": "Missing", "Priority": "High",
+         "Recommended action": "Complete Docker Getting-Started tutorial"},
+        {"Skill": "Kubernetes", "Status": "Missing", "Priority": "High",
+         "Recommended action": "Follow CKAD learning path"},
+        {"Skill": "Jenkins CI", "Status": "Missing", "Priority": "High",
+         "Recommended action": "Build a CI pipeline with Jenkins"},
+        {"Skill": "SQL", "Status": "Missing", "Priority": "Medium",
+         "Recommended action": "Practice on LeetCode SQL 50"},
+    ]
+    evidence = [{"id": "JP003", "skills": "Docker, Kubernetes"}]
+    filtered = llm.filter_unsupported_action_steps(sample_text, gap_table=gap_table, evidence=evidence)
+
+    # The fallback label must appear
+    assert "Steps generated from the skill-gap table" in filtered, (
+        f"Fallback label missing.\nGot:\n{filtered}"
+    )
+    assert "LLM steps were not supported by evidence" in filtered, (
+        f"Fallback sub-label missing.\nGot:\n{filtered}"
+    )
+    # Top-3 High-priority skills must appear as "Learn <skill>" steps
+    for skill in ("Docker", "Kubernetes", "Jenkins CI"):
+        assert skill in filtered, (
+            f"Expected High-priority skill '{skill}' in fallback steps.\nGot:\n{filtered}"
+        )
+    # The hallucinated skills must NOT appear
+    for bad in ("Rust", "Haskell", "Cobol"):
+        assert bad not in filtered, (
+            f"Hallucinated skill '{bad}' must not appear in fallback output.\nGot:\n{filtered}"
+        )
+    return "Deterministic fallback triggered; top-3 High-priority skills used; hallucinations absent"
+
+
 print("CareerAI self-test\n" + "-" * 40)
 for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("Skill normalisation", t_resolve),
              ("Career ranking", t_rank), ("RAG retrieval", t_rag), ("Resume parsing", t_resume),
              ("Offline explanation", t_llm_offline), ("LLM connectivity (optional)", t_llm_online),
              ("Skill-gap table", t_skill_gap_table), ("Learning roadmap", t_learning_roadmap),
-             ("PDF report generation", t_pdf_report)]:
+             ("PDF report generation", t_pdf_report),
+             ("SYNTHETIC CSV labelled [models]", t_synthetic_csv),
+             ("Model checkpoints load [models]", t_checkpoints_load),
+             ("Model scores shape [models]", t_model_scores_shape),
+             ("Fused ranking returns 3 careers [models]", t_fused_ranking_returns_3),
+             ("Different alpha values change scores [models]", t_fused_alpha_changes_scores),
+             ("Fallback on missing checkpoints [models]", t_fused_fallback_missing_checkpoints),
+             ("Action step evidence filter [llm]", t_llm_step_evidence_filter),
+             ("Filter: alias match kept [llm]", t_llm_filter_alias_match),
+             ("Filter: unsupported skill removed [llm]", t_llm_filter_rust_removed),
+             ("Filter: deterministic fallback [llm]", t_llm_filter_deterministic_fallback)]:
     check(n, f)
 print("-" * 40)
 print("ALL CHECKS PASSED - you are ready to run:  python -m streamlit run app.py" if all(results)

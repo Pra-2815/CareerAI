@@ -1,0 +1,2508 @@
+student_id,career,label,data_source
+SYNTHETIC_S0000,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0000,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0001,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0001,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0002,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0002,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0002,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0003,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0003,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0003,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0004,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0004,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0004,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0005,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0005,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0005,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0006,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0006,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0007,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0007,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0007,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0008,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0008,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0008,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0009,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0009,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0010,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0010,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0010,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0011,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0011,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0012,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0012,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0012,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0013,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0013,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0013,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0014,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0014,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0015,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0015,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0015,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0016,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0016,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0017,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0017,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0017,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0018,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0018,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0019,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0019,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0020,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0020,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0020,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0021,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0021,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0021,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0022,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0022,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0022,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0023,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0023,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0023,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0024,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0024,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0024,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0025,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0025,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0026,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0026,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0027,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0027,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0027,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0028,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0028,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0028,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0029,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0029,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0030,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0030,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0030,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0031,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0031,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0032,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0032,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0032,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0033,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0033,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0033,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0034,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0034,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0035,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0035,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0036,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0036,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0037,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0037,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0038,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0038,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0038,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0039,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0039,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0040,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0040,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0041,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0041,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0041,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0042,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0042,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0043,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0043,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0044,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0044,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0044,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0045,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0045,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0046,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0046,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0047,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0047,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0048,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0048,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0049,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0049,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0050,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0050,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0051,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0051,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0052,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0052,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0053,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0053,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0054,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0054,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0054,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0055,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0055,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0055,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0056,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0056,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0057,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0057,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0057,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0058,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0058,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0058,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0059,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0059,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0059,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0060,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0060,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0060,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0061,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0061,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0062,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0062,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0062,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0063,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0063,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0064,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0064,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0065,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0065,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0066,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0066,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0067,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0067,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0067,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0068,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0068,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0068,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0069,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0069,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0069,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0070,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0070,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0071,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0071,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0071,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0072,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0072,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0073,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0073,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0074,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0074,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0074,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0075,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0075,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0076,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0076,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0077,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0077,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0077,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0078,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0078,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0079,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0079,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0080,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0080,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0081,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0081,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0082,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0082,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0082,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0083,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0083,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0084,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0084,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0085,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0085,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0085,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0086,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0086,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0086,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0087,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0087,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0087,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0088,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0088,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0088,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0089,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0089,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0090,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0090,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0091,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0091,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0091,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0092,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0092,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0093,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0093,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0093,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0094,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0094,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0095,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0095,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0096,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0096,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0096,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0097,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0097,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0098,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0098,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0098,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0099,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0099,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0099,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0100,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0100,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0101,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0101,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0101,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0102,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0102,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0102,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0103,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0103,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0104,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0104,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0105,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0105,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0105,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0106,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0106,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0107,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0107,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0108,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0108,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0108,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0109,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0109,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0109,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0110,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0110,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0110,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0111,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0111,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0112,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0112,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0112,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0113,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0113,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0114,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0114,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0114,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0115,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0115,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0115,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0116,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0116,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0116,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0117,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0117,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0117,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0118,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0118,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0119,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0119,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0120,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0120,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0120,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0121,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0121,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0122,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0122,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0122,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0123,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0123,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0123,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0124,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0124,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0124,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0125,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0125,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0125,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0126,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0126,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0127,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0127,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0127,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0128,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0128,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0128,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0129,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0129,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0129,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0130,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0130,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0131,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0131,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0132,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0132,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0132,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0133,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0133,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0133,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0134,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0134,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0134,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0135,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0135,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0135,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0136,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0136,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0137,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0137,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0137,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0138,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0138,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0138,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0139,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0139,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0139,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0140,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0140,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0140,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0141,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0141,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0142,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0142,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0142,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0143,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0143,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0144,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0144,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0145,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0145,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0145,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0146,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0146,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0146,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0147,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0147,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0148,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0148,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0149,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0149,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0149,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0150,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0150,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0151,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0151,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0151,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0152,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0152,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0152,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0153,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0153,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0153,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0154,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0154,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0154,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0155,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0155,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0155,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0156,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0156,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0157,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0157,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0158,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0158,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0159,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0159,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0159,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0160,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0160,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0161,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0161,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0162,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0162,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0163,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0163,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0164,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0164,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0164,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0165,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0165,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0166,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0166,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0166,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0167,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0167,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0167,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0168,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0168,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0169,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0169,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0169,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0170,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0170,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0171,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0171,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0171,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0172,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0172,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0172,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0173,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0173,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0174,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0174,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0175,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0175,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0176,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0176,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0177,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0177,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0178,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0178,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0178,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0179,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0179,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0180,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0180,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0181,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0181,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0182,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0182,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0183,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0183,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0183,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0184,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0184,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0185,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0185,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0185,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0186,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0186,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0186,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0187,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0187,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0188,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0188,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0189,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0189,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0189,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0190,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0190,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0191,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0191,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0192,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0192,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0193,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0193,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0194,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0194,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0195,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0195,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0196,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0196,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0197,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0197,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0198,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0198,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0198,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0199,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0199,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0199,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0200,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0200,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0200,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0201,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0201,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0201,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0202,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0202,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0202,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0203,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0203,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0203,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0204,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0204,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0205,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0205,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0205,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0206,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0206,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0206,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0207,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0207,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0208,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0208,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0209,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0209,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0210,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0210,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0210,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0211,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0211,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0212,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0212,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0212,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0213,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0213,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0214,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0214,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0215,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0215,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0215,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0216,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0216,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0217,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0217,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0217,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0218,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0218,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0218,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0219,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0219,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0219,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0220,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0220,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0221,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0221,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0221,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0222,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0222,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0223,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0223,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0223,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0224,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0224,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0225,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0225,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0225,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0226,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0226,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0226,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0227,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0227,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0228,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0228,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0228,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0229,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0229,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0230,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0230,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0230,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0231,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0231,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0232,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0232,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0232,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0233,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0233,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0234,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0234,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0234,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0235,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0235,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0235,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0236,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0236,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0237,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0237,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0238,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0238,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0238,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0239,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0239,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0240,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0240,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0240,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0241,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0241,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0242,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0242,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0243,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0243,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0244,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0244,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0245,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0245,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0246,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0246,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0247,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0247,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0247,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0248,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0248,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0248,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0249,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0249,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0249,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0250,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0250,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0251,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0251,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0251,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0252,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0252,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0253,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0253,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0254,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0254,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0254,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0255,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0255,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0255,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0256,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0256,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0256,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0257,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0257,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0257,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0258,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0258,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0258,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0259,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0259,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0259,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0260,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0260,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0261,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0261,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0261,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0262,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0262,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0263,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0263,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0264,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0264,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0264,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0265,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0265,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0265,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0266,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0266,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0267,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0267,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0267,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0268,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0268,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0269,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0269,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0270,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0270,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0270,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0271,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0271,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0271,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0272,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0272,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0272,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0273,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0273,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0273,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0274,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0274,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0275,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0275,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0275,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0276,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0276,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0276,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0277,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0277,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0278,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0278,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0278,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0279,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0279,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0280,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0280,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0280,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0281,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0281,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0282,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0282,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0283,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0283,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0283,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0284,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0284,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0285,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0285,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0285,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0286,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0286,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0286,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0287,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0287,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0287,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0288,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0288,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0288,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0289,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0289,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0290,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0290,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0290,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0291,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0291,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0292,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0292,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0292,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0293,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0293,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0294,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0294,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0295,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0295,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0296,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0296,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0297,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0297,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0298,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0298,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0298,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0299,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0299,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0299,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0300,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0300,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0301,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0301,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0302,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0302,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0302,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0303,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0303,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0303,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0304,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0304,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0305,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0305,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0306,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0306,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0307,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0307,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0308,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0308,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0308,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0309,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0309,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0309,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0310,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0310,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0310,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0311,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0311,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0312,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0312,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0312,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0313,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0313,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0314,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0314,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0315,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0315,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0316,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0316,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0316,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0317,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0317,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0317,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0318,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0318,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0319,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0319,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0319,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0320,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0320,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0320,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0321,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0321,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0321,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0322,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0322,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0323,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0323,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0324,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0324,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0325,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0325,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0325,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0326,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0326,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0327,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0327,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0327,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0328,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0328,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0329,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0329,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0330,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0330,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0331,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0331,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0331,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0332,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0332,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0333,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0333,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0334,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0334,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0335,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0335,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0335,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0336,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0336,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0336,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0337,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0337,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0337,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0338,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0338,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0339,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0339,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0339,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0340,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0340,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0340,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0341,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0341,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0342,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0342,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0342,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0343,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0343,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0343,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0344,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0344,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0345,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0345,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0345,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0346,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0346,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0346,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0347,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0347,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0347,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0348,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0348,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0348,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0349,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0349,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0349,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0350,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0350,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0351,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0351,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0351,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0352,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0352,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0353,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0353,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0353,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0354,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0354,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0355,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0355,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0355,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0356,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0356,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0357,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0357,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0358,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0358,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0358,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0359,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0359,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0359,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0360,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0360,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0361,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0361,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0362,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0362,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0362,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0363,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0363,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0364,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0364,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0365,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0365,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0365,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0366,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0366,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0366,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0367,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0367,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0368,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0368,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0369,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0369,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0369,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0370,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0370,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0370,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0371,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0371,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0372,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0372,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0373,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0373,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0373,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0374,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0374,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0374,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0375,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0375,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0375,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0376,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0376,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0376,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0377,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0377,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0378,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0378,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0379,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0379,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0380,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0380,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0381,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0381,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0381,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0382,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0382,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0383,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0383,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0383,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0384,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0384,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0384,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0385,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0385,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0385,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0386,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0386,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0386,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0387,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0387,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0388,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0388,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0389,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0389,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0390,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0390,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0390,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0391,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0391,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0392,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0392,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0393,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0393,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0394,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0394,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0395,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0395,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0396,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0396,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0397,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0397,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0397,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0398,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0398,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0399,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0399,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0399,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0400,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0400,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0400,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0401,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0401,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0402,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0402,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0403,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0403,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0403,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0404,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0404,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0405,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0405,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0405,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0406,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0406,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0407,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0407,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0408,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0408,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0408,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0409,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0409,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0410,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0410,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0411,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0411,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0411,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0412,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0412,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0412,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0413,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0413,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0413,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0414,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0414,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0415,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0415,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0416,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0416,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0417,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0417,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0418,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0418,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0419,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0419,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0419,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0420,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0420,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0421,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0421,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0421,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0422,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0422,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0422,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0423,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0423,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0424,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0424,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0424,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0425,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0425,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0426,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0426,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0427,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0427,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0427,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0428,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0428,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0429,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0429,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0430,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0430,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0431,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0431,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0432,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0432,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0432,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0433,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0433,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0434,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0434,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0435,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0435,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0436,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0436,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0436,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0437,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0437,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0437,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0438,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0438,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0438,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0439,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0439,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0439,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0440,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0440,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0440,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0441,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0441,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0441,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0442,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0442,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0443,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0443,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0443,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0444,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0444,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0445,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0445,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0445,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0446,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0446,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0446,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0447,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0447,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0448,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0448,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0448,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0449,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0449,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0449,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0450,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0450,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0450,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0451,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0451,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0452,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0452,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0452,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0453,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0453,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0454,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0454,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0454,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0455,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0455,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0456,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0456,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0456,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0457,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0457,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0458,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0458,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0458,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0459,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0459,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0460,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0460,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0460,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0461,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0461,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0461,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0462,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0462,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0462,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0463,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0463,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0463,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0464,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0464,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0464,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0465,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0465,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0466,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0466,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0466,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0467,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0467,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0467,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0468,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0468,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0468,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0469,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0469,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0470,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0470,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0471,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0471,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0471,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0472,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0472,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0472,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0473,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0473,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0473,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0474,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0474,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0475,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0475,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0476,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0476,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0477,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0477,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0477,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0478,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0478,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0478,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0479,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0479,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0479,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0480,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0480,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0481,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0481,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0482,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0482,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0483,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0483,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0484,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0484,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0485,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0485,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0486,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0486,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0486,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0487,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0487,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0487,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0488,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0488,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0488,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0489,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0489,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0490,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0490,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0491,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0491,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0491,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0492,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0492,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0492,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0493,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0493,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0493,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0494,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0494,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0495,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0495,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0495,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0496,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0496,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0496,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0497,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0497,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0497,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0498,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0498,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0499,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0499,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0500,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0500,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0501,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0501,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0501,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0502,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0502,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0503,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0503,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0504,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0504,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0505,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0505,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0506,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0506,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0506,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0507,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0507,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0507,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0508,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0508,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0509,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0509,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0510,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0510,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0510,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0511,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0511,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0511,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0512,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0512,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0512,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0513,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0513,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0514,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0514,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0514,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0515,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0515,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0516,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0516,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0516,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0517,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0517,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0517,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0518,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0518,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0519,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0519,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0520,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0520,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0520,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0521,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0521,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0521,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0522,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0522,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0522,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0523,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0523,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0523,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0524,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0524,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0525,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0525,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0526,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0526,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0526,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0527,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0527,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0527,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0528,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0528,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0529,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0529,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0529,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0530,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0530,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0531,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0531,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0531,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0532,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0532,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0533,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0533,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0534,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0534,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0534,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0535,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0535,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0536,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0536,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0536,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0537,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0537,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0537,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0538,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0538,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0538,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0539,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0539,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0540,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0540,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0541,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0541,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0541,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0542,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0542,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0543,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0543,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0544,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0544,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0544,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0545,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0545,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0545,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0546,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0546,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0546,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0547,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0547,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0548,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0548,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0549,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0549,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0549,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0550,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0550,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0551,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0551,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0552,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0552,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0552,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0553,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0553,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0554,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0554,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0555,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0555,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0556,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0556,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0556,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0557,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0557,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0558,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0558,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0558,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0559,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0559,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0559,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0560,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0560,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0561,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0561,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0561,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0562,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0562,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0563,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0563,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0563,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0564,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0564,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0565,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0565,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0565,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0566,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0566,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0566,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0567,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0567,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0567,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0568,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0568,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0568,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0569,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0569,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0570,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0570,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0571,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0571,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0572,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0572,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0573,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0573,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0573,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0574,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0574,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0575,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0575,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0576,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0576,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0576,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0577,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0577,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0578,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0578,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0578,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0579,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0579,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0580,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0580,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0581,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0581,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0582,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0582,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0583,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0583,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0583,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0584,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0584,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0585,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0585,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0585,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0586,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0586,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0587,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0587,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0587,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0588,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0588,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0589,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0589,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0590,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0590,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0590,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0591,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0591,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0592,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0592,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0593,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0593,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0594,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0594,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0594,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0595,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0595,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0595,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0596,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0596,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0596,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0597,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0597,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0597,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0598,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0598,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0598,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0599,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0599,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0599,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0600,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0600,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0601,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0601,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0602,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0602,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0602,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0603,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0603,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0603,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0604,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0604,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0605,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0605,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0605,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0606,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0606,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0606,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0607,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0607,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0608,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0608,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0609,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0609,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0609,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0610,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0610,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0611,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0611,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0611,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0612,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0612,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0612,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0613,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0613,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0614,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0614,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0615,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0615,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0616,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0616,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0616,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0617,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0617,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0617,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0618,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0618,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0618,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0619,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0619,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0620,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0620,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0620,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0621,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0621,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0621,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0622,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0622,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0623,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0623,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0623,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0624,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0624,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0625,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0625,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0626,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0626,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0627,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0627,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0627,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0628,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0628,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0628,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0629,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0629,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0630,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0630,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0631,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0631,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0631,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0632,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0632,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0632,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0633,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0633,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0634,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0634,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0634,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0635,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0635,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0636,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0636,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0636,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0637,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0637,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0638,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0638,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0639,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0639,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0639,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0640,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0640,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0640,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0641,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0641,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0641,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0642,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0642,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0643,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0643,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0643,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0644,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0644,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0644,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0645,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0645,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0645,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0646,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0646,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0646,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0647,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0647,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0648,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0648,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0649,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0649,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0649,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0650,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0650,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0651,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0651,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0652,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0652,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0652,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0653,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0653,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0653,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0654,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0654,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0655,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0655,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0655,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0656,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0656,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0656,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0657,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0657,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0658,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0658,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0659,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0659,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0660,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0660,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0660,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0661,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0661,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0662,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0662,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0662,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0663,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0663,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0664,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0664,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0664,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0665,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0665,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0665,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0666,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0666,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0667,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0667,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0668,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0668,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0668,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0669,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0669,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0669,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0670,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0670,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0670,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0671,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0671,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0672,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0672,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0673,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0673,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0674,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0674,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0675,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0675,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0675,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0676,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0676,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0677,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0677,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0677,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0678,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0678,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0679,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0679,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0680,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0680,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0681,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0681,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0682,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0682,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0682,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0683,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0683,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0683,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0684,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0684,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0685,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0685,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0686,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0686,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0687,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0687,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0687,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0688,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0688,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0688,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0689,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0689,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0690,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0690,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0690,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0691,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0691,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0691,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0692,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0692,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0692,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0693,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0693,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0693,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0694,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0694,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0695,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0695,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0695,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0696,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0696,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0697,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0697,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0698,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0698,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0698,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0699,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0699,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0700,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0700,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0701,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0701,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0701,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0702,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0702,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0703,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0703,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0703,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0704,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0704,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0705,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0705,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0705,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0706,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0706,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0707,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0707,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0707,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0708,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0708,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0709,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0709,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0710,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0710,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0710,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0711,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0711,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0711,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0712,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0712,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0712,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0713,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0713,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0714,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0714,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0714,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0715,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0715,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0716,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0716,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0716,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0717,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0717,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0717,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0718,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0718,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0719,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0719,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0719,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0720,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0720,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0721,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0721,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0721,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0722,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0722,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0723,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0723,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0723,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0724,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0724,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0725,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0725,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0726,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0726,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0726,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0727,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0727,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0727,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0728,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0728,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0729,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0729,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0729,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0730,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0730,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0730,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0731,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0731,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0731,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0732,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0732,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0732,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0733,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0733,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0733,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0734,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0734,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0735,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0735,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0736,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0736,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0736,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0737,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0737,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0738,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0738,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0738,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0739,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0739,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0740,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0740,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0741,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0741,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0742,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0742,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0742,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0743,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0743,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0744,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0744,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0745,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0745,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0745,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0746,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0746,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0747,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0747,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0747,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0748,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0748,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0749,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0749,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0750,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0750,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0751,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0751,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0751,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0752,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0752,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0753,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0753,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0753,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0754,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0754,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0754,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0755,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0755,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0756,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0756,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0757,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0757,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0757,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0758,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0758,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0758,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0759,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0759,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0759,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0760,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0760,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0761,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0761,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0762,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0762,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0762,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0763,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0763,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0764,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0764,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0764,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0765,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0765,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0766,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0766,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0766,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0767,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0767,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0767,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0768,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0768,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0768,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0769,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0769,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0770,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0770,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0771,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0771,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0771,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0772,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0772,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0773,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0773,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0773,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0774,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0774,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0774,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0775,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0775,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0776,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0776,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0776,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0777,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0777,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0778,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0778,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0779,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0779,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0779,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0780,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0780,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0781,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0781,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0782,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0782,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0782,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0783,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0783,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0783,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0784,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0784,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0784,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0785,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0785,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0785,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0786,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0786,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0786,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0787,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0787,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0788,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0788,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0788,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0789,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0789,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0789,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0790,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0790,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0790,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0791,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0791,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0791,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0792,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0792,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0792,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0793,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0793,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0794,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0794,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0794,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0795,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0795,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0795,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0796,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0796,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0796,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0797,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0797,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0798,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0798,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0799,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0799,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0799,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0800,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0800,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0801,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0801,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0802,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0802,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0802,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0803,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0803,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0803,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0804,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0804,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0805,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0805,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0806,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0806,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0807,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0807,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0807,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0808,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0808,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0809,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0809,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0810,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0810,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0810,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0811,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0811,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0811,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0812,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0812,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0812,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0813,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0813,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0813,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0814,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0814,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0814,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0815,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0815,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0815,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0816,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0816,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0816,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0817,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0817,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0817,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0818,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0818,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0819,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0819,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0819,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0820,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0820,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0821,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0821,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0822,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0822,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0822,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0823,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0823,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0824,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0824,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0824,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0825,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0825,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0825,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0826,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0826,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0826,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0827,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0827,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0827,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0828,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0828,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0828,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0829,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0829,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0829,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0830,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0830,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0830,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0831,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0831,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0832,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0832,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0833,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0833,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0833,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0834,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0834,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0835,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0835,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0836,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0836,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0836,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0837,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0837,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0838,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0838,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0839,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0839,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0839,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0840,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0840,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0841,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0841,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0842,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0842,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0843,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0843,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0844,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0844,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0844,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0845,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0845,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0846,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0846,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0846,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0847,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0847,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0847,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0848,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0848,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0849,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0849,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0850,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0850,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0850,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0851,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0851,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0851,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0852,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0852,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0853,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0853,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0854,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0854,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0855,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0855,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0856,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0856,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0857,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0857,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0858,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0858,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0858,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0859,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0859,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0860,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0860,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0860,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0861,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0861,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0861,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0862,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0862,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0863,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0863,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0864,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0864,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0864,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0865,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0865,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0866,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0866,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0867,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0867,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0867,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0868,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0868,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0869,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0869,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0869,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0870,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0870,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0871,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0871,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0872,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0872,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0872,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0873,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0873,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0873,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0874,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0874,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0875,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0875,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0875,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0876,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0876,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0876,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0877,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0877,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0877,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0878,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0878,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0879,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0879,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0879,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0880,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0880,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0880,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0881,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0881,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0881,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0882,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0882,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0883,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0883,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0883,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0884,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0884,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0885,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0885,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0885,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0886,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0886,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0886,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0887,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0887,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0888,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0888,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0888,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0889,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0889,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0889,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0890,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0890,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0890,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0891,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0891,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0891,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0892,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0892,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0893,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0893,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0893,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0894,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0894,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0894,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0895,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0895,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0896,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0896,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0896,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0897,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0897,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0897,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0898,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0898,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0899,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0899,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0900,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0900,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0901,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0901,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0901,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0902,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0902,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0902,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0903,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0903,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0903,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0904,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0904,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0904,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0905,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0905,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0905,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0906,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0906,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0907,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0907,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0907,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0908,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0908,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0909,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0909,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0910,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0910,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0911,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0911,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0911,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0912,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0912,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0913,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0913,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0913,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0914,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0914,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0914,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0915,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0915,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0915,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0916,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0916,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0917,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0917,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0917,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0918,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0918,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0919,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0919,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0919,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0920,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0920,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0921,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0921,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0922,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0922,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0922,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0923,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0923,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0924,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0924,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0924,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0925,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0925,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0926,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0926,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0927,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0927,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0928,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0928,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0928,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0929,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0929,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0929,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0930,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0930,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0931,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0931,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0932,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0932,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0933,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0933,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0933,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0934,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0934,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0935,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0935,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0936,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0936,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0937,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0937,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0938,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0938,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0939,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0939,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0939,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0940,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0940,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0941,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0941,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0941,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0942,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0942,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0942,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0943,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0943,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0943,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0944,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0944,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0945,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0945,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0946,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0946,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0947,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0947,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0947,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0948,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0948,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0948,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0949,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0949,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0950,Computer Network Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0950,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0951,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0951,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0951,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0952,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0952,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0952,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0953,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0953,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0953,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0954,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0954,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0955,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0955,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0955,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0956,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0956,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0956,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0957,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0957,Computer Hardware Engineers,1,SYNTHETIC
+SYNTHETIC_S0957,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0958,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0958,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0959,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0959,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0959,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0960,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0960,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0961,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0961,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0961,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0962,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0962,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0963,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0963,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0964,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0964,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0964,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0965,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0965,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0965,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0966,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0966,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0967,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0967,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0967,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0968,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0968,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0968,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0969,Information Security Analysts,1,SYNTHETIC
+SYNTHETIC_S0969,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0970,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0970,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0971,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0971,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0971,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0972,Data Warehousing Specialists,1,SYNTHETIC
+SYNTHETIC_S0972,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0973,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0973,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0973,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0974,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0974,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0975,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0975,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0976,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0976,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0977,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0977,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0978,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0978,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0979,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0979,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0980,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0980,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0980,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0981,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0981,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0982,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0982,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0983,Data Scientists,1,SYNTHETIC
+SYNTHETIC_S0983,Computer and Information Research Scientists,1,SYNTHETIC
+SYNTHETIC_S0984,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0984,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0984,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0985,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0985,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0986,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0986,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0987,Software Developers,1,SYNTHETIC
+SYNTHETIC_S0987,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0988,"Computer Science Teachers, Postsecondary",1,SYNTHETIC
+SYNTHETIC_S0988,"Electronics Engineers, Except Computer",1,SYNTHETIC
+SYNTHETIC_S0988,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0989,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0989,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0990,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0990,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0990,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0991,Database Administrators,1,SYNTHETIC
+SYNTHETIC_S0991,Database Architects,1,SYNTHETIC
+SYNTHETIC_S0992,Web Administrators,1,SYNTHETIC
+SYNTHETIC_S0992,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0992,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0993,Information Security Engineers,1,SYNTHETIC
+SYNTHETIC_S0993,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0993,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0994,Web and Digital Interface Designers,1,SYNTHETIC
+SYNTHETIC_S0994,Web Developers,1,SYNTHETIC
+SYNTHETIC_S0994,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0995,Clinical Data Managers,1,SYNTHETIC
+SYNTHETIC_S0995,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0995,Computer Systems Engineers/Architects,1,SYNTHETIC
+SYNTHETIC_S0996,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0996,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0996,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0997,Computer Programmers,1,SYNTHETIC
+SYNTHETIC_S0997,Software Quality Assurance Analysts and Testers,1,SYNTHETIC
+SYNTHETIC_S0997,Computer Systems Analysts,1,SYNTHETIC
+SYNTHETIC_S0998,Network and Computer Systems Administrators,1,SYNTHETIC
+SYNTHETIC_S0998,Computer Network Architects,1,SYNTHETIC
+SYNTHETIC_S0998,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0999,Information Technology Project Managers,1,SYNTHETIC
+SYNTHETIC_S0999,Computer User Support Specialists,1,SYNTHETIC
+SYNTHETIC_S0999,Computer Systems Analysts,1,SYNTHETIC

@@ -1,0 +1,38 @@
+{
+  "data_source": "SYNTHETIC",
+  "backend": "pyg",
+  "seed": 42,
+  "n_students_train": 700,
+  "n_students_val": 150,
+  "n_students_test": 150,
+  "alpha": 0.6,
+  "top_k": 3,
+  "hyperparams": {
+    "gcn_epochs": 40,
+    "gcn_lr": 0.003,
+    "gcn_hidden": 64,
+    "gcn_out": 32,
+    "gmf_epochs": 175,
+    "gmf_lr": 0.01,
+    "gmf_weight_decay": 0.0001,
+    "gmf_neg_k": 4,
+    "gmf_emb": 32
+  },
+  "gcn": {
+    "precision@3": 0.5822,
+    "recall@3": 0.7167,
+    "ndcg@3": 0.7095
+  },
+  "gmf": {
+    "precision@3": 0.5467,
+    "recall@3": 0.6767,
+    "ndcg@3": 0.6463
+  },
+  "fused": {
+    "precision@3": 0.62,
+    "recall@3": 0.7611,
+    "ndcg@3": 0.7446
+  },
+  "training_seconds": 2.6,
+  "warning": "Metrics are on SYNTHETIC data and are NOT real-world accuracy."
+}

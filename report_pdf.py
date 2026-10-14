@@ -6,6 +6,8 @@ Public API:
 """
 
 import io
+import json
+import os
 from reportlab.lib.pagesizes import letter
 from reportlab.lib import colors
 from reportlab.platypus import (
@@ -184,20 +186,49 @@ def build_pdf(res: dict) -> bytes:
 
     # 2. Methodology & Scoring Weights
     story.append(Paragraph("2. Methodology & Recommendation Scoring", h1_style))
-    w_info = "Content / Graph / Demand Weights"
-    if res.get("cards") and res["cards"][0].get("rec", {}).get("weights"):
-        w = res["cards"][0]["rec"]["weights"]
-        w_info = f"<b>Content (Skill Similarity):</b> {w.get('content', 0.45):.0%} &nbsp;|&nbsp; <b>Graph (Affinity):</b> {w.get('graph', 0.30):.0%} &nbsp;|&nbsp; <b>Demand (India Job Market):</b> {w.get('demand', 0.25):.0%}"
-    story.append(Paragraph(w_info, body_style))
+    alpha_val = float(res.get("alpha", 0.6))
+    active_mode = res.get("mode")
+    if not active_mode and res.get("cards"):
+        active_mode = res["cards"][0].get("rec", {}).get("mode")
+    if not active_mode:
+        active_mode = "GCN + GMF (trained on synthetic data)"
+
+    mode_info = (f"<b>Engine Mode:</b> {_clean_text(active_mode)} &nbsp;|&nbsp; "
+                 f"<b>Fusion Weight α (GCN):</b> {alpha_val:.2f} &nbsp;|&nbsp; "
+                 f"<b>(1 - α) GMF:</b> {1.0 - alpha_val:.2f}")
+    story.append(Paragraph(mode_info, body_style))
+    story.append(Spacer(1, 3))
+
+    # Read models/metrics.json if present
+    metrics_path = os.path.join(os.path.dirname(__file__), "models", "metrics.json")
+    if os.path.exists(metrics_path):
+        try:
+            with open(metrics_path, "r", encoding="utf-8") as _mf:
+                mdata = json.load(_mf)
+            gcn_m = mdata.get("gcn", {})
+            gmf_m = mdata.get("gmf", {})
+            fused_m = mdata.get("fused", {})
+            metrics_summary = (
+                f"<b>Offline Model Metrics (Evaluated on SYNTHETIC student data):</b><br/>"
+                f"• GCN: Precision@3={gcn_m.get('precision@3', 0):.2%}, Recall@3={gcn_m.get('recall@3', 0):.2%}, NDCG@3={gcn_m.get('ndcg@3', 0):.2%}<br/>"
+                f"• GMF: Precision@3={gmf_m.get('precision@3', 0):.2%}, Recall@3={gmf_m.get('recall@3', 0):.2%}, NDCG@3={gmf_m.get('ndcg@3', 0):.2%}<br/>"
+                f"• Fused (α={mdata.get('alpha', alpha_val):.2f}): Precision@3={fused_m.get('precision@3', 0):.2%}, Recall@3={fused_m.get('recall@3', 0):.2%}, NDCG@3={fused_m.get('ndcg@3', 0):.2%}<br/>"
+                f"<i>Warning: {_clean_text(mdata.get('warning', 'Metrics are on SYNTHETIC data and are NOT real-world accuracy.'))}</i>"
+            )
+            story.append(Paragraph(metrics_summary, body_style))
+        except Exception:
+            story.append(Paragraph("Trained-model metrics file could not be parsed.", body_style))
+    else:
+        story.append(Paragraph("No trained-model metrics are available.", body_style))
     story.append(Spacer(1, 4))
 
     # Top 3 Careers Table
     top_careers_data = [
         [Paragraph("<b>Rank</b>", table_cell_bold),
          Paragraph("<b>Career Path</b>", table_cell_bold),
-         Paragraph("<b>Overall Match</b>", table_cell_bold),
-         Paragraph("<b>Skill Sim.</b>", table_cell_bold),
-         Paragraph("<b>Graph Affin.</b>", table_cell_bold),
+         Paragraph("<b>Fused Match</b>", table_cell_bold),
+         Paragraph("<b>GCN Score</b>", table_cell_bold),
+         Paragraph("<b>GMF Score</b>", table_cell_bold),
          Paragraph("<b>India Demand</b>", table_cell_bold)]
     ]
     for c in res.get("cards", []):
@@ -205,9 +236,9 @@ def build_pdf(res: dict) -> bytes:
         top_careers_data.append([
             Paragraph(f"#{r.get('rank', '-')}", table_cell_style),
             Paragraph(f"<b>{_clean_text(r.get('career', ''))}</b>", table_cell_style),
-            Paragraph(f"{r.get('match_score', 0):.1%}", table_cell_style),
-            Paragraph(f"{r.get('content_score', 0):.1%}", table_cell_style),
-            Paragraph(f"{r.get('graph_score', 0):.1%}", table_cell_style),
+            Paragraph(f"{r.get('final_score', r.get('match_score', 0)):.1%}", table_cell_style),
+            Paragraph(f"{r.get('gcn_score', r.get('content_score', 0)):.1%}", table_cell_style),
+            Paragraph(f"{r.get('gmf_score', r.get('graph_score', 0)):.1%}", table_cell_style),
             Paragraph(f"{r.get('india_demand', 0):.1%}", table_cell_style),
         ])
     t_top = Table(top_careers_data, colWidths=[0.6 * inch, 2.8 * inch, 1.0 * inch, 1.0 * inch, 1.0 * inch, 1.0 * inch])
