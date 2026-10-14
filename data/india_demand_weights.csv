@@ -1,0 +1,154 @@
+entity,career,frequency,source
+tech:Oracle Database,Clinical Data Managers,1.0,sample postings
+tech:R,Clinical Data Managers,1.0,sample postings
+tech:SAS,Clinical Data Managers,1.0,sample postings
+tech:SQL,Clinical Data Managers,1.0,sample postings
+tech:C,Computer Hardware Engineers,1.0,sample postings
+tech:C++,Computer Hardware Engineers,1.0,sample postings
+tech:MATLAB,Computer Hardware Engineers,1.0,sample postings
+tech:Python,Computer Hardware Engineers,1.0,sample postings
+tech:Ansible,Computer Network Architects,1.0,sample postings
+tech:BGP,Computer Network Architects,1.0,sample postings
+tech:Cisco IOS,Computer Network Architects,1.0,sample postings
+tech:Firewall,Computer Network Architects,1.0,sample postings
+tech:Linux,Computer Network Architects,1.0,sample postings
+tech:Cisco IOS,Computer Network Support Specialists,1.0,sample postings
+tech:Connectivity,Computer Network Support Specialists,1.0,sample postings
+tech:Firewall,Computer Network Support Specialists,1.0,sample postings
+tech:Linux,Computer Network Support Specialists,1.0,sample postings
+tech:Wireshark,Computer Network Support Specialists,1.0,sample postings
+tech:C++,Computer Programmers,1.0,sample postings
+tech:Git,Computer Programmers,1.0,sample postings
+tech:Java,Computer Programmers,1.0,sample postings
+tech:Linux,Computer Programmers,1.0,sample postings
+tech:Python,Computer Programmers,1.0,sample postings
+tech:Version control,Computer Programmers,1.0,sample postings
+knowledge:Mathematics,"Computer Science Teachers, Postsecondary",1.0,sample postings
+skill:Mathematics,"Computer Science Teachers, Postsecondary",1.0,sample postings
+skill:Science,"Computer Science Teachers, Postsecondary",1.0,sample postings
+tech:Java,"Computer Science Teachers, Postsecondary",1.0,sample postings
+tech:Python,"Computer Science Teachers, Postsecondary",1.0,sample postings
+tech:SQL,"Computer Science Teachers, Postsecondary",1.0,sample postings
+tech:Atlassian JIRA,Computer Systems Analysts,1.0,sample postings
+tech:Microsoft Visio,Computer Systems Analysts,1.0,sample postings
+tech:SQL,Computer Systems Analysts,1.0,sample postings
+tech:Tableau,Computer Systems Analysts,1.0,sample postings
+tech:AWS,Computer Systems Engineers/Architects,1.0,sample postings
+tech:Docker,Computer Systems Engineers/Architects,1.0,sample postings
+tech:IBM Terraform,Computer Systems Engineers/Architects,1.0,sample postings
+tech:Azure,Computer Systems Engineers/Architects,0.5,sample postings
+tech:Git,Computer Systems Engineers/Architects,0.5,sample postings
+tech:Jenkins CI,Computer Systems Engineers/Architects,0.5,sample postings
+tech:Kubernetes,Computer Systems Engineers/Architects,0.5,sample postings
+tech:Linux,Computer Systems Engineers/Architects,0.5,sample postings
+skill:Speaking,Computer User Support Specialists,1.0,sample postings
+tech:Active directory,Computer User Support Specialists,1.0,sample postings
+tech:Atlassian JIRA,Computer User Support Specialists,1.0,sample postings
+tech:Linux,Computer User Support Specialists,1.0,sample postings
+tech:Microsoft Active Directory,Computer User Support Specialists,1.0,sample postings
+tech:SQL,Computer User Support Specialists,1.0,sample postings
+knowledge:Mathematics,Computer and Information Research Scientists,1.0,sample postings
+skill:Mathematics,Computer and Information Research Scientists,1.0,sample postings
+tech:Hugging Face,Computer and Information Research Scientists,1.0,sample postings
+tech:NumPy,Computer and Information Research Scientists,1.0,sample postings
+tech:PyTorch,Computer and Information Research Scientists,1.0,sample postings
+tech:Python,Computer and Information Research Scientists,1.0,sample postings
+tech:TensorFlow,Computer and Information Research Scientists,1.0,sample postings
+tech:Python,Data Scientists,1.0,sample postings
+tech:PyTorch,Data Scientists,0.6667,sample postings
+tech:SQL,Data Scientists,0.6667,sample postings
+tech:Tableau,Data Scientists,0.6667,sample postings
+tech:AWS,Data Scientists,0.3333,sample postings
+tech:Docker,Data Scientists,0.3333,sample postings
+tech:Microsoft Power BI,Data Scientists,0.3333,sample postings
+tech:Scikit-learn,Data Scientists,0.3333,sample postings
+tech:Spark,Data Scientists,0.3333,sample postings
+tech:TensorFlow,Data Scientists,0.3333,sample postings
+tech:pandas,Data Scientists,0.3333,sample postings
+tech:Airflow,Data Warehousing Specialists,1.0,sample postings
+tech:Kafka,Data Warehousing Specialists,1.0,sample postings
+tech:Python,Data Warehousing Specialists,1.0,sample postings
+tech:SQL,Data Warehousing Specialists,1.0,sample postings
+tech:Snowflake,Data Warehousing Specialists,1.0,sample postings
+tech:Spark,Data Warehousing Specialists,1.0,sample postings
+tech:Database,Database Administrators,1.0,sample postings
+tech:Linux,Database Administrators,1.0,sample postings
+tech:MySQL,Database Administrators,1.0,sample postings
+tech:Oracle Database,Database Administrators,1.0,sample postings
+tech:PostgreSQL,Database Administrators,1.0,sample postings
+tech:SQL,Database Administrators,1.0,sample postings
+tech:Airflow,Database Architects,1.0,sample postings
+tech:Database design,Database Architects,1.0,sample postings
+tech:Oracle Database,Database Architects,1.0,sample postings
+tech:PostgreSQL,Database Architects,1.0,sample postings
+tech:SQL,Database Architects,1.0,sample postings
+tech:Snowflake,Database Architects,1.0,sample postings
+skill:Speaking,"Electronics Engineers, Except Computer",1.0,sample postings
+tech:C,"Electronics Engineers, Except Computer",1.0,sample postings
+tech:C++,"Electronics Engineers, Except Computer",1.0,sample postings
+tech:MATLAB,"Electronics Engineers, Except Computer",1.0,sample postings
+tech:Python,"Electronics Engineers, Except Computer",1.0,sample postings
+tech:Firewall,Information Security Analysts,1.0,sample postings
+tech:Linux,Information Security Analysts,1.0,sample postings
+tech:Kali Linux,Information Security Analysts,0.5,sample postings
+tech:Metasploit,Information Security Analysts,0.5,sample postings
+tech:Python,Information Security Analysts,0.5,sample postings
+tech:Splunk Enterprise,Information Security Analysts,0.5,sample postings
+tech:Tenable Nessus,Information Security Analysts,0.5,sample postings
+tech:Wireshark,Information Security Analysts,0.5,sample postings
+tech:AWS,Information Security Engineers,1.0,sample postings
+tech:IBM Terraform,Information Security Engineers,1.0,sample postings
+tech:Kubernetes,Information Security Engineers,1.0,sample postings
+tech:Linux,Information Security Engineers,1.0,sample postings
+tech:Python,Information Security Engineers,1.0,sample postings
+tech:Atlassian JIRA,Information Technology Project Managers,1.0,sample postings
+tech:Microsoft Project,Information Technology Project Managers,1.0,sample postings
+tech:Ansible,Network and Computer Systems Administrators,1.0,sample postings
+tech:Bash,Network and Computer Systems Administrators,1.0,sample postings
+tech:Linux,Network and Computer Systems Administrators,1.0,sample postings
+tech:Microsoft PowerShell,Network and Computer Systems Administrators,1.0,sample postings
+tech:VMware,Network and Computer Systems Administrators,1.0,sample postings
+tech:Docker,Software Developers,0.6667,sample postings
+tech:Git,Software Developers,0.6667,sample postings
+tech:Node.js,Software Developers,0.6667,sample postings
+tech:RESTful API,Software Developers,0.6667,sample postings
+tech:API,Software Developers,0.3333,sample postings
+tech:AWS,Software Developers,0.3333,sample postings
+tech:Java,Software Developers,0.3333,sample postings
+tech:Jenkins CI,Software Developers,0.3333,sample postings
+tech:Kubernetes,Software Developers,0.3333,sample postings
+tech:MongoDB,Software Developers,0.3333,sample postings
+tech:PostgreSQL,Software Developers,0.3333,sample postings
+tech:React,Software Developers,0.3333,sample postings
+tech:SQL,Software Developers,0.3333,sample postings
+tech:Spring Boot,Software Developers,0.3333,sample postings
+tech:TypeScript,Software Developers,0.3333,sample postings
+tech:API,Software Quality Assurance Analysts and Testers,1.0,sample postings
+tech:Atlassian JIRA,Software Quality Assurance Analysts and Testers,1.0,sample postings
+tech:Postman,Software Quality Assurance Analysts and Testers,1.0,sample postings
+tech:RESTful API,Software Quality Assurance Analysts and Testers,1.0,sample postings
+tech:Selenium,Software Quality Assurance Analysts and Testers,1.0,sample postings
+tech:BASIC,Software Quality Assurance Analysts and Testers,0.5,sample postings
+tech:Java,Software Quality Assurance Analysts and Testers,0.5,sample postings
+tech:Jenkins CI,Software Quality Assurance Analysts and Testers,0.5,sample postings
+tech:SQL,Software Quality Assurance Analysts and Testers,0.5,sample postings
+tech:TestNG,Software Quality Assurance Analysts and Testers,0.5,sample postings
+tech:Bash,Web Administrators,1.0,sample postings
+tech:Linux,Web Administrators,1.0,sample postings
+tech:MySQL,Web Administrators,1.0,sample postings
+tech:Splunk Enterprise,Web Administrators,1.0,sample postings
+tech:Tomcat,Web Administrators,1.0,sample postings
+tech:CSS,Web Developers,1.0,sample postings
+tech:HTML,Web Developers,1.0,sample postings
+tech:JavaScript,Web Developers,1.0,sample postings
+tech:Git,Web Developers,0.5,sample postings
+tech:MySQL,Web Developers,0.5,sample postings
+tech:PHP,Web Developers,0.5,sample postings
+tech:RESTful API,Web Developers,0.5,sample postings
+tech:React,Web Developers,0.5,sample postings
+tech:WordPress,Web Developers,0.5,sample postings
+tech:Adobe Photoshop,Web and Digital Interface Designers,1.0,sample postings
+tech:Adobe XD,Web and Digital Interface Designers,1.0,sample postings
+tech:CSS,Web and Digital Interface Designers,1.0,sample postings
+tech:Figma,Web and Digital Interface Designers,1.0,sample postings
+tech:HTML,Web and Digital Interface Designers,1.0,sample postings

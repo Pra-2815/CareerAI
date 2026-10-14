@@ -113,6 +113,10 @@ with st.sidebar:
     w_demand = st.slider("India demand weight", 0.0, 0.5, 0.25, 0.05,
                          help="How strongly the India job-market demand prior influences the ranking "
                               "(the 'India re-weighting' of this project). 0 = skills only.")
+    beta = st.slider("Skill-demand reweighting beta", 0.0, 1.0, 0.5, 0.1,
+                     help="Weight multiplier for technology edges: weight * (1 + beta * frequency). "
+                          "Source: " + KG.demand_source + ". 0 = manual prior only.")
+    st.caption(f"Demand data source: **{esc(KG.demand_source)}**")
     alpha = st.slider("Fusion weight alpha (GCN vs GMF)", 0.0, 1.0, 0.6, 0.05,
                       help="Weight given to GCN (graph embeddings) vs GMF (collaborative filtering on skills). "
                            "1.0 = pure GCN, 0.0 = pure GMF, 0.6 = recommended hybrid.")
@@ -153,11 +157,11 @@ def split_custom(text: str):
     return [t.strip() for t in str(text).replace("\n", ",").split(",") if t.strip()]
 
 
-def run_recommendation(profile: dict, skills: list, explicit_skills: bool = False, alpha: float = 0.6):
+def run_recommendation(profile: dict, skills: list, explicit_skills: bool = False, alpha: float = 0.6, beta: float = 0.5):
     """Compute everything for the top-3 careers and return a plain dict (stored in session_state)."""
     resolved = KG.resolve_skills(skills)
     svec = KG.student_vector(resolved)
-    ranked_all = rank_careers_fused(svec, top_k=None, alpha=alpha, w_demand=w_demand)
+    ranked_all = rank_careers_fused(svec, top_k=None, alpha=alpha, w_demand=w_demand, beta=beta)
     top = ranked_all[:3]
     active_mode = top[0].get("mode", "GCN + GMF (trained on synthetic data)") if top else "Baseline (not trained)"
     skills_profile = dict(profile)
@@ -187,7 +191,8 @@ def run_recommendation(profile: dict, skills: list, explicit_skills: bool = Fals
                       "gap_table": gap_table, "roadmap": roadmap})
     return {"profile": profile, "skills": skills, "resolved": resolved, "cards": cards,
             "all": ranked_all, "w_demand": w_demand, "hours_per_week": hours_per_week,
-            "alpha": alpha, "mode": active_mode,
+            "alpha": alpha, "beta": beta, "mode": active_mode,
+            "demand_source": KG.demand_source,
             "rag_label": idx.label, "rag_note": idx.note}
 
 
@@ -283,7 +288,7 @@ with tab_main:
         _explicit = (mode.startswith("✍️") or (mode.startswith("📁") and skills))
         try:
             with st.spinner("Ranking careers, retrieving job-market evidence, writing explanations…"):
-                st.session_state["results"] = run_recommendation(profile, skills, explicit_skills=_explicit, alpha=alpha)
+                st.session_state["results"] = run_recommendation(profile, skills, explicit_skills=_explicit, alpha=alpha, beta=beta)
         except Exception as e:                                         # never show a traceback in a demo
             st.session_state.pop("results", None)
             st.error(f"Something went wrong while computing the recommendation: {type(e).__name__}: {e}")
@@ -297,8 +302,11 @@ with tab_main:
                     unsafe_allow_html=True)
         active_mode = res.get("mode", "GCN + GMF (trained on synthetic data)")
         active_alpha = res.get("alpha", 0.6)
+        active_demand_source = res.get("demand_source", KG.demand_source)
+        active_beta = res.get("beta", 0.5)
         st.caption(f"**Recommendation Mode:** `{esc(active_mode)}` &nbsp;|&nbsp; "
-                   f"**Fusion weight α (GCN):** {active_alpha:.2f} &nbsp;|&nbsp; **(1 - α) GMF:** {1.0 - active_alpha:.2f}")
+                   f"**Fusion weight α (GCN):** {active_alpha:.2f} &nbsp;|&nbsp; **(1 - α) GMF:** {1.0 - active_alpha:.2f} &nbsp;|&nbsp; "
+                   f"**Demand source:** `{esc(active_demand_source)}` (β={active_beta:.1f})")
         for c in res["cards"]:
             r = c["rec"]
             final_val = r.get("final_score", r["match_score"])
@@ -318,7 +326,7 @@ with tab_main:
             gmf_val = r.get("gmf_score", r.get("graph_score", 0.0))
             final_val = r.get("final_score", r.get("match_score", 0.0))
             st.markdown(f"""<div class="career-card"><h3>#{r['rank']} &nbsp; {esc(r['career'])}</h3>
-{badges([f"Match {r['match_score']:.0%}"], 'b-blue')}{badges([f"Final Fused {final_val:.0%}"], 'b-blue')}{badges([f"GCN Score {gcn_val:.0%}"], 'b-green')}{badges([f"GMF Score {gmf_val:.0%}"], 'b-grey')}{badges([f"India demand {r['india_demand']:.0%}"], 'b-orange')}
+{badges([f"Match {r['match_score']:.0%}"], 'b-blue')}{badges([f"Final Fused {final_val:.0%}"], 'b-blue')}{badges([f"GCN Score {gcn_val:.0%}"], 'b-green')}{badges([f"GMF Score {gmf_val:.0%}"], 'b-grey')}{badges([f"India demand {r['india_demand']:.0%} ({r.get('demand_source', active_demand_source)})"], 'b-orange')}
 </div>""", unsafe_allow_html=True)
 
             with st.expander(f"🔍 Full breakdown — {r['career']}", expanded=(r["rank"] == 1)):

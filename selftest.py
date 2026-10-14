@@ -590,6 +590,54 @@ def t_llm_filter_deterministic_fallback():
     return "Deterministic fallback triggered; top-3 High-priority skills used; hallucinations absent"
 
 
+def t_india_demand_reweighting():
+    """Verify India skill-demand weights computation, frequency schema, and edge reweighting."""
+    import os
+    import pandas as pd
+    from kg import get_kg
+    from recommender import rank_careers
+
+    weights_path = os.path.join("data", "india_demand_weights.csv")
+    assert os.path.exists(weights_path), f"Missing {weights_path}"
+    df = pd.read_csv(weights_path)
+    assert not df.empty, f"{weights_path} is empty"
+
+    # 1. Schema check
+    required_cols = {"entity", "career", "frequency", "source"}
+    assert required_cols.issubset(set(df.columns)), f"Missing columns in {weights_path}: {required_cols - set(df.columns)}"
+
+    # 2. Source values must be 'sample postings' or 'imported'
+    sources = set(df["source"].dropna().unique())
+    assert sources.issubset({"sample postings", "imported"}), f"Invalid source values: {sources}"
+
+    # 3. Frequency ranges
+    freqs = df["frequency"]
+    assert (freqs >= 0.0).all() and (freqs <= 1.0).all(), "Frequencies must be between 0.0 and 1.0"
+
+    # 4. Reweighting check in kg.py
+    kg = get_kg()
+    assert kg.demand_source in ("sample postings", "imported", "manual prior (fallback)")
+
+    # Find a career and entity with frequency > 0
+    row = df[df["frequency"] > 0].iloc[0]
+    car = row["career"]
+    ent = row["entity"]
+    freq = float(row["frequency"])
+
+    w_base = kg.career_weight(car, ent, beta=0.0)
+    w_reweighted = kg.career_weight(car, ent, beta=0.5)
+    expected = round(w_base * (1.0 + 0.5 * freq), 4)
+    assert round(w_reweighted, 4) == expected, f"Expected {expected}, got {round(w_reweighted, 4)}"
+    assert w_reweighted > w_base, f"Reweighted weight {w_reweighted} should be > base weight {w_base}"
+
+    # 5. Recommender ranking runs and returns demand_source
+    vec = kg.student_vector(kg.resolve_skills(["Python", "SQL"]))
+    ranked = rank_careers(vec, top_k=3, beta=0.5)
+    assert len(ranked) == 3
+    assert "demand_source" in ranked[0]
+    return f"{len(df)} weights loaded; source='{kg.demand_source}'; edge reweighting verified"
+
+
 print("CareerAI self-test\n" + "-" * 40)
 for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("Skill normalisation", t_resolve),
              ("Career ranking", t_rank), ("RAG retrieval", t_rag), ("Resume parsing", t_resume),
@@ -605,7 +653,8 @@ for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("
              ("Action step evidence filter [llm]", t_llm_step_evidence_filter),
              ("Filter: alias match kept [llm]", t_llm_filter_alias_match),
              ("Filter: unsupported skill removed [llm]", t_llm_filter_rust_removed),
-             ("Filter: deterministic fallback [llm]", t_llm_filter_deterministic_fallback)]:
+             ("Filter: deterministic fallback [llm]", t_llm_filter_deterministic_fallback),
+             ("India demand reweighting [kg/recommender]", t_india_demand_reweighting)]:
     check(n, f)
 print("-" * 40)
 print("ALL CHECKS PASSED - you are ready to run:  python -m streamlit run app.py" if all(results)

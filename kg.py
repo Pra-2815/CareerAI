@@ -226,6 +226,35 @@ class KnowledgeGraph:
         self._core_cache = {}
         self._vocab = None
 
+        # ---- India skill-demand weights ---------------------------------
+        self.beta = 0.5
+        self.demand_weights = {}    # (occ, entity) -> freq, (occ, name) -> freq
+        self.demand_source = "manual prior (fallback)"
+        demand_csv = os.path.join(data_dir, "india_demand_weights.csv")
+        if os.path.exists(demand_csv):
+            try:
+                d_df = pd.read_csv(demand_csv).fillna("")
+                if not d_df.empty:
+                    sources = set(d_df["source"].dropna().unique())
+                    if "imported" in sources:
+                        self.demand_source = "imported"
+                    elif "sample postings" in sources:
+                        self.demand_source = "sample postings"
+                    else:
+                        self.demand_source = list(sources)[0] if sources else "manual prior (fallback)"
+                    for r in d_df.itertuples():
+                        car = str(r.career)
+                        ent = str(r.entity)
+                        fr = float(r.frequency)
+                        self.demand_weights[(car, ent)] = fr
+                        _, name = self.split_key(ent)
+                        if name:
+                            self.demand_weights[(car, name)] = fr
+                            self.demand_weights[(car, f"tech:{name}")] = fr
+            except Exception:
+                pass
+
+
     # ------------------------------------------------------------------ helpers
     def _occ_entities(self, occ):
         yield from (f"skill:{k}" for k in self.skills[occ])
@@ -334,22 +363,49 @@ class KnowledgeGraph:
         v.update(resolved["direct"])
         return v
 
+    def get_demand_frequency(self, occ: str, key_or_name: str) -> float:
+        """Return the observed posting frequency for this entity under this career (0.0 if none)."""
+        if (occ, key_or_name) in self.demand_weights:
+            return self.demand_weights[(occ, key_or_name)]
+        t, name = self.split_key(key_or_name)
+        if name and (occ, name) in self.demand_weights:
+            return self.demand_weights[(occ, name)]
+        if name and (occ, f"tech:{name}") in self.demand_weights:
+            return self.demand_weights[(occ, f"tech:{name}")]
+        return 0.0
+
     # ------------------------------------------------------------ career data
-    def career_weight(self, occ: str, key: str) -> float:
+    def career_weight(self, occ: str, key: str, beta: float | None = None) -> float:
         """Weight of an entity inside a career profile.
         tech      : IDF x market multiplier (In-Demand x2, Hot x1.5 on top of 1; unflagged = 0.6)
-        skill     : IDF x importance/5        knowledge: IDF x importance/5"""
+        skill     : IDF x importance/5        knowledge: IDF x importance/5
+
+        Reweighted by India skill-demand frequency:
+        weight * (1 + beta * frequency), beta configurable (default 0.5).
+        Falls back to base weight when beta=0 or frequency=0.
+        """
+        if beta is None:
+            beta = self.beta
         t, name = self.split_key(key)
         idf = self.idf[key]
         if t == "tech":
-            hot, ind = self.tech[occ][name]
+            hot, ind = self.tech[occ].get(name, (0, 0))
             mult = 0.6 if not (hot or ind) else (1.0 + 1.0 * ind + 0.5 * hot)
-            return idf * mult
+            w = idf * mult
+            freq = self.get_demand_frequency(occ, key)
+            if freq > 0 and beta > 0:
+                w = w * (1.0 + beta * freq)
+            return w
         if t == "skill":
-            return idf * self.skills[occ][name] / 5.0
+            importance = self.skills[occ].get(name, 1.0)
+            w = idf * importance / 5.0
+            freq = self.get_demand_frequency(occ, key)
+            if freq > 0 and beta > 0:
+                w = w * (1.0 + beta * freq)
+            return w
         return idf * self.knowledge[occ][name] / 5.0
 
-    def career_profile(self, occ: str) -> dict:
+    def career_profile(self, occ: str, beta: float | None = None) -> dict:
         """entity_key -> weight for one occupation.  ALL technologies are kept (rare security
         tools such as Kali Linux carry no O*NET flag but are the best discriminators); generic
         office software is dropped."""
@@ -358,7 +414,7 @@ class KnowledgeGraph:
             t, name = self.split_key(key)
             if t == "tech" and (name in TRIVIAL_TECH or self.tech_category.get(name) in TRIVIAL_CATEGORIES):
                 continue
-            prof[key] = self.career_weight(occ, key)
+            prof[key] = self.career_weight(occ, key, beta=beta)
         return prof
 
     def core_stack(self, occ: str, n: int = 15):

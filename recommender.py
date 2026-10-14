@@ -43,18 +43,19 @@ EVIDENCE_SKILLS = 5.0        # #recognised skills at which evidence is considere
 
 
 class _Model:
-    """Pre-computed matrices (built once per process)."""
+    """Pre-computed matrices (built once per beta)."""
 
-    def __init__(self):
+    def __init__(self, beta: float = 0.5):
         kg = get_kg()
         self.kg = kg
+        self.beta = beta
         self.occs = kg.occupations
         self.ents = kg.entities
         n_o, n_e = len(self.occs), len(self.ents)
 
         W = np.zeros((n_o, n_e))
         for i, occ in enumerate(self.occs):
-            for key, w in kg.career_profile(occ).items():
+            for key, w in kg.career_profile(occ, beta=beta).items():
                 W[i, kg.ent_index[key]] = w
         self.W = W
         self.idf = np.array([kg.idf[e] for e in self.ents])
@@ -102,17 +103,16 @@ class _Model:
         return (g / g.max()) * evidence
 
 
-_MODEL = None
+_MODELS: dict[float, _Model] = {}
 
 
-def _model() -> _Model:
-    global _MODEL
-    if _MODEL is None:
-        _MODEL = _Model()
-    return _MODEL
+def _model(beta: float = 0.5) -> _Model:
+    if beta not in _MODELS:
+        _MODELS[beta] = _Model(beta=beta)
+    return _MODELS[beta]
 
 
-def rank_careers(student_vec: dict, top_k: int = 3, w_demand: float = W_DEMAND):
+def rank_careers(student_vec: dict, top_k: int = 3, w_demand: float = W_DEMAND, beta: float = 0.5):
     """
     Rank all careers for a student.
 
@@ -121,12 +121,13 @@ def rank_careers(student_vec: dict, top_k: int = 3, w_demand: float = W_DEMAND):
         top_k      : number of careers to return (None = all)
         w_demand   : weight of the India-demand prior; the remaining weight is split between
                      content and graph in the default 45:30 ratio.
+        beta       : skill-demand reweighting factor (default 0.5; 0 = manual prior fallback)
 
     Returns: list of dicts
         {rank, career, match_score, content_score, graph_score, cosine_raw, india_demand,
-         readiness, n_matched}
+         demand_source, readiness, n_matched}
     """
-    m = _model()
+    m = _model(beta)
     kg = m.kg
     w_demand = float(min(max(w_demand, 0.0), 0.6))
     rest = 1.0 - w_demand
@@ -150,6 +151,8 @@ def rank_careers(student_vec: dict, top_k: int = 3, w_demand: float = W_DEMAND):
             "graph_score": float(round(graph[i], 4)),
             "cosine_raw": float(round(cos[i], 4)),
             "india_demand": demand,
+            "demand_source": kg.demand_source,
+            "beta": beta,
             "readiness": kg.readiness(occ, student_vec),
             "n_matched": len(kg.matched_entities(occ, student_vec)),
             "weights": {"content": round(w_c, 3), "graph": round(w_g, 3), "demand": round(w_demand, 3)},
@@ -267,6 +270,7 @@ def rank_careers_fused(
     top_k: int = 3,
     alpha: float = 0.6,
     w_demand: float = W_DEMAND,
+    beta: float = 0.5,
 ) -> list[dict]:
     """
     Rank careers using trained GCN + GMF models fused with fixed alpha.
@@ -284,13 +288,14 @@ def rank_careers_fused(
         gmf_score   : float  normalised GMF score (0-1)
         final_score : float  fused score (= match_score)
         mode        : str    which model was used
+        demand_source: str   data source of India demand weights
     """
     alpha = float(min(max(alpha, 0.0), 1.0))  # clamp
 
     cache = _load_fused_models()
     if not cache["ok"]:
         # Fallback: use baseline recommender and annotate
-        baseline = rank_careers(student_vec, top_k=top_k, w_demand=w_demand)
+        baseline = rank_careers(student_vec, top_k=top_k, w_demand=w_demand, beta=beta)
         mode = cache["mode"]
         for r in baseline:
             r["gcn_score"] = float(r["content_score"])   # best proxy available
@@ -355,6 +360,8 @@ def rank_careers_fused(
                 "graph_score": float(round(gmf_norm[i], 4)),    # GMF norm for compat
                 "cosine_raw":  float(round(float(gcn_raw[i]), 4)),
                 "india_demand": demand,
+                "demand_source": kg.demand_source,
+                "beta":        beta,
                 "readiness":   kg.readiness(occ, student_vec),
                 "n_matched":   len(kg.matched_entities(occ, student_vec)),
                 "weights":     {"gcn": round(alpha, 3), "gmf": round(1.0 - alpha, 3),
@@ -372,7 +379,7 @@ def rank_careers_fused(
         return results if top_k is None else results[:top_k]
 
     except Exception as exc:  # noqa: BLE001  – never crash the app
-        baseline = rank_careers(student_vec, top_k=top_k, w_demand=w_demand)
+        baseline = rank_careers(student_vec, top_k=top_k, w_demand=w_demand, beta=beta)
         mode = "Baseline (not trained)"
         for r in baseline:
             r["gcn_score"] = float(r["content_score"])
