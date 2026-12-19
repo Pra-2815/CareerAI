@@ -1,4 +1,4 @@
-"""
+﻿"""
 resume_parser.py - Student Profile Module.
 
 1. extract_text(file)        PDF / DOCX / TXT  ->  raw text   (pdfplumber, python-docx)
@@ -153,6 +153,81 @@ def extract_skills(text: str):
     return found
 
 
+def is_valid_resume(text: str) -> tuple[bool, str]:
+    """
+    Strictly validate resumes and reject research papers, assignments,
+    exams, syllabi, lecture notes, and unrelated documents.
+    Returns (is_valid, reason_message).
+    """
+    txt = (text or "").strip()
+    if len(txt) < 80:
+        return False, "The uploaded file does not contain enough resume content."
+
+    low = txt.lower()
+
+    # 1. Hard-reject research papers, templates, assignments, exams, and syllabi
+    paper_markers = re.findall(
+        r"\b(?:paper\s+title|co-?author(?:'s)?|author(?:'s)?\s+name|designation|"
+        r"abstract\s*:+|keywords\s*:|acknowledg(?:e)?ments?|references\s*:|"
+        r"ieee\s+format|journal|proceedings|methodology|proposed\s+(?:system|method|design)|"
+        r"experimental\s+results?|literature\s+survey|related\s+work|conclusion\s*:|"
+        r"issn|isbn|doi\s*:|vol\.?\s*\d+|issue\s*\d+)\b",
+        low,
+    )
+    if len(paper_markers) >= 2:
+        return (
+            False,
+            "This file appears to be a research paper or academic manuscript, not a resume. Please upload a valid resume (PDF, DOCX, or TXT).",
+        )
+
+    academic_markers = re.findall(
+        r"\b(?:assignments?(?:\s*[-\u2013]?\s*(?:i|ii|iii|1|2|3))?|submission\s+date|"
+        r"regulation\s*[:\-]?\s*[a-z0-9-]+|academic\s+year|class\s*&\s*semester|"
+        r"(?:i|ii|iii|iv|v|vi|vii|viii)\s+sem\b|question\s+paper|max\.?\s*marks|"
+        r"answer\s+any|part\s*[-\u2013]\s*[ab]\b|btl\b|co[1-6]\b|course\s+outcomes?|"
+        r"syllabus|lecture\s+notes|course\s+objectives?|unit\s*[-\u2013:]?\s*(?:i|ii|iii|iv|v|1|2|3|4|5)\b|"
+        r"module\s*[-\u2013:]?\s*\d+|text\s*books?|reference\s+books?|bibliography|"
+        r"theorem\s+\d+|learning\s+objectives?|table\s+of\s{0,3}contents|"
+        r"institute\s+of\s+technology|department\s+of|deratment\s+of|explain\s+about)\b",
+        low,
+    )
+
+    # 2. Require real resume structure (not just an "Email:" label on a paper template)
+    section_hits = len(re.findall(
+        r"(?im)(?:^|\n)\s*(?:summary|career\s+objective|objective|experience|work\s+experience|"
+        r"employment\s+history|projects?|education|academic\s+background|skills?|"
+        r"technical\s+skills?|certifications?|internships?|achievements?)\s*(?::|\n|$)",
+        low,
+    ))
+    has_real_email = bool(re.search(
+        r"(?<!\bid\b)\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b",
+        txt,
+    ))
+    has_phone = bool(re.search(r"(?:\+?\d[\d\s\-()]{8,}\d)", txt))
+    has_profile_url = bool(re.search(r"\b(?:github\.com|linkedin\.com)\b", low))
+    has_placeholder = bool(re.search(r"<\s*first\s+name\s*>|1author|2co-?author", low))
+
+    if has_placeholder:
+        return (
+            False,
+            "This file is a document template, not a personal resume. Please upload a valid resume.",
+        )
+
+    if len(academic_markers) >= 2 and section_hits < 2:
+        return (
+            False,
+            "This document appears to be lecture notes, a syllabus, or an assignment rather than a resume. Please upload a valid resume.",
+        )
+
+    resume_signals = section_hits + int(has_real_email) + int(has_phone) + int(has_profile_url)
+    if resume_signals < 2:
+        return (
+            False,
+            "Could not verify this file as a resume (missing standard resume sections or contact details).",
+        )
+
+    return True, ""
+
 def parse_resume(text: str) -> dict:
     """Raw resume text -> student profile dict."""
     text = text or ""
@@ -169,3 +244,7 @@ if __name__ == "__main__":
     Experience: 1 year as Data Science intern
     """
     print(parse_resume(sample))
+
+
+
+
