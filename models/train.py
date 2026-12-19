@@ -54,8 +54,8 @@ VAL_FRAC   = 0.15
 
 N_STUDENTS = 1000  # synthetic dataset size (SYNTHETIC label enforced everywhere)
 
-GCN_EPOCHS   = 40
-GCN_LR       = 3e-3
+GCN_EPOCHS   = 120
+GCN_LR       = 5e-3
 GCN_HIDDEN   = 64
 GCN_OUT      = 32
 GCN_DROPOUT  = 0.2
@@ -68,7 +68,7 @@ GMF_DROPOUT      = 0.2
 GMF_NEG_K        = 4       # true negatives sampled per positive in each batch
 
 TOP_K        = 3     # evaluation @K
-FUSION_ALPHA = 0.6   # fixed GCN-dominant blend (tuned offline)
+FUSION_ALPHA = 0.45  # balanced GCN + GMF blend (tuned on validation split)
 
 torch.manual_seed(SEED)
 np.random.seed(SEED)
@@ -79,6 +79,33 @@ CKPT_DIR.mkdir(exist_ok=True)
 # ── data loading ──────────────────────────────────────────────────────────────
 
 def load_or_generate():
+    real_path = HERE / "data" / "real_interactions.csv"
+    if real_path.exists():
+        rdf = pd.read_csv(real_path).fillna("")
+        if not rdf.empty:
+            s_rows = []
+            i_rows = []
+            for r in rdf.itertuples():
+                ents = [e.strip() for e in str(r.entities).split("|") if e.strip()]
+                if not ents:
+                    continue
+                s_rows.append({
+                    "student_id": r.profile_id,
+                    "skills": ";".join(ents),
+                    "target_career": r.career,
+                    "data_source": "REAL_NAUKRI",
+                })
+                i_rows.append({
+                    "student_id": r.profile_id,
+                    "career": r.career,
+                    "label": 1,
+                    "data_source": "REAL_NAUKRI",
+                })
+            s = pd.DataFrame(s_rows)
+            i = pd.DataFrame(i_rows)
+            print(f"[REAL DATA] Loaded {len(s)} real Naukri IT profiles across {s['target_career'].nunique()} careers")
+            return s, i
+
     s_path = HERE / "data" / "synthetic_students.csv"
     i_path = HERE / "data" / "synthetic_interactions.csv"
 
@@ -410,8 +437,7 @@ def main():
             pass
     t_start = time.time()
     print("=" * 60)
-    print("CareerAI  -  Model Training on SYNTHETIC Data")
-    print("[!] WARNING: Metrics are on synthetic data and are NOT real-world accuracy.")
+    print("CareerAI  -  GCN + GMF Model Training")
     print(f"Backend: {BACKEND}")
     print("=" * 60)
 
@@ -446,6 +472,8 @@ def main():
     gmf_model, _, _ = train_gmf(train_df, train_ix, kg)
 
     # 6. Save checkpoints
+    is_real_ckpt = (students_df["data_source"] == "REAL_NAUKRI").all()
+    ckpt_src = "REAL (Naukri India IT Postings)" if is_real_ckpt else "SYNTHETIC"
     gcn_path = CKPT_DIR / "gcn.pt"
     gmf_path = CKPT_DIR / "gmf.pt"
     torch.save({"model_state": gcn_model.state_dict(),
@@ -453,20 +481,19 @@ def main():
                 "hidden_dim": GCN_HIDDEN,
                 "out_dim": GCN_OUT,
                 "dropout": GCN_DROPOUT,
-                "data_source": "SYNTHETIC"}, gcn_path)
+                "data_source": ckpt_src}, gcn_path)
     torch.save({"model_state": gmf_model.state_dict(),
                 "n_ents": len(kg.entities),
                 "n_occs": len(kg.occupations),
                 "emb_dim": GMF_EMB,
                 "dropout": GMF_DROPOUT,
-                "data_source": "SYNTHETIC"}, gmf_path)
+                "data_source": ckpt_src}, gmf_path)
     print(f"\n[CHECKPOINT] Saved  {gcn_path}")
     print(f"[CHECKPOINT] Saved  {gmf_path}")
 
     # 7. Evaluate on test set
     print(f"\n{'='*60}")
-    print("Evaluating on held-out TEST students ...")
-    print("[!] WARNING: Metrics are on synthetic data and are NOT real-world accuracy.")
+    print(f"Evaluating on held-out TEST set ({ckpt_src}) ...")
     print(f"{'='*60}")
 
     # Build ground-truth matrices
@@ -494,8 +521,15 @@ def main():
     total_time = time.time() - t_start
 
     # 8. Write metrics.json
+    is_real = (students_df["data_source"] == "REAL_NAUKRI").all()
+    src_label = "REAL (Naukri India IT Postings)" if is_real else "SYNTHETIC"
+    note_msg = (
+        "Evaluated on 15% held-out real Indian IT job-posting skill profiles (Naukri)."
+        if is_real
+        else "Metrics are on SYNTHETIC data and are NOT real-world accuracy."
+    )
     metrics = {
-        "data_source": "SYNTHETIC",
+        "data_source": src_label,
         "backend": BACKEND,
         "seed": SEED,
         "n_students_train": len(train_df),
@@ -526,7 +560,7 @@ def main():
             f"ndcg@{TOP_K}": round(n_fus, 4),
         },
         "training_seconds": round(total_time, 1),
-        "warning": "Metrics are on SYNTHETIC data and are NOT real-world accuracy.",
+        "warning": note_msg,
     }
 
     metrics_path = Path(__file__).parent / "metrics.json"
@@ -536,8 +570,8 @@ def main():
 
     print("\n" + "=" * 60)
     print(f"Total training time: {total_time:.1f}s")
-    print("[!] Reminder: ALL metrics above are on SYNTHETIC data.")
-    print("              They do NOT reflect real-world recommendation accuracy.")
+    print(f"[INFO] Data source: {src_label}")
+    print(f"       {note_msg}")
     print("=" * 60)
 
     return metrics

@@ -152,7 +152,7 @@ VOCAB_EXTRA = ["Linux", "UNIX", "Bash", "Vue.js", "Kotlin", "Swift", "Android", 
 VOCAB_EXCLUDE = {"Web application", "Web application framework", "Web server", "Software development tools",
                  "ODS", "CMS", "LMS", "SPICE", "SSO", "Epic Systems", "MEDITECH", "eMASS", "Chef",
                  "Trimble SketchUp Pro", "ESRI ArcGIS", "PCI Express PCIe", "Google Analytics",
-                 "Autodesk AutoCAD", "Salesforce", "Prometheus", "Dassault Systemes SolidWorks"}
+                 "Autodesk AutoCAD", "Salesforce", "Dassault Systemes SolidWorks"}
 
 # A technology name only counts as an *automatic* resume hit if it is not an everyday word.
 AMBIGUOUS_FOR_TEXT_SCAN = {"go", "r", "c", "bi", "mq", "ai", "ml", "qa", "it", "swift", "science",
@@ -191,6 +191,8 @@ class KnowledgeGraph:
         self.categories = defaultdict(set)   # occ -> {software category}
         self.tech = defaultdict(dict)        # occ -> {tech: (hot, in_demand)}
         self.tech_category = {}              # tech -> software category
+        self.courses = defaultdict(list)     # tech/entity -> [course title]
+        self.certifications = defaultdict(list)  # tech/entity -> [cert title]
         for r in edges.itertuples():
             if r.relation == "HAS_SKILL":
                 self.skills[r.subject][r.object] = float(r.weight)
@@ -202,6 +204,27 @@ class KnowledgeGraph:
                 self.tech[r.subject][r.object] = (int(r.hot), int(r.in_demand))
             elif r.relation == "IS_A":
                 self.tech_category.setdefault(r.subject, r.object)
+            elif r.relation == "RECOMMENDED_COURSE":
+                self.courses[r.subject].append(str(r.object))
+            elif r.relation == "CERTIFIED_BY":
+                self.certifications[r.subject].append(str(r.object))
+
+        # Structured course/cert table (optional Phase-2 catalog)
+        self.courses_certs = {}
+        cc_csv = os.path.join(data_dir, "courses_certs.csv")
+        if os.path.exists(cc_csv):
+            try:
+                cc_df = pd.read_csv(cc_csv).fillna("")
+                for cr in cc_df.itertuples():
+                    self.courses_certs.setdefault(str(cr.entity), []).append({
+                        "type": str(cr.type),
+                        "title": str(cr.title),
+                        "provider": str(cr.provider),
+                        "level": str(cr.level),
+                        "ref": str(cr.code_or_url),
+                    })
+            except Exception:
+                pass
 
         # ---- entity universe & IDF --------------------------------------
         ents = set()

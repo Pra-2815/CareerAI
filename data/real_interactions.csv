@@ -1,0 +1,927 @@
+profile_id,career,entities,n_entities,source
+REAL_0001,Web Developers,tech:MySQL|tech:PHP|tech:Perl|tech:Python|tech:jQuery,5,Naukri India IT Posting
+REAL_0002,Full-Stack Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0003,Software Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0004,Software Quality Assurance Analysts and Testers,tech:API|tech:C#|tech:C++|tech:Java|tech:Linux|tech:Perl|tech:Python|tech:RESTful API|tech:Redis|tech:Selenium|tech:UNIX,11,Naukri India IT Posting
+REAL_0005,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:Node.js|tech:Tailwind CSS,7,Naukri India IT Posting
+REAL_0006,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,6,Naukri India IT Posting
+REAL_0007,Full-Stack Developers,tech:JavaScript|tech:MySQL|tech:UNIX,3,Naukri India IT Posting
+REAL_0008,Data Scientists,tech:Data analysis|tech:SAS,2,Naukri India IT Posting
+REAL_0009,Data Engineers,tech:Hadoop|tech:SAP,2,Naukri India IT Posting
+REAL_0010,UI/UX Designers,tech:Angular|tech:CSS|tech:Django|tech:HTML|tech:JSON|tech:Java|tech:JavaScript|tech:Python|tech:Tailwind CSS,9,Naukri India IT Posting
+REAL_0011,Software Developers,tech:C++|tech:Java,2,Naukri India IT Posting
+REAL_0012,Software Developers,tech:JSON|tech:Java|tech:XML,3,Naukri India IT Posting
+REAL_0013,Data Engineers,tech:Hadoop|tech:MongoDB|tech:NoSQL|tech:Node.js,4,Naukri India IT Posting
+REAL_0014,Software Quality Assurance Analysts and Testers,tech:UNIX|tech:XML,2,Naukri India IT Posting
+REAL_0015,Software Developers,tech:Java|tech:RESTful API|tech:SQL|tech:Spring Framework,4,Naukri India IT Posting
+REAL_0016,Software Developers,tech:C#|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:SQL|tech:Tailwind CSS,7,Naukri India IT Posting
+REAL_0017,Software Developers,tech:Angular|tech:Java,2,Naukri India IT Posting
+REAL_0018,UI/UX Designers,tech:Angular|tech:CSS|tech:Django|tech:HTML|tech:JSON|tech:Java|tech:JavaScript|tech:Python|tech:Tailwind CSS|tech:XML,10,Naukri India IT Posting
+REAL_0019,Web Developers,tech:Angular|tech:Java,2,Naukri India IT Posting
+REAL_0020,Data Engineers,tech:Hadoop|tech:SQL,2,Naukri India IT Posting
+REAL_0021,Software Developers,tech:Java|tech:Linux|tech:RESTful API|tech:SQL|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0022,Software Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0023,Software Developers,tech:JUnit|tech:Java|tech:Maven|tech:XML,4,Naukri India IT Posting
+REAL_0024,Software Developers,tech:Bootstrap|tech:CSS|tech:Docker|tech:HTML|tech:JUnit|tech:Java|tech:Maven|tech:Tailwind CSS|tech:jQuery,9,Naukri India IT Posting
+REAL_0025,Computer Systems Analysts,skill:Speaking|tech:SAP,2,Naukri India IT Posting
+REAL_0026,Software Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Node.js|tech:jQuery,6,Naukri India IT Posting
+REAL_0027,Software Developers,tech:C#|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0028,Software Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Node.js|tech:jQuery,6,Naukri India IT Posting
+REAL_0029,Software Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0030,Database Administrators,skill:Speaking|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0031,Computer Systems Analysts,tech:AWS|tech:Java,2,Naukri India IT Posting
+REAL_0032,Web Developers,tech:Angular|tech:Java,2,Naukri India IT Posting
+REAL_0033,Web Developers,tech:CSS|tech:Tailwind CSS,2,Naukri India IT Posting
+REAL_0034,Software Developers,tech:Java|tech:SQL,2,Naukri India IT Posting
+REAL_0035,Software Developers,tech:Django|tech:Oracle PL/SQL|tech:Python,3,Naukri India IT Posting
+REAL_0036,Software Developers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0037,Software Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:Microsoft SQL Server|tech:Microsoft Visual Studio|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0038,Software Developers,tech:Hadoop|tech:JSON|tech:Java|tech:MongoDB|tech:RESTful API,5,Naukri India IT Posting
+REAL_0039,Software Developers,tech:Java|tech:Linux|tech:RESTful API|tech:SQL|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0040,UI/UX Designers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0041,Software Developers,skill:Critical Thinking|tech:Java,2,Naukri India IT Posting
+REAL_0042,Software Developers,skill:Speaking|tech:API|tech:C#|tech:CSS|tech:HTML|tech:JavaScript|tech:RESTful API|tech:Tailwind CSS|tech:XML|tech:jQuery,10,Naukri India IT Posting
+REAL_0043,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0044,Software Developers,tech:AWS|tech:Azure|tech:C#|tech:C++|tech:MATLAB|tech:Python|tech:Shell script,7,Naukri India IT Posting
+REAL_0045,Full-Stack Developers,tech:Angular|tech:C#|tech:PostgreSQL|tech:jQuery,4,Naukri India IT Posting
+REAL_0046,Business Intelligence Analysts,skill:Critical Thinking|tech:SAS|tech:SQL,3,Naukri India IT Posting
+REAL_0047,Web Developers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0048,Computer User Support Specialists,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0049,Software Developers,tech:JUnit|tech:Java|tech:JavaScript|tech:Oracle Database|tech:Oracle PL/SQL|tech:Spring Framework,6,Naukri India IT Posting
+REAL_0050,Computer Systems Analysts,tech:AWS|tech:Java,2,Naukri India IT Posting
+REAL_0051,Software Quality Assurance Analysts and Testers,tech:Java|tech:SQL|tech:Selenium,3,Naukri India IT Posting
+REAL_0052,Machine Learning Engineers,knowledge:Mathematics|skill:Critical Thinking|skill:Mathematics,3,Naukri India IT Posting
+REAL_0053,Software Quality Assurance Analysts and Testers,tech:API|tech:Bash|tech:JMeter|tech:Python|tech:RESTful API,5,Naukri India IT Posting
+REAL_0054,Software Developers,tech:Java|tech:JavaScript|tech:MySQL|tech:Oracle Database|tech:Spring Framework|tech:jQuery,6,Naukri India IT Posting
+REAL_0055,UI/UX Designers,tech:Angular|tech:CSS|tech:Django|tech:HTML|tech:JSON|tech:Java|tech:JavaScript|tech:Python|tech:Tailwind CSS|tech:XML,10,Naukri India IT Posting
+REAL_0056,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0057,Network and Computer Systems Administrators,tech:Linux|tech:UNIX|tech:VMware,3,Naukri India IT Posting
+REAL_0058,Computer Programmers,skill:Critical Thinking|skill:Speaking|tech:C++|tech:Linux,4,Naukri India IT Posting
+REAL_0059,Web Developers,tech:API|tech:JavaScript|tech:Postman|tech:RESTful API,4,Naukri India IT Posting
+REAL_0060,Software Developers,tech:CSS|tech:HTML|tech:Java|tech:Oracle Database|tech:Spring Framework|tech:Tailwind CSS|tech:jQuery,7,Naukri India IT Posting
+REAL_0061,Mobile Application Developers,tech:API|tech:AWS|tech:Git|tech:JSON|tech:Java|tech:RESTful API|tech:XML,7,Naukri India IT Posting
+REAL_0062,Software Developers,tech:Java|tech:JavaScript|tech:MySQL|tech:Oracle Database|tech:Shell script|tech:Spring Framework|tech:UNIX|tech:jQuery,8,Naukri India IT Posting
+REAL_0063,Software Developers,tech:Java|tech:SQL|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0064,Business Intelligence Analysts,skill:Critical Thinking|tech:Tableau,2,Naukri India IT Posting
+REAL_0065,Computer Systems Engineers/Architects,tech:Ansible|tech:C++|tech:Java|tech:Linux|tech:PHP|tech:Perl|tech:Python,7,Naukri India IT Posting
+REAL_0066,Web Developers,skill:Speaking|tech:PHP,2,Naukri India IT Posting
+REAL_0067,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:HTML,3,Naukri India IT Posting
+REAL_0068,Software Developers,tech:C++|tech:Linux|tech:UNIX|tech:Wireshark,4,Naukri India IT Posting
+REAL_0069,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0070,Mobile Application Developers,tech:Cisco IOS|tech:Git,2,Naukri India IT Posting
+REAL_0071,Software Developers,tech:C#|tech:SQL,2,Naukri India IT Posting
+REAL_0072,Web Developers,tech:Angular|tech:JavaScript|tech:Node.js,3,Naukri India IT Posting
+REAL_0073,Computer Hardware Engineers,skill:Speaking|tech:C++|tech:Linux,3,Naukri India IT Posting
+REAL_0074,Software Developers,tech:API|tech:AWS|tech:Azure|tech:C++|tech:HTML|tech:Hadoop|tech:JavaScript|tech:MongoDB|tech:PHP|tech:Python|tech:RESTful API|tech:SQL|tech:jQuery,13,Naukri India IT Posting
+REAL_0075,Software Developers,tech:Java|tech:UNIX,2,Naukri India IT Posting
+REAL_0076,Software Developers,tech:Java|tech:NoSQL,2,Naukri India IT Posting
+REAL_0077,Web Developers,tech:PHP|tech:WordPress,2,Naukri India IT Posting
+REAL_0078,Data Scientists,tech:Data analysis|tech:Microsoft Excel,2,Naukri India IT Posting
+REAL_0079,Software Quality Assurance Analysts and Testers,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0080,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL,2,Naukri India IT Posting
+REAL_0081,DevOps Engineers,skill:Speaking|tech:Jenkins CI|tech:Python,3,Naukri India IT Posting
+REAL_0082,Computer Hardware Engineers,tech:Python|tech:SAS,2,Naukri India IT Posting
+REAL_0083,Software Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0084,Software Developers,tech:AJAX|tech:CSS|tech:Git|tech:HTML|tech:JavaScript|tech:Ubuntu,6,Naukri India IT Posting
+REAL_0085,Data Engineers,knowledge:Mathematics|skill:Mathematics,2,Naukri India IT Posting
+REAL_0086,Mobile Application Developers,tech:Cisco IOS|tech:Object oriented programming|tech:RESTful API,3,Naukri India IT Posting
+REAL_0087,Software Developers,tech:NumPy|tech:Python|tech:SQL|tech:pandas,4,Naukri India IT Posting
+REAL_0088,Network and Computer Systems Administrators,tech:Linux|tech:Shell script|tech:UNIX,3,Naukri India IT Posting
+REAL_0089,Software Developers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:Spring Framework|tech:Tailwind CSS|tech:XML,7,Naukri India IT Posting
+REAL_0090,Software Developers,tech:Android|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0091,Data Engineers,tech:API|tech:Hadoop|tech:NoSQL|tech:RESTful API,4,Naukri India IT Posting
+REAL_0092,Data Engineers,tech:Hadoop|tech:Java|tech:Python,3,Naukri India IT Posting
+REAL_0093,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0094,Database Administrators,tech:Hadoop|tech:SQL|tech:Tableau,3,Naukri India IT Posting
+REAL_0095,Computer Hardware Engineers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0096,Full-Stack Developers,tech:Angular|tech:Node.js|tech:SQL|tech:jQuery,4,Naukri India IT Posting
+REAL_0097,DevOps Engineers,tech:Java|tech:Linux|tech:Nginx|tech:Tomcat,4,Naukri India IT Posting
+REAL_0098,Mobile Application Developers,tech:Angular|tech:CSS|tech:Cisco IOS|tech:HTML|tech:Java|tech:JavaScript|tech:Node.js,7,Naukri India IT Posting
+REAL_0099,Database Administrators,skill:Speaking|tech:SQL,2,Naukri India IT Posting
+REAL_0100,DevOps Engineers,tech:C#|tech:C++|tech:Java|tech:Python|tech:SAP,5,Naukri India IT Posting
+REAL_0101,Computer Hardware Engineers,tech:Linux|tech:SystemVerilog|tech:Verilog,3,Naukri India IT Posting
+REAL_0102,Software Developers,tech:C#|tech:C++|tech:Java|tech:Python,4,Naukri India IT Posting
+REAL_0103,Web Developers,tech:CSS|tech:HTML|tech:Java|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0104,Data Warehousing Specialists,tech:Cassandra|tech:Java|tech:MongoDB|tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL|tech:UNIX,7,Naukri India IT Posting
+REAL_0105,Software Developers,skill:Speaking|tech:Linux|tech:Python,3,Naukri India IT Posting
+REAL_0106,Data Engineers,tech:Java|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0107,Computer Hardware Engineers,tech:Linux|tech:SystemVerilog|tech:Verilog,3,Naukri India IT Posting
+REAL_0108,Mobile Application Developers,skill:Critical Thinking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0109,Web Developers,tech:API|tech:CSS|tech:HTML|tech:JavaScript|tech:PHP|tech:RESTful API|tech:Tailwind CSS|tech:jQuery,8,Naukri India IT Posting
+REAL_0110,Web Developers,tech:Angular|tech:JavaScript|tech:jQuery,3,Naukri India IT Posting
+REAL_0111,Full-Stack Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:Linux|tech:SQL,6,Naukri India IT Posting
+REAL_0112,Software Developers,tech:API|tech:Angular|tech:Java|tech:RESTful API|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0113,DevOps Engineers,tech:Git|tech:Jenkins CI|tech:Linux|tech:Shell script,4,Naukri India IT Posting
+REAL_0114,Software Developers,tech:C++|tech:Java|tech:Python,3,Naukri India IT Posting
+REAL_0115,Software Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0116,Web Developers,tech:JavaScript|tech:MongoDB|tech:Node.js,3,Naukri India IT Posting
+REAL_0117,Data Engineers,tech:Hadoop|tech:Kafka|tech:Linux|tech:Python|tech:SQL,5,Naukri India IT Posting
+REAL_0118,Software Developers,tech:C++|tech:Java|tech:Python,3,Naukri India IT Posting
+REAL_0119,Business Intelligence Analysts,skill:Speaking|tech:SAS,2,Naukri India IT Posting
+REAL_0120,Data Warehousing Specialists,tech:SQL|tech:UNIX,2,Naukri India IT Posting
+REAL_0121,Computer Systems Analysts,skill:Active Listening|skill:Speaking,2,Naukri India IT Posting
+REAL_0122,Mobile Application Developers,skill:Critical Thinking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0123,Mobile Application Developers,skill:Speaking|tech:API|tech:Java|tech:RESTful API,4,Naukri India IT Posting
+REAL_0124,Mobile Application Developers,tech:Bootstrap|tech:CSS|tech:HTML|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0125,Software Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:RESTful API,4,Naukri India IT Posting
+REAL_0126,Web Developers,skill:Speaking|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:PHP|tech:Tailwind CSS,7,Naukri India IT Posting
+REAL_0127,Software Developers,tech:AWS|tech:Angular|tech:Cisco IOS|tech:Java|tech:Spring Framework|tech:Tomcat,6,Naukri India IT Posting
+REAL_0128,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0129,Computer Programmers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0130,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0131,Computer Programmers,skill:Speaking|tech:Linux|tech:MySQL|tech:PHP,4,Naukri India IT Posting
+REAL_0132,Computer Systems Analysts,tech:CSS|tech:HTML|tech:Java|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0133,Computer Hardware Engineers,tech:Perl|tech:UNIX|tech:Verilog,3,Naukri India IT Posting
+REAL_0134,Software Quality Assurance Analysts and Testers,tech:SQL|tech:Selenium,2,Naukri India IT Posting
+REAL_0135,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0136,Web Developers,tech:CSS|tech:GitHub|tech:HTML|tech:JSON|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,7,Naukri India IT Posting
+REAL_0137,Software Quality Assurance Analysts and Testers,tech:Java|tech:JavaScript|tech:Jenkins CI|tech:Python|tech:Selenium,5,Naukri India IT Posting
+REAL_0138,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0139,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0140,Software Developers,skill:Speaking|tech:C#,2,Naukri India IT Posting
+REAL_0141,Computer User Support Specialists,skill:Critical Thinking|skill:Speaking|tech:Microsoft PowerPoint,3,Naukri India IT Posting
+REAL_0142,Computer Programmers,tech:Azure|tech:C#|tech:JavaScript|tech:Microsoft SQL Server,4,Naukri India IT Posting
+REAL_0143,Web Developers,tech:PHP|tech:WordPress,2,Naukri India IT Posting
+REAL_0144,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0145,Software Developers,tech:Java|tech:Microsoft SQL Server|tech:SQL|tech:Spring Framework|tech:XML,5,Naukri India IT Posting
+REAL_0146,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java,4,Naukri India IT Posting
+REAL_0147,Database Administrators,tech:Microsoft SQL Server|tech:Oracle Database|tech:SQL,3,Naukri India IT Posting
+REAL_0148,Web Developers,tech:Bootstrap|tech:CSS|tech:Drupal|tech:HTML|tech:Java|tech:PHP|tech:Tailwind CSS,7,Naukri India IT Posting
+REAL_0149,Software Developers,tech:NoSQL|tech:SQL,2,Naukri India IT Posting
+REAL_0150,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0151,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0152,Computer Hardware Engineers,tech:C++|tech:Linux|tech:Subversion SVN|tech:UNIX,4,Naukri India IT Posting
+REAL_0153,Computer Hardware Engineers,tech:C++|tech:Linux|tech:Subversion SVN|tech:UNIX,4,Naukri India IT Posting
+REAL_0154,Software Developers,tech:C#|tech:SQL,2,Naukri India IT Posting
+REAL_0155,Mobile Application Developers,tech:JSON|tech:XML,2,Naukri India IT Posting
+REAL_0156,Business Intelligence Analysts,skill:Speaking|tech:Tableau,2,Naukri India IT Posting
+REAL_0157,Software Developers,tech:Java|tech:Microsoft SQL Server|tech:Oracle Database|tech:Spring Framework,4,Naukri India IT Posting
+REAL_0158,Software Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0159,Data Warehousing Specialists,skill:Critical Thinking|skill:Speaking|tech:Oracle Database|tech:UNIX,4,Naukri India IT Posting
+REAL_0160,Mobile Application Developers,tech:Adobe Illustrator|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0161,Mobile Application Developers,tech:API|tech:Cisco IOS|tech:RESTful API,3,Naukri India IT Posting
+REAL_0162,Mobile Application Developers,tech:API|tech:Java|tech:RESTful API,3,Naukri India IT Posting
+REAL_0163,Web Developers,tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:XML|tech:jQuery,9,Naukri India IT Posting
+REAL_0164,Software Developers,tech:C#|tech:JavaScript|tech:Microsoft SQL Server|tech:jQuery,4,Naukri India IT Posting
+REAL_0165,Mobile Application Developers,tech:Cisco IOS|tech:JavaScript,2,Naukri India IT Posting
+REAL_0166,Data Engineers,tech:Hadoop|tech:Java|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0167,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Microsoft Visual Studio|tech:Selenium,3,Naukri India IT Posting
+REAL_0168,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0169,Web Developers,tech:Angular|tech:JavaScript,2,Naukri India IT Posting
+REAL_0170,Database Administrators,tech:Microsoft SQL Server|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0171,Mobile Application Developers,tech:Angular|tech:Java,2,Naukri India IT Posting
+REAL_0172,Mobile Application Developers,tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:PHP|tech:jQuery,6,Naukri India IT Posting
+REAL_0173,Software Developers,tech:C#|tech:SQL,2,Naukri India IT Posting
+REAL_0174,Software Developers,tech:NoSQL|tech:SQL,2,Naukri India IT Posting
+REAL_0175,Software Developers,tech:Java|tech:MySQL,2,Naukri India IT Posting
+REAL_0176,Web Developers,tech:Angular|tech:Java|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0177,Web Developers,tech:Angular|tech:Java,2,Naukri India IT Posting
+REAL_0178,Database Administrators,tech:Linux|tech:Oracle Database|tech:UNIX|tech:VMware,4,Naukri India IT Posting
+REAL_0179,Web Developers,tech:Microsoft SQL Server|tech:MySQL|tech:PHP|tech:WordPress,4,Naukri India IT Posting
+REAL_0180,UI/UX Designers,tech:Bootstrap|tech:CSS|tech:HTML|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0181,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0182,Web Developers,tech:Angular|tech:HTML|tech:Java|tech:Spring Framework|tech:jQuery,5,Naukri India IT Posting
+REAL_0183,Network and Computer Systems Administrators,skill:Speaking|tech:AWS|tech:Linux,3,Naukri India IT Posting
+REAL_0184,UI/UX Designers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript,4,Naukri India IT Posting
+REAL_0185,Software Quality Assurance Analysts and Testers,tech:CSS|tech:JSON|tech:Java|tech:JavaScript|tech:Microsoft SQL Server|tech:Oracle Database|tech:Perl|tech:RESTful API|tech:SQL|tech:Selenium|tech:Tailwind CSS,11,Naukri India IT Posting
+REAL_0186,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0187,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0188,Software Developers,knowledge:Design|tech:IBM Cognos Impromptu|tech:Informatica|tech:Oracle Database|tech:SAP|tech:SQL,6,Naukri India IT Posting
+REAL_0189,Software Developers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0190,Web Developers,tech:CSS|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:jQuery,5,Naukri India IT Posting
+REAL_0191,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0192,Software Developers,tech:API|tech:Azure|tech:C#|tech:RESTful API,4,Naukri India IT Posting
+REAL_0193,Software Developers,tech:C#|tech:CSS|tech:HTML|tech:JavaScript|tech:Microsoft SQL Server|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0194,Software Developers,tech:Git|tech:JUnit|tech:Java|tech:Maven|tech:Oracle Database|tech:Subversion SVN,6,Naukri India IT Posting
+REAL_0195,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0196,UI/UX Designers,tech:Adobe Photoshop|tech:HTML|tech:jQuery,3,Naukri India IT Posting
+REAL_0197,Software Developers,skill:Speaking|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:Microsoft SQL Server|tech:Oracle Database|tech:Spring Framework|tech:Tailwind CSS,9,Naukri India IT Posting
+REAL_0198,Software Developers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0199,Software Developers,tech:Java|tech:JavaScript|tech:Oracle Database|tech:SQL,4,Naukri India IT Posting
+REAL_0200,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|tech:JMeter,2,Naukri India IT Posting
+REAL_0201,Data Engineers,tech:Hadoop|tech:Java|tech:Maven|tech:XML,4,Naukri India IT Posting
+REAL_0202,Computer Programmers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0203,Software Developers,skill:Critical Thinking|skill:Speaking|tech:Microsoft SQL Server,3,Naukri India IT Posting
+REAL_0204,Software Quality Assurance Analysts and Testers,tech:Perl|tech:Python,2,Naukri India IT Posting
+REAL_0205,Software Quality Assurance Analysts and Testers,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0206,Web Developers,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0207,Software Developers,tech:Objective C|tech:Xcode,2,Naukri India IT Posting
+REAL_0208,Mobile Application Developers,tech:Java|tech:RESTful API,2,Naukri India IT Posting
+REAL_0209,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:HTML|tech:Java|tech:JavaScript|tech:Microsoft SQL Server|tech:Oracle Database|tech:Oracle PL/SQL,8,Naukri India IT Posting
+REAL_0210,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0211,Software Developers,tech:AWS|tech:Linux|tech:RESTful API,3,Naukri India IT Posting
+REAL_0212,Software Developers,tech:C#|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0213,Web Developers,tech:C#|tech:SQL,2,Naukri India IT Posting
+REAL_0214,Web Developers,tech:Angular|tech:Java|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0215,Database Administrators,skill:Critical Thinking|tech:Microsoft SQL Server|tech:SQL,3,Naukri India IT Posting
+REAL_0216,Data Engineers,tech:Hadoop|tech:SQL,2,Naukri India IT Posting
+REAL_0217,Software Developers,skill:Speaking|tech:C#,2,Naukri India IT Posting
+REAL_0218,Software Developers,tech:AWS|tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Python|tech:Tailwind CSS|tech:jQuery,9,Naukri India IT Posting
+REAL_0219,UI/UX Designers,tech:Adobe Photoshop|tech:HTML|tech:Java|tech:MySQL|tech:Tomcat|tech:jQuery,6,Naukri India IT Posting
+REAL_0220,Data Warehousing Specialists,tech:Linux|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0221,Mobile Application Developers,tech:C++|tech:JUnit,2,Naukri India IT Posting
+REAL_0222,Software Developers,tech:C#|tech:SQL,2,Naukri India IT Posting
+REAL_0223,Computer Programmers,tech:HTML|tech:Java|tech:JavaScript|tech:XML,4,Naukri India IT Posting
+REAL_0224,Computer Hardware Engineers,tech:Perl|tech:Python|tech:Shell script|tech:UNIX|tech:Version control,5,Naukri India IT Posting
+REAL_0225,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Linux,2,Naukri India IT Posting
+REAL_0226,DevOps Engineers,tech:Git|tech:Jenkins CI|tech:Maven,3,Naukri India IT Posting
+REAL_0227,Software Quality Assurance Analysts and Testers,knowledge:Mathematics|skill:Mathematics,2,Naukri India IT Posting
+REAL_0228,Business Intelligence Analysts,tech:Oracle Database|tech:SQL|tech:Subversion SVN|tech:Tableau,4,Naukri India IT Posting
+REAL_0229,Mobile Application Developers,tech:JSON|tech:XML,2,Naukri India IT Posting
+REAL_0230,Database Administrators,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0231,Software Developers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:MySQL|tech:Oracle Database|tech:Spring Framework|tech:Tailwind CSS|tech:Tomcat,9,Naukri India IT Posting
+REAL_0232,Software Developers,tech:Microsoft SQL Server|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0233,DevOps Engineers,tech:AWS|tech:Java|tech:Jenkins CI|tech:Linux|tech:Maven|tech:Perl,6,Naukri India IT Posting
+REAL_0234,Business Intelligence Analysts,skill:Speaking|tech:Data visualization,2,Naukri India IT Posting
+REAL_0235,UI/UX Designers,tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:jQuery,5,Naukri India IT Posting
+REAL_0236,Mobile Application Developers,tech:Git|tech:JSON|tech:Java|tech:XML,4,Naukri India IT Posting
+REAL_0237,Mobile Application Developers,tech:API|tech:Java|tech:RESTful API,3,Naukri India IT Posting
+REAL_0238,Data Warehousing Specialists,tech:SAS|tech:Tableau,2,Naukri India IT Posting
+REAL_0239,Software Developers,skill:Critical Thinking|skill:Speaking|tech:Java,3,Naukri India IT Posting
+REAL_0240,Computer Systems Engineers/Architects,skill:Speaking|tech:Microsoft SQL Server|tech:SQL,3,Naukri India IT Posting
+REAL_0241,Computer Systems Engineers/Architects,tech:Linux|tech:VMware,2,Naukri India IT Posting
+REAL_0242,Database Administrators,skill:Speaking|tech:Angular|tech:Bootstrap|tech:C#|tech:JavaScript|tech:Microsoft ASP.NET Core MVC|tech:Microsoft SQL Server|tech:jQuery,8,Naukri India IT Posting
+REAL_0243,UI/UX Designers,tech:Adobe Illustrator|tech:Adobe Photoshop,2,Naukri India IT Posting
+REAL_0244,Mobile Application Developers,tech:Cisco IOS|tech:Java,2,Naukri India IT Posting
+REAL_0245,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:Java|tech:JavaScript|tech:XML,5,Naukri India IT Posting
+REAL_0246,Information Technology Project Managers,tech:API|tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:PHP|tech:RESTful API|tech:Tailwind CSS,8,Naukri India IT Posting
+REAL_0247,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:SQL|tech:Selenium,3,Naukri India IT Posting
+REAL_0248,Web Developers,tech:PHP|tech:WordPress,2,Naukri India IT Posting
+REAL_0249,Mobile Application Developers,skill:Speaking|tech:JSON|tech:XML,3,Naukri India IT Posting
+REAL_0250,Software Developers,tech:Java|tech:JavaScript|tech:Object oriented programming,3,Naukri India IT Posting
+REAL_0251,Software Developers,tech:Bootstrap|tech:HTML|tech:Java|tech:JavaScript|tech:Oracle Database|tech:Spring Framework|tech:XML|tech:jQuery,8,Naukri India IT Posting
+REAL_0252,Software Developers,skill:Speaking|tech:Java|tech:JavaScript|tech:Linux|tech:Oracle JavaServer Pages JSP|tech:UNIX|tech:jQuery,7,Naukri India IT Posting
+REAL_0253,Software Developers,skill:Critical Thinking|tech:C#|tech:Microsoft Visual Studio|tech:Oracle PL/SQL|tech:SQL,5,Naukri India IT Posting
+REAL_0254,Mobile Application Developers,tech:Java|tech:PHP,2,Naukri India IT Posting
+REAL_0255,Mobile Application Developers,tech:Java|tech:MySQL|tech:SQL,3,Naukri India IT Posting
+REAL_0256,Web Developers,tech:Angular|tech:JavaScript,2,Naukri India IT Posting
+REAL_0257,DevOps Engineers,tech:HTML|tech:Java|tech:JavaScript|tech:XML,4,Naukri India IT Posting
+REAL_0258,Software Developers,skill:Speaking|tech:API|tech:Java|tech:RESTful API,4,Naukri India IT Posting
+REAL_0259,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:HTML|tech:MongoDB|tech:PHP|tech:Perl|tech:Python|tech:Tailwind CSS|tech:WordPress,9,Naukri India IT Posting
+REAL_0260,Web Developers,tech:JavaScript|tech:MySQL|tech:PHP|tech:WordPress,4,Naukri India IT Posting
+REAL_0261,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0262,Information Technology Project Managers,tech:HTML|tech:JUnit|tech:Java|tech:Oracle Database|tech:SQL,5,Naukri India IT Posting
+REAL_0263,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0264,Mobile Application Developers,tech:JSON|tech:SQL|tech:XML,3,Naukri India IT Posting
+REAL_0265,Data Engineers,tech:Data analysis|tech:Oracle Database|tech:SQL,3,Naukri India IT Posting
+REAL_0266,Mobile Application Developers,tech:Java|tech:RESTful API,2,Naukri India IT Posting
+REAL_0267,Software Developers,skill:Speaking|tech:Java|tech:Oracle Database|tech:RESTful API,4,Naukri India IT Posting
+REAL_0268,Software Developers,skill:Speaking|tech:Java|tech:JavaScript|tech:RESTful API|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0269,Computer Programmers,tech:C#|tech:CSS|tech:HTML|tech:JavaScript|tech:Microsoft .NET Framework|tech:SQL|tech:Tailwind CSS|tech:XML,8,Naukri India IT Posting
+REAL_0270,Computer Hardware Engineers,tech:Linux|tech:Python,2,Naukri India IT Posting
+REAL_0271,Software Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:JavaScript,5,Naukri India IT Posting
+REAL_0272,Software Quality Assurance Analysts and Testers,tech:Selenium|tech:TestNG,2,Naukri India IT Posting
+REAL_0273,Software Developers,tech:Java|tech:SQL|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0274,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Node.js,5,Naukri India IT Posting
+REAL_0275,Software Developers,skill:Critical Thinking|tech:Java,2,Naukri India IT Posting
+REAL_0276,Computer Programmers,tech:CSS|tech:HTML|tech:JavaScript|tech:PHP|tech:jQuery,5,Naukri India IT Posting
+REAL_0277,Software Developers,tech:Java|tech:MySQL|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0278,Web Developers,tech:Angular|tech:Node.js,2,Naukri India IT Posting
+REAL_0279,Mobile Application Developers,skill:Critical Thinking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0280,Software Developers,skill:Speaking|tech:Java|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0281,Database Administrators,tech:Java|tech:SQL,2,Naukri India IT Posting
+REAL_0282,Software Developers,tech:C#|tech:JavaScript|tech:Microsoft SQL Server|tech:Oracle Database|tech:SQL|tech:jQuery,6,Naukri India IT Posting
+REAL_0283,Data Warehousing Specialists,tech:Oracle Database|tech:SQL|tech:UNIX,3,Naukri India IT Posting
+REAL_0284,Mobile Application Developers,tech:JSON|tech:Java,2,Naukri India IT Posting
+REAL_0285,Web Developers,skill:Speaking|tech:Drupal|tech:PHP|tech:WordPress,4,Naukri India IT Posting
+REAL_0286,Data Engineers,tech:Hadoop|tech:NoSQL|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0287,Web Developers,tech:Angular|tech:Bootstrap|tech:HTML|tech:Node.js,4,Naukri India IT Posting
+REAL_0288,Software Developers,tech:Java|tech:SQL|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0289,Software Quality Assurance Analysts and Testers,tech:Linux|tech:UNIX,2,Naukri India IT Posting
+REAL_0290,Software Developers,tech:Java|tech:SQL|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0291,DevOps Engineers,tech:HTML|tech:Java|tech:JavaScript|tech:XML,4,Naukri India IT Posting
+REAL_0292,Software Developers,skill:Speaking|tech:Java|tech:Oracle Database|tech:RESTful API,4,Naukri India IT Posting
+REAL_0293,Mobile Application Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0294,Software Developers,tech:C#|tech:Java|tech:MySQL|tech:PHP,4,Naukri India IT Posting
+REAL_0295,Software Developers,tech:Java|tech:Oracle Database|tech:jQuery,3,Naukri India IT Posting
+REAL_0296,Software Quality Assurance Analysts and Testers,tech:API|tech:Java|tech:RESTful API|tech:Selenium,4,Naukri India IT Posting
+REAL_0297,Software Developers,tech:Java|tech:MongoDB|tech:Oracle Database|tech:SQL|tech:Spring Framework,5,Naukri India IT Posting
+REAL_0298,Web Developers,tech:JavaScript|tech:MySQL|tech:PHP,3,Naukri India IT Posting
+REAL_0299,Mobile Application Developers,tech:API|tech:JSON|tech:JUnit|tech:RESTful API,4,Naukri India IT Posting
+REAL_0300,Software Developers,skill:Speaking|tech:Java|tech:SQL|tech:jQuery,4,Naukri India IT Posting
+REAL_0301,Web Developers,tech:C#|tech:HTML|tech:JSON|tech:JavaScript|tech:jQuery,5,Naukri India IT Posting
+REAL_0302,Software Developers,tech:C++|tech:Java|tech:Oracle Database|tech:UNIX,4,Naukri India IT Posting
+REAL_0303,Mobile Application Developers,skill:Critical Thinking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0304,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:JUnit|tech:Selenium,3,Naukri India IT Posting
+REAL_0305,Database Administrators,tech:Linux|tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL,4,Naukri India IT Posting
+REAL_0306,Software Quality Assurance Analysts and Testers,tech:Perl|tech:Python,2,Naukri India IT Posting
+REAL_0307,Web Developers,tech:PHP|tech:WordPress,2,Naukri India IT Posting
+REAL_0308,Software Developers,skill:Speaking|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0309,Web Developers,tech:JavaScript|tech:Linux|tech:MongoDB|tech:MySQL|tech:PHP|tech:Python|tech:jQuery,7,Naukri India IT Posting
+REAL_0310,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL|tech:XML,4,Naukri India IT Posting
+REAL_0311,Data Warehousing Specialists,tech:Oracle PL/SQL|tech:SQL|tech:Shell script|tech:UNIX,4,Naukri India IT Posting
+REAL_0312,Database Administrators,tech:Oracle Database|tech:UNIX,2,Naukri India IT Posting
+REAL_0313,Mobile Application Developers,tech:C++|tech:Java,2,Naukri India IT Posting
+REAL_0314,Software Quality Assurance Analysts and Testers,tech:Linux|tech:Selenium|tech:UNIX,3,Naukri India IT Posting
+REAL_0315,Software Developers,tech:C#|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0316,Web Developers,skill:Critical Thinking|tech:CSS|tech:HTML|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress,7,Naukri India IT Posting
+REAL_0317,Web Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:jQuery,10,Naukri India IT Posting
+REAL_0318,Web Developers,tech:API|tech:CSS|tech:HTML|tech:JavaScript|tech:PHP|tech:RESTful API|tech:Tailwind CSS|tech:WordPress,8,Naukri India IT Posting
+REAL_0319,Database Administrators,tech:Azure|tech:Microsoft SQL Server|tech:SQL,3,Naukri India IT Posting
+REAL_0320,Software Developers,tech:C#|tech:Cisco IOS|tech:HTML|tech:Java|tech:Microsoft SQL Server|tech:PHP,6,Naukri India IT Posting
+REAL_0321,Computer Hardware Engineers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0322,Software Developers,tech:C#|tech:Git|tech:Linux|tech:Microsoft SQL Server|tech:MySQL|tech:Subversion SVN,6,Naukri India IT Posting
+REAL_0323,Database Administrators,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0324,Computer User Support Specialists,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0325,Software Developers,tech:Java|tech:Spring Framework,2,Naukri India IT Posting
+REAL_0326,Computer Hardware Engineers,tech:Java|tech:Python,2,Naukri India IT Posting
+REAL_0327,Software Developers,tech:JUnit|tech:Java|tech:JavaScript|tech:Linux|tech:MongoDB|tech:MySQL|tech:Node.js|tech:Oracle Database|tech:PostgreSQL|tech:RESTful API|tech:Spring Framework|tech:XML,12,Naukri India IT Posting
+REAL_0328,Web Developers,tech:HTML|tech:Java|tech:PHP|tech:jQuery,4,Naukri India IT Posting
+REAL_0329,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:Git|tech:HTML|tech:JavaScript|tech:jQuery,6,Naukri India IT Posting
+REAL_0330,Mobile Application Developers,tech:Android|tech:Microsoft Visual Studio,2,Naukri India IT Posting
+REAL_0331,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0332,Web Developers,tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:jQuery,5,Naukri India IT Posting
+REAL_0333,Web Developers,skill:Speaking|tech:PHP|tech:WordPress,3,Naukri India IT Posting
+REAL_0334,Computer Systems Engineers/Architects,tech:HTML|tech:Java|tech:SQL,3,Naukri India IT Posting
+REAL_0335,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL,3,Naukri India IT Posting
+REAL_0336,Web Developers,skill:Speaking|tech:CSS|tech:PHP|tech:SQL|tech:Tailwind CSS|tech:WordPress,6,Naukri India IT Posting
+REAL_0337,Software Developers,tech:C#|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0338,Mobile Application Developers,tech:JSON|tech:XML,2,Naukri India IT Posting
+REAL_0339,Software Quality Assurance Analysts and Testers,tech:HTML|tech:Java|tech:Oracle Database|tech:SQL|tech:Tomcat|tech:XML,6,Naukri India IT Posting
+REAL_0340,Computer Systems Engineers/Architects,tech:Linux|tech:Python,2,Naukri India IT Posting
+REAL_0341,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0342,Software Developers,tech:C#|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0343,Mobile Application Developers,skill:Critical Thinking|tech:Java,2,Naukri India IT Posting
+REAL_0344,Computer Hardware Engineers,tech:Linux|tech:Verilog,2,Naukri India IT Posting
+REAL_0345,Software Quality Assurance Analysts and Testers,tech:API|tech:Java|tech:Oracle PL/SQL|tech:RESTful API|tech:Selenium|tech:Version control,6,Naukri India IT Posting
+REAL_0346,Software Developers,tech:Django|tech:PHP,2,Naukri India IT Posting
+REAL_0347,Software Developers,tech:Java|tech:RESTful API|tech:SQL,3,Naukri India IT Posting
+REAL_0348,Web Developers,tech:PHP|tech:WordPress,2,Naukri India IT Posting
+REAL_0349,Computer Systems Analysts,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0350,Mobile Application Developers,skill:Critical Thinking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0351,Mobile Application Developers,tech:Android|tech:Microsoft Visual Studio,2,Naukri India IT Posting
+REAL_0352,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0353,DevOps Engineers,tech:Jenkins CI|tech:Linux|tech:Python|tech:Shell script|tech:UNIX,5,Naukri India IT Posting
+REAL_0354,Mobile Application Developers,tech:Java|tech:Node.js|tech:Python|tech:Subversion SVN|tech:XML,5,Naukri India IT Posting
+REAL_0355,Software Developers,tech:Django|tech:Python,2,Naukri India IT Posting
+REAL_0356,Software Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,5,Naukri India IT Posting
+REAL_0357,Software Developers,tech:HTML|tech:JavaScript|tech:Node.js|tech:Python,4,Naukri India IT Posting
+REAL_0358,Software Developers,tech:Angular|tech:HTML|tech:JSON|tech:JavaScript|tech:MongoDB|tech:NoSQL|tech:jQuery,7,Naukri India IT Posting
+REAL_0359,Software Developers,skill:Critical Thinking|tech:MATLAB,2,Naukri India IT Posting
+REAL_0360,Software Developers,tech:C#|tech:Microsoft SQL Server,2,Naukri India IT Posting
+REAL_0361,Software Quality Assurance Analysts and Testers,tech:HTML|tech:Java|tech:Oracle Database|tech:SQL|tech:Tomcat|tech:XML,6,Naukri India IT Posting
+REAL_0362,Software Developers,skill:Critical Thinking|tech:Oracle Database|tech:Oracle PL/SQL,3,Naukri India IT Posting
+REAL_0363,Software Developers,tech:Linux|tech:SAP,2,Naukri India IT Posting
+REAL_0364,Web Developers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0365,Computer Programmers,skill:Critical Thinking|skill:Speaking|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,7,Naukri India IT Posting
+REAL_0366,Software Developers,tech:C#|tech:HTML|tech:Microsoft SQL Server|tech:SQL|tech:jQuery,5,Naukri India IT Posting
+REAL_0367,Software Developers,tech:JUnit|tech:Java,2,Naukri India IT Posting
+REAL_0368,Software Developers,tech:Java|tech:SQL|tech:UNIX|tech:XML,4,Naukri India IT Posting
+REAL_0369,Web Developers,skill:Speaking|tech:WordPress,2,Naukri India IT Posting
+REAL_0370,Software Developers,tech:Cisco IOS|tech:Objective C,2,Naukri India IT Posting
+REAL_0371,UI/UX Designers,skill:Speaking|tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:XML|tech:jQuery,7,Naukri India IT Posting
+REAL_0372,Software Developers,tech:Java|tech:MySQL|tech:SQL|tech:UNIX,4,Naukri India IT Posting
+REAL_0373,Web Developers,tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:PHP|tech:jQuery,6,Naukri India IT Posting
+REAL_0374,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Atlassian JIRA|tech:Linux|tech:Perl|tech:Python|tech:Selenium|tech:Shell script,7,Naukri India IT Posting
+REAL_0375,Computer Hardware Engineers,tech:Microsoft .NET Framework|tech:Microsoft Visual Studio,2,Naukri India IT Posting
+REAL_0376,Software Developers,tech:Java|tech:Object oriented programming,2,Naukri India IT Posting
+REAL_0377,Web Developers,tech:CSS|tech:Drupal|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:jQuery,8,Naukri India IT Posting
+REAL_0378,Computer Hardware Engineers,skill:Critical Thinking|tech:Verilog,2,Naukri India IT Posting
+REAL_0379,Software Developers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0380,Computer Hardware Engineers,tech:Perl|tech:Python|tech:SystemVerilog|tech:Verilog,4,Naukri India IT Posting
+REAL_0381,Computer Programmers,skill:Critical Thinking|skill:Speaking|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,7,Naukri India IT Posting
+REAL_0382,Computer Hardware Engineers,tech:API|tech:Linux|tech:RESTful API|tech:UNIX,4,Naukri India IT Posting
+REAL_0383,Mobile Application Developers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0384,Software Quality Assurance Analysts and Testers,tech:Java|tech:Oracle Database|tech:SQL|tech:Selenium,4,Naukri India IT Posting
+REAL_0385,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL|tech:Shell script|tech:UNIX,5,Naukri India IT Posting
+REAL_0386,Mobile Application Developers,skill:Critical Thinking|skill:Speaking|tech:Java,3,Naukri India IT Posting
+REAL_0387,Computer Hardware Engineers,tech:Perl|tech:Python|tech:SystemVerilog|tech:Verilog,4,Naukri India IT Posting
+REAL_0388,Computer Systems Analysts,skill:Speaking|tech:Oracle Database|tech:SAP,3,Naukri India IT Posting
+REAL_0389,Data Engineers,tech:AWS|tech:Cassandra|tech:Hadoop|tech:Java|tech:Kafka|tech:MongoDB|tech:NoSQL,7,Naukri India IT Posting
+REAL_0390,Software Quality Assurance Analysts and Testers,tech:RADIUS|tech:SNMP,2,Naukri India IT Posting
+REAL_0391,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,5,Naukri India IT Posting
+REAL_0392,Web Developers,tech:CSS|tech:HTML|tech:PHP|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0393,Web Developers,tech:CSS|tech:Drupal|tech:HTML|tech:PHP|tech:SQL|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0394,Software Quality Assurance Analysts and Testers,tech:Microsoft Visual Studio|tech:Perl|tech:Python,3,Naukri India IT Posting
+REAL_0395,Information Technology Project Managers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0396,Network and Computer Systems Administrators,tech:Bash|tech:Jenkins CI|tech:Perl|tech:Python,4,Naukri India IT Posting
+REAL_0397,Data Scientists,skill:Critical Thinking|tech:MATLAB|tech:Python|tech:SAS|tech:SQL|tech:UNIX,6,Naukri India IT Posting
+REAL_0398,Computer Hardware Engineers,skill:Speaking|tech:Verilog,2,Naukri India IT Posting
+REAL_0399,Software Quality Assurance Analysts and Testers,tech:Perl|tech:Python,2,Naukri India IT Posting
+REAL_0400,Web Developers,tech:Angular|tech:jQuery,2,Naukri India IT Posting
+REAL_0401,Data Engineers,tech:C++|tech:Hadoop,2,Naukri India IT Posting
+REAL_0402,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Selenium,2,Naukri India IT Posting
+REAL_0403,Mobile Application Developers,tech:JSON|tech:Java|tech:Version control|tech:XML,4,Naukri India IT Posting
+REAL_0404,Software Quality Assurance Analysts and Testers,tech:C#|tech:Microsoft PowerShell,2,Naukri India IT Posting
+REAL_0405,Computer Programmers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0406,Mobile Application Developers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0407,Mobile Application Developers,tech:JSON|tech:XML,2,Naukri India IT Posting
+REAL_0408,Software Quality Assurance Analysts and Testers,tech:JUnit|tech:Java|tech:Selenium|tech:TestNG,4,Naukri India IT Posting
+REAL_0409,Web Developers,tech:CSS|tech:HTML|tech:Java|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0410,Database Administrators,tech:Oracle Database|tech:PostgreSQL|tech:Shell script,3,Naukri India IT Posting
+REAL_0411,Mobile Application Developers,tech:C#|tech:C++|tech:Java|tech:Object oriented programming,4,Naukri India IT Posting
+REAL_0412,Mobile Application Developers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0413,Web Developers,tech:MySQL|tech:PHP|tech:jQuery,3,Naukri India IT Posting
+REAL_0414,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:XML,3,Naukri India IT Posting
+REAL_0415,Computer Hardware Engineers,skill:Speaking|tech:Linux,2,Naukri India IT Posting
+REAL_0416,Web Developers,tech:CSS|tech:Drupal|tech:HTML|tech:JSON|tech:JavaScript|tech:MySQL|tech:PHP|tech:WordPress|tech:jQuery,9,Naukri India IT Posting
+REAL_0417,Mobile Application Developers,tech:Cisco IOS|tech:JSON,2,Naukri India IT Posting
+REAL_0418,Mobile Application Developers,tech:Cisco IOS|tech:JSON,2,Naukri India IT Posting
+REAL_0419,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:XML,3,Naukri India IT Posting
+REAL_0420,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|tech:Linux,2,Naukri India IT Posting
+REAL_0421,Database Administrators,tech:Linux|tech:UNIX,2,Naukri India IT Posting
+REAL_0422,Mobile Application Developers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0423,Web Developers,tech:CSS|tech:Drupal|tech:JavaScript|tech:Microsoft SQL Server|tech:MySQL|tech:Object oriented programming|tech:PHP|tech:SQL|tech:Tailwind CSS|tech:WordPress|tech:XML,11,Naukri India IT Posting
+REAL_0424,UI/UX Designers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,6,Naukri India IT Posting
+REAL_0425,UI/UX Designers,tech:CSS|tech:HTML|tech:JavaScript,3,Naukri India IT Posting
+REAL_0426,Web Developers,tech:CSS|tech:Drupal|tech:JavaScript|tech:Microsoft SQL Server|tech:MySQL|tech:Object oriented programming|tech:PHP|tech:SQL|tech:Tailwind CSS|tech:WordPress|tech:XML,11,Naukri India IT Posting
+REAL_0427,Database Administrators,skill:Speaking|tech:Linux|tech:Oracle Database|tech:UNIX,4,Naukri India IT Posting
+REAL_0428,Mobile Application Developers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0429,Computer Programmers,tech:HTML|tech:JavaScript,2,Naukri India IT Posting
+REAL_0430,Full-Stack Developers,tech:C++|tech:Hadoop|tech:Java|tech:Python|tech:UNIX,5,Naukri India IT Posting
+REAL_0431,Computer Network Support Specialists,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0432,Database Administrators,tech:Linux|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0433,Computer Programmers,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0434,Mobile Application Developers,tech:JSON|tech:XML,2,Naukri India IT Posting
+REAL_0435,Data Engineers,skill:Critical Thinking|skill:Speaking|tech:Hadoop|tech:Java|tech:Python,5,Naukri India IT Posting
+REAL_0436,Database Administrators,skill:Critical Thinking|tech:SQL,2,Naukri India IT Posting
+REAL_0437,Mobile Application Developers,tech:JSON|tech:Java|tech:XML,3,Naukri India IT Posting
+REAL_0438,Web Developers,tech:Angular|tech:Java,2,Naukri India IT Posting
+REAL_0439,DevOps Engineers,tech:Linux|tech:UNIX,2,Naukri India IT Posting
+REAL_0440,Mobile Application Developers,skill:Critical Thinking|tech:JSON|tech:MySQL|tech:XML,4,Naukri India IT Posting
+REAL_0441,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Penetration testing,2,Naukri India IT Posting
+REAL_0442,Mobile Application Developers,tech:Cisco IOS|tech:JSON,2,Naukri India IT Posting
+REAL_0443,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0444,Software Quality Assurance Analysts and Testers,tech:Linux|tech:SQL,2,Naukri India IT Posting
+REAL_0445,Business Intelligence Analysts,tech:C#|tech:Microsoft Power BI|tech:Microsoft SQL Server|tech:SQL|tech:Selenium,5,Naukri India IT Posting
+REAL_0446,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:XML,3,Naukri India IT Posting
+REAL_0447,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:SQL,2,Naukri India IT Posting
+REAL_0448,Software Quality Assurance Analysts and Testers,tech:OWASP ZAP|tech:Portswigger BurP Suite,2,Naukri India IT Posting
+REAL_0449,Web Developers,tech:Java|tech:Linux|tech:MongoDB|tech:MySQL|tech:PHP|tech:Python,6,Naukri India IT Posting
+REAL_0450,Web Developers,tech:Angular|tech:Java|tech:Oracle Database|tech:SQL|tech:Spring Framework|tech:Tomcat,6,Naukri India IT Posting
+REAL_0451,Database Administrators,tech:Oracle Database|tech:SAS|tech:Tableau,3,Naukri India IT Posting
+REAL_0452,Database Administrators,skill:Speaking|tech:SQL,2,Naukri India IT Posting
+REAL_0453,Network and Computer Systems Administrators,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0454,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|skill:Speaking|tech:API|tech:RESTful API|tech:XML,5,Naukri India IT Posting
+REAL_0455,Web Developers,tech:PHP|tech:WordPress,2,Naukri India IT Posting
+REAL_0456,UI/UX Designers,tech:C++|tech:CSS|tech:Cisco IOS|tech:HTML|tech:Java|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,8,Naukri India IT Posting
+REAL_0457,Computer Programmers,tech:CSS|tech:PHP|tech:XML,3,Naukri India IT Posting
+REAL_0458,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0459,Computer Network Support Specialists,tech:BGP|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0460,Web Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:Node.js|tech:React|tech:jQuery,8,Naukri India IT Posting
+REAL_0461,Software Quality Assurance Analysts and Testers,tech:Cisco IOS|tech:JSON|tech:XML,3,Naukri India IT Posting
+REAL_0462,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:XML|tech:jQuery,9,Naukri India IT Posting
+REAL_0463,UI/UX Designers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,6,Naukri India IT Posting
+REAL_0464,Web Developers,tech:CSS|tech:Django|tech:HTML|tech:Java|tech:JavaScript|tech:MySQL|tech:PHP|tech:Python|tech:Tailwind CSS,9,Naukri India IT Posting
+REAL_0465,Web Developers,tech:CSS|tech:HTML|tech:WordPress,3,Naukri India IT Posting
+REAL_0466,Computer Hardware Engineers,skill:Speaking|tech:C++|tech:HTML|tech:Java,4,Naukri India IT Posting
+REAL_0467,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0468,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,5,Naukri India IT Posting
+REAL_0469,UI/UX Designers,tech:C++|tech:Java|tech:PHP,3,Naukri India IT Posting
+REAL_0470,Web Developers,tech:CSS|tech:HTML|tech:Linux|tech:MySQL|tech:PHP|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0471,Software Quality Assurance Analysts and Testers,tech:Java|tech:Linux|tech:SQL|tech:Tomcat,4,Naukri India IT Posting
+REAL_0472,Mobile Application Developers,tech:Cisco IOS|tech:Java,2,Naukri India IT Posting
+REAL_0473,Mobile Application Developers,tech:Cisco IOS|tech:RESTful API,2,Naukri India IT Posting
+REAL_0474,Web Developers,tech:CSS|tech:HTML|tech:Java|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:XML|tech:jQuery,9,Naukri India IT Posting
+REAL_0475,UI/UX Designers,tech:Adobe Photoshop|tech:HTML|tech:Java|tech:PHP|tech:jQuery,5,Naukri India IT Posting
+REAL_0476,Database Administrators,skill:Critical Thinking|skill:Speaking|tech:Microsoft SQL Server|tech:MySQL,4,Naukri India IT Posting
+REAL_0477,Business Intelligence Analysts,skill:Speaking|tech:SAS|tech:SQL,3,Naukri India IT Posting
+REAL_0478,Web Developers,tech:Angular|tech:JavaScript|tech:Microsoft SQL Server|tech:MongoDB|tech:MySQL|tech:PHP|tech:jQuery,7,Naukri India IT Posting
+REAL_0479,Database Administrators,tech:C++|tech:MATLAB|tech:PyTorch|tech:Python,4,Naukri India IT Posting
+REAL_0480,Web Developers,tech:MongoDB|tech:PHP,2,Naukri India IT Posting
+REAL_0481,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:XML,3,Naukri India IT Posting
+REAL_0482,Web Developers,skill:Speaking|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:XML,9,Naukri India IT Posting
+REAL_0483,Mobile Application Developers,skill:Speaking|tech:Atlassian JIRA|tech:Cisco IOS|tech:GitHub|tech:Subversion SVN|tech:Version control,6,Naukri India IT Posting
+REAL_0484,Web Developers,tech:CSS|tech:Git|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Subversion SVN|tech:Tailwind CSS|tech:Version control|tech:jQuery,10,Naukri India IT Posting
+REAL_0485,Full-Stack Developers,tech:CSS|tech:HTML|tech:PHP|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0486,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:jQuery,7,Naukri India IT Posting
+REAL_0487,Mobile Application Developers,tech:JSON|tech:Java|tech:RESTful API|tech:XML,4,Naukri India IT Posting
+REAL_0488,Computer Systems Analysts,skill:Speaking|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0489,Web Developers,skill:Speaking|tech:Adobe Illustrator|tech:CSS|tech:HTML|tech:JavaScript|tech:jQuery,6,Naukri India IT Posting
+REAL_0490,Web Developers,tech:CSS|tech:HTML|tech:Tailwind CSS|tech:WordPress,4,Naukri India IT Posting
+REAL_0491,Database Administrators,tech:Oracle PL/SQL|tech:SQL,2,Naukri India IT Posting
+REAL_0492,Mobile Application Developers,tech:API|tech:Cisco IOS|tech:JSON|tech:RESTful API,4,Naukri India IT Posting
+REAL_0493,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:HTML|tech:Java|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0494,Database Administrators,tech:Linux|tech:Microsoft SQL Server|tech:Oracle Database|tech:UNIX|tech:VMware,5,Naukri India IT Posting
+REAL_0495,Web Developers,tech:Angular|tech:JavaScript,2,Naukri India IT Posting
+REAL_0496,Web Developers,tech:API|tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:RESTful API|tech:Tailwind CSS|tech:XML|tech:jQuery,10,Naukri India IT Posting
+REAL_0497,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Appium|tech:Java|tech:SQL|tech:Selenium,5,Naukri India IT Posting
+REAL_0498,Mobile Application Developers,tech:JSON|tech:Java|tech:XML,3,Naukri India IT Posting
+REAL_0499,Web Developers,tech:AWS|tech:MySQL|tech:PHP|tech:WordPress,4,Naukri India IT Posting
+REAL_0500,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0501,Business Intelligence Analysts,skill:Critical Thinking|tech:Microsoft Excel|tech:SQL,3,Naukri India IT Posting
+REAL_0502,Software Quality Assurance Analysts and Testers,tech:CSS|tech:JUnit|tech:Selenium|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0503,Web Developers,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0504,Computer Systems Analysts,tech:Spring Framework|tech:jQuery,2,Naukri India IT Posting
+REAL_0505,UI/UX Designers,tech:Bootstrap|tech:HTML,2,Naukri India IT Posting
+REAL_0506,Web Developers,tech:Angular|tech:CSS|tech:Drupal|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:XML|tech:jQuery,11,Naukri India IT Posting
+REAL_0507,Computer Programmers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:Microsoft SQL Server|tech:SQL|tech:Spring Framework|tech:Tailwind CSS,8,Naukri India IT Posting
+REAL_0508,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:HTML|tech:JSON|tech:Java|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,8,Naukri India IT Posting
+REAL_0509,Mobile Application Developers,tech:Git|tech:RESTful API|tech:Version control,3,Naukri India IT Posting
+REAL_0510,Cloud Solutions Architects,tech:Azure|tech:C#|tech:Microsoft .NET Framework|tech:Microsoft SQL Server|tech:Microsoft Visual Studio|tech:SQL,6,Naukri India IT Posting
+REAL_0511,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Subversion SVN|tech:Tailwind CSS|tech:WordPress|tech:XML|tech:jQuery,11,Naukri India IT Posting
+REAL_0512,Mobile Application Developers,skill:Critical Thinking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0513,Computer Network Support Specialists,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0514,Computer Programmers,skill:Speaking|tech:Drupal|tech:WordPress,3,Naukri India IT Posting
+REAL_0515,Web Developers,tech:CSS|tech:HTML|tech:Java|tech:PHP|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0516,Business Intelligence Analysts,tech:SQL|tech:Snowflake,2,Naukri India IT Posting
+REAL_0517,Database Administrators,tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:Microsoft Visual Studio|tech:Tailwind CSS|tech:XML|tech:jQuery,8,Naukri India IT Posting
+REAL_0518,Information Technology Project Managers,tech:C#|tech:CSS|tech:HTML|tech:JavaScript|tech:SQL|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0519,Database Administrators,tech:Angular|tech:JavaScript|tech:jQuery,3,Naukri India IT Posting
+REAL_0520,Mobile Application Developers,tech:API|tech:JSON|tech:RESTful API,3,Naukri India IT Posting
+REAL_0521,DevOps Engineers,tech:AWS|tech:Linux,2,Naukri India IT Posting
+REAL_0522,UI/UX Designers,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0523,Database Administrators,tech:Microsoft SQL Server|tech:Oracle Database|tech:Python,3,Naukri India IT Posting
+REAL_0524,Full-Stack Developers,tech:Django|tech:JavaScript|tech:Python,3,Naukri India IT Posting
+REAL_0525,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0526,UI/UX Designers,tech:Bootstrap|tech:HTML|tech:JavaScript|tech:jQuery,4,Naukri India IT Posting
+REAL_0527,Mobile Application Developers,tech:JSON|tech:Java|tech:XML,3,Naukri India IT Posting
+REAL_0528,Mobile Application Developers,tech:HTML|tech:JSON|tech:JavaScript|tech:RESTful API|tech:XML|tech:jQuery,6,Naukri India IT Posting
+REAL_0529,Full-Stack Developers,tech:Angular|tech:CSS|tech:Git|tech:HTML|tech:JSON|tech:JUnit|tech:Java|tech:Maven|tech:PostgreSQL|tech:SQL|tech:Spring Framework|tech:Tailwind CSS|tech:Tomcat|tech:UNIX,14,Naukri India IT Posting
+REAL_0530,Data Scientists,knowledge:Mathematics|skill:Mathematics|tech:SAS,3,Naukri India IT Posting
+REAL_0531,Web Developers,tech:JavaScript|tech:Microsoft SQL Server|tech:PHP|tech:SQL,4,Naukri India IT Posting
+REAL_0532,Full-Stack Developers,tech:Django|tech:MySQL|tech:PHP|tech:Python,4,Naukri India IT Posting
+REAL_0533,Mobile Application Developers,tech:Cisco IOS|tech:Java|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0534,Mobile Application Developers,tech:Cisco IOS|tech:Java,2,Naukri India IT Posting
+REAL_0535,Full-Stack Developers,tech:Angular|tech:Bootstrap|tech:HTML|tech:MySQL|tech:Node.js|tech:PHP|tech:Python|tech:RESTful API|tech:jQuery,9,Naukri India IT Posting
+REAL_0536,Web Developers,tech:JavaScript|tech:MySQL|tech:PHP|tech:jQuery,4,Naukri India IT Posting
+REAL_0537,DevOps Engineers,tech:Perl|tech:SAP,2,Naukri India IT Posting
+REAL_0538,Database Administrators,tech:Cassandra|tech:Hadoop|tech:MongoDB,3,Naukri India IT Posting
+REAL_0539,Web Developers,tech:Angular|tech:MySQL|tech:PHP|tech:jQuery,4,Naukri India IT Posting
+REAL_0540,Computer Programmers,tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,6,Naukri India IT Posting
+REAL_0541,Database Administrators,tech:Django|tech:Flask|tech:Java|tech:PHP|tech:Python|tech:Ruby|tech:SQL,7,Naukri India IT Posting
+REAL_0542,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:Node.js|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0543,Web Developers,tech:Adobe Photoshop|tech:Bootstrap|tech:CSS|tech:HTML|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0544,Full-Stack Developers,tech:Java|tech:Object oriented programming|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0545,Database Administrators,tech:Java|tech:SQL,2,Naukri India IT Posting
+REAL_0546,DevOps Engineers,tech:AWS|tech:Linux|tech:UNIX,3,Naukri India IT Posting
+REAL_0547,Mobile Application Developers,tech:JSON|tech:Java|tech:RESTful API,3,Naukri India IT Posting
+REAL_0548,Mobile Application Developers,tech:CSS|tech:Cisco IOS|tech:HTML|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0549,Database Administrators,tech:Microsoft SQL Server|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0550,Web Developers,tech:Bootstrap|tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:Node.js|tech:jQuery,7,Naukri India IT Posting
+REAL_0551,Software Quality Assurance Analysts and Testers,tech:Python|tech:SQL,2,Naukri India IT Posting
+REAL_0552,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0553,Database Administrators,tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:Object oriented programming|tech:PHP|tech:Tailwind CSS|tech:XML|tech:jQuery,9,Naukri India IT Posting
+REAL_0554,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:jQuery,5,Naukri India IT Posting
+REAL_0555,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:Java|tech:Node.js|tech:SQL|tech:Spring Framework|tech:jQuery,8,Naukri India IT Posting
+REAL_0556,Database Administrators,tech:Database design|tech:Linux|tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL,5,Naukri India IT Posting
+REAL_0557,Full-Stack Developers,tech:Java|tech:MySQL|tech:NoSQL|tech:Python,4,Naukri India IT Posting
+REAL_0558,Computer Programmers,tech:CSS|tech:Linux|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:XML,6,Naukri India IT Posting
+REAL_0559,Cloud Solutions Architects,tech:AWS|tech:Azure,2,Naukri India IT Posting
+REAL_0560,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0561,Full-Stack Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:JSON|tech:Java|tech:JavaScript|tech:Linux|tech:MongoDB|tech:MySQL|tech:Nginx|tech:Redis|tech:Spring Boot|tech:Spring Framework|tech:Tomcat|tech:jQuery,16,Naukri India IT Posting
+REAL_0562,Web Developers,tech:Angular|tech:Bootstrap,2,Naukri India IT Posting
+REAL_0563,Mobile Application Developers,tech:C++|tech:Java,2,Naukri India IT Posting
+REAL_0564,DevOps Engineers,tech:AWS|tech:Ansible|tech:Git|tech:Jenkins CI|tech:Nagios|tech:Puppet,6,Naukri India IT Posting
+REAL_0565,Web Developers,tech:Angular|tech:JavaScript|tech:MySQL|tech:PHP|tech:jQuery,5,Naukri India IT Posting
+REAL_0566,Web Developers,tech:HTML|tech:JavaScript|tech:Linux|tech:MySQL|tech:UNIX,5,Naukri India IT Posting
+REAL_0567,Business Intelligence Analysts,tech:Data analysis|tech:Microsoft Excel|tech:Microsoft Office|tech:SQL,4,Naukri India IT Posting
+REAL_0568,Data Engineers,tech:Hadoop|tech:Java,2,Naukri India IT Posting
+REAL_0569,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:jQuery,8,Naukri India IT Posting
+REAL_0570,Data Engineers,tech:Hadoop|tech:Java|tech:JavaScript|tech:NoSQL|tech:Spring Framework|tech:jQuery,6,Naukri India IT Posting
+REAL_0571,Full-Stack Developers,tech:CSS|tech:Node.js|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0572,Data Engineers,tech:Microsoft SQL Server|tech:MySQL|tech:Oracle Database|tech:SQL,4,Naukri India IT Posting
+REAL_0573,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0574,Database Administrators,skill:Critical Thinking|tech:Linux|tech:Oracle Database|tech:UNIX,4,Naukri India IT Posting
+REAL_0575,Business Intelligence Analysts,knowledge:Mathematics|skill:Mathematics,2,Naukri India IT Posting
+REAL_0576,Web Developers,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0577,Mobile Application Developers,tech:Cisco IOS|tech:Git,2,Naukri India IT Posting
+REAL_0578,Computer Programmers,tech:HTML|tech:Java|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0579,Web Developers,tech:CSS|tech:HTML|tech:Java|tech:PHP|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0580,Database Administrators,tech:C#|tech:Java|tech:MySQL|tech:PHP,4,Naukri India IT Posting
+REAL_0581,Mobile Application Developers,tech:CSS|tech:HTML|tech:Java|tech:Tailwind CSS|tech:XML,5,Naukri India IT Posting
+REAL_0582,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0583,Computer Programmers,tech:API|tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:RESTful API|tech:Tailwind CSS|tech:jQuery,9,Naukri India IT Posting
+REAL_0584,Database Administrators,tech:Oracle Database|tech:UNIX,2,Naukri India IT Posting
+REAL_0585,Web Developers,tech:Angular|tech:JavaScript,2,Naukri India IT Posting
+REAL_0586,Computer Hardware Engineers,tech:C++|tech:UNIX,2,Naukri India IT Posting
+REAL_0587,Database Administrators,tech:C#|tech:Java,2,Naukri India IT Posting
+REAL_0588,DevOps Engineers,tech:Perl|tech:Python,2,Naukri India IT Posting
+REAL_0589,Mobile Application Developers,tech:Angular|tech:Cisco IOS|tech:Java|tech:NoSQL,4,Naukri India IT Posting
+REAL_0590,Data Engineers,tech:Hadoop|tech:Linux|tech:UNIX,3,Naukri India IT Posting
+REAL_0591,Web Developers,skill:Critical Thinking|tech:Bootstrap|tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,8,Naukri India IT Posting
+REAL_0592,Business Intelligence Analysts,skill:Speaking|tech:Data analysis|tech:PHP|tech:SQL,4,Naukri India IT Posting
+REAL_0593,Data Engineers,tech:Hadoop|tech:Java|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0594,Business Intelligence Analysts,tech:Oracle Database|tech:SAS|tech:SQL,3,Naukri India IT Posting
+REAL_0595,Data Engineers,tech:Hadoop|tech:Java,2,Naukri India IT Posting
+REAL_0596,Software Quality Assurance Analysts and Testers,knowledge:Design|tech:Java|tech:Selenium,3,Naukri India IT Posting
+REAL_0597,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:Oracle SQL Developer|tech:SQL,4,Naukri India IT Posting
+REAL_0598,Web Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:Java|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0599,UI/UX Designers,tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0600,Computer Programmers,tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:jQuery,5,Naukri India IT Posting
+REAL_0601,Cloud Solutions Architects,tech:AWS|tech:Azure,2,Naukri India IT Posting
+REAL_0602,UI/UX Designers,tech:Angular|tech:CSS|tech:HTML|tech:Tailwind CSS,4,Naukri India IT Posting
+REAL_0603,Data Engineers,tech:JSON|tech:Java|tech:Spring Framework|tech:jQuery,4,Naukri India IT Posting
+REAL_0604,Computer Hardware Engineers,skill:Critical Thinking|tech:Linux,2,Naukri India IT Posting
+REAL_0605,Data Engineers,tech:Hadoop|tech:Java|tech:Kafka,3,Naukri India IT Posting
+REAL_0606,Mobile Application Developers,tech:API|tech:Java|tech:RESTful API|tech:SQL|tech:XML,5,Naukri India IT Posting
+REAL_0607,Mobile Application Developers,tech:Angular|tech:Django|tech:Elasticsearch|tech:MongoDB|tech:MySQL,5,Naukri India IT Posting
+REAL_0608,Business Intelligence Analysts,knowledge:Mathematics|skill:Mathematics,2,Naukri India IT Posting
+REAL_0609,Web Developers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:jQuery,5,Naukri India IT Posting
+REAL_0610,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0611,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0612,Data Engineers,tech:Hadoop|tech:NoSQL|tech:Spring Framework,3,Naukri India IT Posting
+REAL_0613,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Jenkins CI|tech:PHP|tech:Perl|tech:Python|tech:Selenium,6,Naukri India IT Posting
+REAL_0614,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,6,Naukri India IT Posting
+REAL_0615,Business Intelligence Analysts,skill:Speaking|tech:Microsoft PowerPoint|tech:SQL,3,Naukri India IT Posting
+REAL_0616,Information Security Engineers,skill:Active Listening|skill:Speaking,2,Naukri India IT Posting
+REAL_0617,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|skill:Speaking|tech:C#|tech:Selenium,4,Naukri India IT Posting
+REAL_0618,Mobile Application Developers,tech:Cisco IOS|tech:Git|tech:Subversion SVN|tech:Version control,4,Naukri India IT Posting
+REAL_0619,Computer Hardware Engineers,tech:Linux|tech:Python,2,Naukri India IT Posting
+REAL_0620,Web Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:XML|tech:jQuery,8,Naukri India IT Posting
+REAL_0621,Database Administrators,skill:Speaking|tech:Oracle Database|tech:SQL,3,Naukri India IT Posting
+REAL_0622,DevOps Engineers,tech:Linux|tech:Nagios|tech:Perl|tech:Python|tech:UNIX,5,Naukri India IT Posting
+REAL_0623,DevOps Engineers,tech:Linux|tech:MySQL|tech:Nginx|tech:PHP|tech:PostgreSQL|tech:Tomcat,6,Naukri India IT Posting
+REAL_0624,Data Scientists,knowledge:Mathematics|skill:Mathematics|tech:Hadoop|tech:MySQL|tech:NoSQL|tech:Oracle Database|tech:PostgreSQL,7,Naukri India IT Posting
+REAL_0625,Cloud Solutions Architects,tech:Azure|tech:C#|tech:Microsoft SQL Server,3,Naukri India IT Posting
+REAL_0626,Web Developers,tech:Angular|tech:Bootstrap|tech:C#|tech:HTML|tech:JavaScript|tech:Microsoft SQL Server|tech:Oracle Database|tech:jQuery,8,Naukri India IT Posting
+REAL_0627,Computer Hardware Engineers,tech:API|tech:Linux|tech:RESTful API|tech:UNIX,4,Naukri India IT Posting
+REAL_0628,Business Intelligence Analysts,tech:C#|tech:MATLAB|tech:SQL,3,Naukri India IT Posting
+REAL_0629,Business Intelligence Analysts,tech:Microsoft PowerPoint|tech:SQL,2,Naukri India IT Posting
+REAL_0630,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0631,Software Quality Assurance Analysts and Testers,tech:Java|tech:Selenium,2,Naukri India IT Posting
+REAL_0632,Data Engineers,tech:Hadoop|tech:Python|tech:SQL,3,Naukri India IT Posting
+REAL_0633,Computer Hardware Engineers,tech:Java|tech:Linux,2,Naukri India IT Posting
+REAL_0634,Web Developers,tech:CSS|tech:HTML,2,Naukri India IT Posting
+REAL_0635,Full-Stack Developers,tech:Angular|tech:Hadoop|tech:JSON|tech:JavaScript|tech:MongoDB|tech:Node.js|tech:RESTful API|tech:XML|tech:jQuery,9,Naukri India IT Posting
+REAL_0636,Computer Programmers,tech:HTML|tech:JavaScript|tech:Microsoft SQL Server|tech:Oracle Database,4,Naukri India IT Posting
+REAL_0637,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:jQuery,6,Naukri India IT Posting
+REAL_0638,Business Intelligence Analysts,tech:Data analysis|tech:Oracle Database|tech:SQL,3,Naukri India IT Posting
+REAL_0639,Mobile Application Developers,skill:Speaking|tech:Git|tech:Java|tech:Subversion SVN,4,Naukri India IT Posting
+REAL_0640,Database Administrators,tech:Linux|tech:Oracle Database|tech:SQL|tech:UNIX,4,Naukri India IT Posting
+REAL_0641,Mobile Application Developers,tech:Cisco IOS|tech:SQL,2,Naukri India IT Posting
+REAL_0642,Software Quality Assurance Analysts and Testers,tech:C#|tech:Java|tech:Object oriented programming,3,Naukri India IT Posting
+REAL_0643,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Java|tech:Selenium,3,Naukri India IT Posting
+REAL_0644,DevOps Engineers,tech:AWS|tech:Azure|tech:Linux|tech:Perl|tech:Python,5,Naukri India IT Posting
+REAL_0645,Web Developers,tech:API|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:RESTful API,6,Naukri India IT Posting
+REAL_0646,Software Quality Assurance Analysts and Testers,tech:Java|tech:SQL|tech:Selenium,3,Naukri India IT Posting
+REAL_0647,Database Administrators,skill:Speaking|tech:Oracle Database|tech:SQL,3,Naukri India IT Posting
+REAL_0648,DevOps Engineers,tech:AWS|tech:Atlassian JIRA|tech:Jenkins CI|tech:Linux|tech:Tomcat,5,Naukri India IT Posting
+REAL_0649,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0650,Mobile Application Developers,tech:API|tech:JSON|tech:RESTful API|tech:WordPress,4,Naukri India IT Posting
+REAL_0651,Computer Hardware Engineers,skill:Critical Thinking|tech:Linux,2,Naukri India IT Posting
+REAL_0652,Database Administrators,skill:Speaking|tech:SAS,2,Naukri India IT Posting
+REAL_0653,Software Quality Assurance Analysts and Testers,tech:Linux|tech:UNIX,2,Naukri India IT Posting
+REAL_0654,Information Security Analysts,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0655,Mobile Application Developers,tech:API|tech:CSS|tech:Cisco IOS|tech:Git|tech:Java|tech:MySQL|tech:PHP|tech:RESTful API|tech:SQL|tech:Tailwind CSS,10,Naukri India IT Posting
+REAL_0656,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL,3,Naukri India IT Posting
+REAL_0657,Web Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:JSON|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0658,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL,3,Naukri India IT Posting
+REAL_0659,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|tech:SAP,2,Naukri India IT Posting
+REAL_0660,Web Developers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0661,Software Quality Assurance Analysts and Testers,tech:API|tech:Linux|tech:Python|tech:RESTful API|tech:SQL|tech:Selenium|tech:UNIX,7,Naukri India IT Posting
+REAL_0662,Computer Systems Analysts,tech:API|tech:Java|tech:Oracle Database|tech:RESTful API,4,Naukri India IT Posting
+REAL_0663,Data Engineers,tech:AWS|tech:Hadoop,2,Naukri India IT Posting
+REAL_0664,Network and Computer Systems Administrators,tech:Linux|tech:Shell script,2,Naukri India IT Posting
+REAL_0665,Network and Computer Systems Administrators,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0666,Information Technology Project Managers,tech:C#|tech:Microsoft SQL Server|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0667,Mobile Application Developers,tech:JSON|tech:Java|tech:XML,3,Naukri India IT Posting
+REAL_0668,Web Developers,tech:Angular|tech:JavaScript|tech:jQuery,3,Naukri India IT Posting
+REAL_0669,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|tech:Linux|tech:Python|tech:Shell script,4,Naukri India IT Posting
+REAL_0670,Information Technology Project Managers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0671,Database Administrators,tech:Microsoft SQL Server|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0672,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Linux|tech:SQL|tech:Selenium|tech:UNIX,5,Naukri India IT Posting
+REAL_0673,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0674,Data Scientists,knowledge:Mathematics|skill:Mathematics|tech:Java|tech:Python,4,Naukri India IT Posting
+REAL_0675,Data Warehousing Specialists,tech:SQL|tech:Teradata Database,2,Naukri India IT Posting
+REAL_0676,Software Quality Assurance Analysts and Testers,tech:Java|tech:SQL|tech:Selenium,3,Naukri India IT Posting
+REAL_0677,Web Developers,tech:Angular|tech:HTML|tech:Java|tech:Microsoft SQL Server|tech:Microsoft Visual Studio|tech:jQuery,6,Naukri India IT Posting
+REAL_0678,Data Engineers,tech:Cassandra|tech:Hadoop|tech:Java|tech:MongoDB|tech:Oracle Database|tech:SQL,6,Naukri India IT Posting
+REAL_0679,Data Warehousing Specialists,tech:Oracle Database|tech:SQL|tech:UNIX,3,Naukri India IT Posting
+REAL_0680,Software Quality Assurance Analysts and Testers,tech:SQL|tech:Tableau,2,Naukri India IT Posting
+REAL_0681,Information Technology Project Managers,tech:C#|tech:Microsoft SQL Server|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0682,Web Developers,tech:CSS|tech:Drupal|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:WordPress|tech:XML|tech:jQuery,10,Naukri India IT Posting
+REAL_0683,Web Developers,tech:HTML|tech:JavaScript|tech:PHP|tech:PostgreSQL|tech:SQL,5,Naukri India IT Posting
+REAL_0684,Software Quality Assurance Analysts and Testers,tech:Appium|tech:Selenium,2,Naukri India IT Posting
+REAL_0685,Mobile Application Developers,tech:Cisco IOS|tech:Object oriented programming,2,Naukri India IT Posting
+REAL_0686,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|skill:Speaking|tech:JMeter,3,Naukri India IT Posting
+REAL_0687,Web Developers,tech:HTML|tech:JavaScript|tech:MySQL|tech:Object oriented programming|tech:PHP|tech:WordPress|tech:XML,7,Naukri India IT Posting
+REAL_0688,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Linux|tech:MySQL|tech:SQL|tech:Selenium|tech:UNIX,6,Naukri India IT Posting
+REAL_0689,DevOps Engineers,tech:Java|tech:Maven,2,Naukri India IT Posting
+REAL_0690,Computer Programmers,tech:C#|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0691,Data Engineers,tech:Hadoop|tech:Java|tech:PostgreSQL|tech:Python|tech:Tableau,5,Naukri India IT Posting
+REAL_0692,DevOps Engineers,tech:Ansible|tech:Docker|tech:Jenkins CI|tech:Perl|tech:Python,5,Naukri India IT Posting
+REAL_0693,Database Administrators,tech:API|tech:Oracle Database|tech:Oracle PL/SQL|tech:RESTful API|tech:XML,5,Naukri India IT Posting
+REAL_0694,DevOps Engineers,tech:AWS|tech:Linux,2,Naukri India IT Posting
+REAL_0695,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Nagios,2,Naukri India IT Posting
+REAL_0696,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:SQL,3,Naukri India IT Posting
+REAL_0697,Software Quality Assurance Analysts and Testers,tech:Atlassian JIRA|tech:MySQL|tech:SQL|tech:Selenium,4,Naukri India IT Posting
+REAL_0698,Mobile Application Developers,tech:JSON|tech:Java,2,Naukri India IT Posting
+REAL_0699,Full-Stack Developers,tech:Angular|tech:JavaScript|tech:Node.js,3,Naukri India IT Posting
+REAL_0700,Business Intelligence Analysts,skill:Critical Thinking|skill:Speaking|tech:Microsoft Office|tech:SAS|tech:SQL|tech:UNIX,6,Naukri India IT Posting
+REAL_0701,Mobile Application Developers,tech:Linux|tech:SQL|tech:XML,3,Naukri India IT Posting
+REAL_0702,Information Technology Project Managers,skill:Speaking|tech:SAP,2,Naukri India IT Posting
+REAL_0703,Database Administrators,tech:Oracle Database|tech:Shell script|tech:UNIX,3,Naukri India IT Posting
+REAL_0704,Information Technology Project Managers,skill:Speaking|tech:JavaScript|tech:MySQL|tech:PHP,4,Naukri India IT Posting
+REAL_0705,Database Administrators,tech:Angular|tech:jQuery,2,Naukri India IT Posting
+REAL_0706,Computer Programmers,skill:Speaking|tech:CSS|tech:Java|tech:JavaScript|tech:Microsoft Office|tech:Oracle Database|tech:Oracle PL/SQL|tech:Tailwind CSS,8,Naukri India IT Posting
+REAL_0707,Database Administrators,tech:API|tech:Drupal|tech:PHP|tech:RESTful API,4,Naukri India IT Posting
+REAL_0708,Mobile Application Developers,knowledge:Mathematics|skill:Mathematics|tech:Cisco IOS,3,Naukri India IT Posting
+REAL_0709,Database Administrators,skill:Speaking|tech:Git|tech:PHP|tech:Subversion SVN,4,Naukri India IT Posting
+REAL_0710,Full-Stack Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:MongoDB|tech:Node.js|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0711,Computer Hardware Engineers,tech:SystemVerilog|tech:Verilog,2,Naukri India IT Posting
+REAL_0712,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Selenium|tech:UNIX,3,Naukri India IT Posting
+REAL_0713,Database Administrators,tech:HTML|tech:JavaScript,2,Naukri India IT Posting
+REAL_0714,Mobile Application Developers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0715,Mobile Application Developers,tech:C++|tech:Cisco IOS|tech:JSON,3,Naukri India IT Posting
+REAL_0716,Data Warehousing Specialists,skill:Speaking|tech:UNIX,2,Naukri India IT Posting
+REAL_0717,Mobile Application Developers,tech:Cisco IOS|tech:RESTful API,2,Naukri India IT Posting
+REAL_0718,Mobile Application Developers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0719,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Selenium,2,Naukri India IT Posting
+REAL_0720,Mobile Application Developers,tech:API|tech:Cisco IOS|tech:RESTful API,3,Naukri India IT Posting
+REAL_0721,UI/UX Designers,skill:Speaking|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS|tech:XML,6,Naukri India IT Posting
+REAL_0722,Information Technology Project Managers,skill:Speaking|tech:C#|tech:HTML|tech:Java|tech:Microsoft SQL Server|tech:XML|tech:jQuery,7,Naukri India IT Posting
+REAL_0723,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Selenium,2,Naukri India IT Posting
+REAL_0724,Computer Hardware Engineers,skill:Speaking|tech:C++,2,Naukri India IT Posting
+REAL_0725,Information Technology Project Managers,skill:Speaking|tech:C#|tech:HTML|tech:Java|tech:Microsoft SQL Server|tech:XML|tech:jQuery,7,Naukri India IT Posting
+REAL_0726,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:RESTful API|tech:XML,4,Naukri India IT Posting
+REAL_0727,Mobile Application Developers,tech:HTML|tech:JSON|tech:JavaScript|tech:SQL|tech:XML,5,Naukri India IT Posting
+REAL_0728,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Selenium,2,Naukri India IT Posting
+REAL_0729,Software Quality Assurance Analysts and Testers,tech:Java|tech:Selenium,2,Naukri India IT Posting
+REAL_0730,UI/UX Designers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:PHP|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0731,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:Java,3,Naukri India IT Posting
+REAL_0732,Computer Programmers,tech:Microsoft SQL Server|tech:Microsoft Visual Basic,2,Naukri India IT Posting
+REAL_0733,Software Quality Assurance Analysts and Testers,tech:Atlassian JIRA|tech:CSS|tech:HTML|tech:Java|tech:Perl|tech:Python|tech:Selenium|tech:Tailwind CSS,8,Naukri India IT Posting
+REAL_0734,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0735,Cloud Solutions Architects,tech:Azure|tech:C#|tech:Microsoft SQL Server,3,Naukri India IT Posting
+REAL_0736,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Perl|tech:Python,3,Naukri India IT Posting
+REAL_0737,Mobile Application Developers,tech:Cisco IOS|tech:JavaScript,2,Naukri India IT Posting
+REAL_0738,Mobile Application Developers,tech:C++|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0739,Data Engineers,tech:Hadoop|tech:Java,2,Naukri India IT Posting
+REAL_0740,Computer Hardware Engineers,tech:C++|tech:MATLAB,2,Naukri India IT Posting
+REAL_0741,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL|tech:XML,3,Naukri India IT Posting
+REAL_0742,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|tech:C#|tech:Git|tech:Selenium,4,Naukri India IT Posting
+REAL_0743,Data Engineers,tech:Hadoop|tech:Linux|tech:Perl|tech:Python|tech:Shell script,5,Naukri India IT Posting
+REAL_0744,Database Administrators,tech:Python|tech:SQL,2,Naukri India IT Posting
+REAL_0745,Data Engineers,tech:Hadoop|tech:Linux|tech:Perl|tech:Python|tech:Shell script,5,Naukri India IT Posting
+REAL_0746,Mobile Application Developers,tech:Cisco IOS|tech:JSON|tech:Microsoft SQL Server|tech:SQL|tech:XML,5,Naukri India IT Posting
+REAL_0747,Business Intelligence Analysts,tech:SQL|tech:Tableau,2,Naukri India IT Posting
+REAL_0748,Full-Stack Developers,tech:Java|tech:Python,2,Naukri India IT Posting
+REAL_0749,Full-Stack Developers,tech:Angular|tech:Java|tech:JavaScript|tech:MongoDB|tech:MySQL|tech:Node.js|tech:React|tech:Redis,8,Naukri India IT Posting
+REAL_0750,Mobile Application Developers,tech:Data analysis|tech:RESTful API,2,Naukri India IT Posting
+REAL_0751,Computer Systems Engineers/Architects,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0752,Computer Hardware Engineers,tech:C++|tech:Java|tech:Linux,3,Naukri India IT Posting
+REAL_0753,Mobile Application Developers,tech:JSON|tech:Java|tech:XML,3,Naukri India IT Posting
+REAL_0754,Mobile Application Developers,tech:Cisco IOS|tech:Microsoft Visual Studio,2,Naukri India IT Posting
+REAL_0755,Software Quality Assurance Analysts and Testers,tech:JUnit|tech:Java|tech:TestNG,3,Naukri India IT Posting
+REAL_0756,Computer Hardware Engineers,tech:C++|tech:Linux,2,Naukri India IT Posting
+REAL_0757,Software Quality Assurance Analysts and Testers,tech:CSS|tech:HTML|tech:JSON|tech:JavaScript|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0758,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0759,Database Administrators,tech:Oracle Database|tech:SAP|tech:SQL,3,Naukri India IT Posting
+REAL_0760,Full-Stack Developers,tech:JavaScript|tech:MongoDB|tech:Node.js,3,Naukri India IT Posting
+REAL_0761,Cloud Solutions Architects,tech:MariaDB|tech:Microsoft SQL Server|tech:MySQL|tech:Oracle Database|tech:PostgreSQL|tech:SQL,6,Naukri India IT Posting
+REAL_0762,Mobile Application Developers,tech:C++|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0763,Mobile Application Developers,tech:JSON|tech:Java,2,Naukri India IT Posting
+REAL_0764,Database Administrators,skill:Critical Thinking|skill:Speaking|tech:SAP|tech:SQL|tech:UNIX,5,Naukri India IT Posting
+REAL_0765,Mobile Application Developers,tech:Cisco IOS|tech:Object oriented programming,2,Naukri India IT Posting
+REAL_0766,Full-Stack Developers,tech:CSS|tech:HTML|tech:JavaScript|tech:SQL|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0767,UI/UX Designers,tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:Linux|tech:PHP|tech:Python|tech:Tailwind CSS,8,Naukri India IT Posting
+REAL_0768,Mobile Application Developers,tech:Atlassian JIRA|tech:Git|tech:Subversion SVN,3,Naukri India IT Posting
+REAL_0769,Business Intelligence Analysts,skill:Speaking|tech:Microsoft Excel,2,Naukri India IT Posting
+REAL_0770,UI/UX Designers,skill:Speaking|tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:jQuery,6,Naukri India IT Posting
+REAL_0771,DevOps Engineers,tech:Ansible|tech:Perl,2,Naukri India IT Posting
+REAL_0772,Computer Programmers,tech:C|tech:C#|tech:Linux|tech:MySQL|tech:PHP,5,Naukri India IT Posting
+REAL_0773,Computer Programmers,tech:HTML|tech:MySQL|tech:PHP,3,Naukri India IT Posting
+REAL_0774,Computer Programmers,tech:C#|tech:HTML|tech:JavaScript|tech:Microsoft .NET Framework|tech:Microsoft SQL Server|tech:XML,6,Naukri India IT Posting
+REAL_0775,Business Intelligence Analysts,tech:Microsoft SQL Server|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0776,Software Quality Assurance Analysts and Testers,tech:Java|tech:Selenium,2,Naukri India IT Posting
+REAL_0777,UI/UX Designers,tech:CSS|tech:Tailwind CSS,2,Naukri India IT Posting
+REAL_0778,Computer Programmers,tech:C#|tech:HTML|tech:JavaScript|tech:Microsoft .NET Framework|tech:Microsoft SQL Server|tech:XML,6,Naukri India IT Posting
+REAL_0779,Data Engineers,skill:Speaking|tech:Hadoop|tech:Java,3,Naukri India IT Posting
+REAL_0780,Mobile Application Developers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0781,Data Warehousing Specialists,skill:Speaking|tech:Teradata Database,2,Naukri India IT Posting
+REAL_0782,Database Administrators,tech:Linux|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0783,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0784,Mobile Application Developers,tech:JSON|tech:XML,2,Naukri India IT Posting
+REAL_0785,Computer Programmers,skill:Speaking|tech:Drupal|tech:WordPress,3,Naukri India IT Posting
+REAL_0786,Computer Programmers,tech:C#|tech:HTML|tech:JavaScript|tech:Microsoft SQL Server|tech:XML,5,Naukri India IT Posting
+REAL_0787,Mobile Application Developers,tech:Cisco IOS|tech:Java,2,Naukri India IT Posting
+REAL_0788,Computer Programmers,tech:C|tech:C#|tech:Linux|tech:MySQL|tech:PHP,5,Naukri India IT Posting
+REAL_0789,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Microsoft SQL Server|tech:SQL,3,Naukri India IT Posting
+REAL_0790,Mobile Application Developers,skill:Critical Thinking|skill:Speaking|tech:Cisco IOS,3,Naukri India IT Posting
+REAL_0791,Mobile Application Developers,tech:Cisco IOS|tech:RESTful API,2,Naukri India IT Posting
+REAL_0792,Mobile Application Developers,skill:Critical Thinking|tech:Java,2,Naukri India IT Posting
+REAL_0793,Computer User Support Specialists,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0794,Software Quality Assurance Analysts and Testers,tech:API|tech:HTML|tech:RESTful API,3,Naukri India IT Posting
+REAL_0795,Computer User Support Specialists,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0796,Computer User Support Specialists,skill:Speaking|tech:Microsoft .NET Framework,2,Naukri India IT Posting
+REAL_0797,Mobile Application Developers,tech:Git|tech:RESTful API|tech:Version control,3,Naukri India IT Posting
+REAL_0798,Database Administrators,tech:MySQL|tech:SQL|tech:Snowflake,3,Naukri India IT Posting
+REAL_0799,Cloud Solutions Architects,tech:Azure|tech:C#|tech:Microsoft SQL Server|tech:Microsoft Visual Studio|tech:SQL,5,Naukri India IT Posting
+REAL_0800,Database Administrators,tech:Linux|tech:MySQL|tech:UNIX,3,Naukri India IT Posting
+REAL_0801,Computer User Support Specialists,skill:Speaking|tech:Microsoft .NET Framework,2,Naukri India IT Posting
+REAL_0802,Computer Programmers,tech:CSS|tech:HTML,2,Naukri India IT Posting
+REAL_0803,Information Technology Project Managers,tech:CSS|tech:HTML|tech:jQuery,3,Naukri India IT Posting
+REAL_0804,Computer Systems Analysts,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0805,UI/UX Designers,tech:CSS|tech:Tailwind CSS,2,Naukri India IT Posting
+REAL_0806,Full-Stack Developers,tech:Angular|tech:CSS|tech:Django|tech:Flask|tech:HTML|tech:JavaScript|tech:Python,7,Naukri India IT Posting
+REAL_0807,Database Administrators,tech:MongoDB|tech:NoSQL,2,Naukri India IT Posting
+REAL_0808,Information Security Engineers,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0809,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0810,Database Administrators,tech:Oracle Database|tech:SQL,2,Naukri India IT Posting
+REAL_0811,Computer Programmers,skill:Speaking|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:jQuery,6,Naukri India IT Posting
+REAL_0812,Computer Hardware Engineers,skill:Speaking|tech:C#|tech:Linux,3,Naukri India IT Posting
+REAL_0813,Computer Hardware Engineers,skill:Critical Thinking|tech:MATLAB,2,Naukri India IT Posting
+REAL_0814,Computer Programmers,skill:Speaking|tech:AJAX|tech:C#|tech:Java|tech:JavaScript|tech:Microsoft SQL Server,6,Naukri India IT Posting
+REAL_0815,Computer Programmers,skill:Speaking|tech:Microsoft SQL Server|tech:Microsoft Visual Basic,3,Naukri India IT Posting
+REAL_0816,Software Quality Assurance Analysts and Testers,tech:Atlassian JIRA|tech:JMeter|tech:Jenkins CI|tech:Selenium,4,Naukri India IT Posting
+REAL_0817,Information Technology Project Managers,tech:Java|tech:Oracle PL/SQL,2,Naukri India IT Posting
+REAL_0818,UI/UX Designers,tech:Angular|tech:CSS|tech:HTML|tech:JavaScript|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0819,Information Technology Project Managers,tech:C#|tech:HTML|tech:Java|tech:Microsoft SQL Server|tech:XML|tech:jQuery,6,Naukri India IT Posting
+REAL_0820,Computer Systems Engineers/Architects,skill:Speaking|tech:Java|tech:Oracle Database|tech:SQL|tech:UNIX,5,Naukri India IT Posting
+REAL_0821,Information Technology Project Managers,skill:Speaking|tech:Microsoft Office,2,Naukri India IT Posting
+REAL_0822,Software Quality Assurance Analysts and Testers,tech:JUnit|tech:Selenium,2,Naukri India IT Posting
+REAL_0823,UI/UX Designers,tech:CSS|tech:HTML|tech:Tailwind CSS,3,Naukri India IT Posting
+REAL_0824,Software Quality Assurance Analysts and Testers,tech:API|tech:Java|tech:RESTful API|tech:SQL,4,Naukri India IT Posting
+REAL_0825,Computer Systems Analysts,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0826,Computer Programmers,tech:Angular|tech:JavaScript|tech:MongoDB|tech:PHP|tech:XML|tech:jQuery,6,Naukri India IT Posting
+REAL_0827,Software Quality Assurance Analysts and Testers,tech:JUnit|tech:Selenium,2,Naukri India IT Posting
+REAL_0828,Computer Programmers,skill:Speaking|tech:HTML|tech:Java|tech:PHP,4,Naukri India IT Posting
+REAL_0829,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:JUnit|tech:Maven|tech:Selenium,4,Naukri India IT Posting
+REAL_0830,Database Administrators,tech:Microsoft SQL Server|tech:Migration,2,Naukri India IT Posting
+REAL_0831,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|skill:Speaking|tech:Selenium,3,Naukri India IT Posting
+REAL_0832,Computer Programmers,tech:Microsoft Active Server Pages ASP|tech:Microsoft Visual Basic|tech:PHP|tech:SQL,4,Naukri India IT Posting
+REAL_0833,Computer Programmers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:XML|tech:jQuery,8,Naukri India IT Posting
+REAL_0834,UI/UX Designers,skill:Speaking|tech:Bootstrap|tech:CSS|tech:HTML|tech:JavaScript|tech:jQuery,6,Naukri India IT Posting
+REAL_0835,Software Quality Assurance Analysts and Testers,tech:API|tech:Atlassian JIRA|tech:JMeter|tech:JUnit|tech:Java|tech:Linux|tech:RESTful API|tech:Selenium,8,Naukri India IT Posting
+REAL_0836,Information Technology Project Managers,tech:JavaScript|tech:MySQL|tech:PHP,3,Naukri India IT Posting
+REAL_0837,Computer Hardware Engineers,tech:C#|tech:SQL,2,Naukri India IT Posting
+REAL_0838,Computer Systems Analysts,skill:Speaking|tech:CSS|tech:HTML|tech:MySQL|tech:Tailwind CSS,5,Naukri India IT Posting
+REAL_0839,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0840,Computer Programmers,tech:CSS|tech:HTML|tech:JavaScript|tech:MySQL|tech:PHP|tech:Tailwind CSS|tech:XML|tech:jQuery,8,Naukri India IT Posting
+REAL_0841,Network and Computer Systems Administrators,tech:Active directory|tech:Microsoft Active Directory,2,Naukri India IT Posting
+REAL_0842,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API|tech:SQL,3,Naukri India IT Posting
+REAL_0843,Computer User Support Specialists,skill:Speaking|tech:Java|tech:Oracle Database|tech:UNIX,4,Naukri India IT Posting
+REAL_0844,Software Quality Assurance Analysts and Testers,tech:BGP|tech:Linux|tech:Perl,3,Naukri India IT Posting
+REAL_0845,Computer Systems Analysts,skill:Speaking|tech:Linux,2,Naukri India IT Posting
+REAL_0846,Database Administrators,tech:Linux|tech:MySQL,2,Naukri India IT Posting
+REAL_0847,Software Quality Assurance Analysts and Testers,tech:API|tech:Atlassian JIRA|tech:JMeter|tech:JUnit|tech:Java|tech:Linux|tech:RESTful API|tech:Selenium,8,Naukri India IT Posting
+REAL_0848,Computer User Support Specialists,skill:Speaking|tech:Java|tech:Linux|tech:Oracle Database,4,Naukri India IT Posting
+REAL_0849,Software Quality Assurance Analysts and Testers,tech:Java|tech:Shell script,2,Naukri India IT Posting
+REAL_0850,Computer Programmers,tech:DHTML|tech:HTML|tech:Java|tech:JavaScript|tech:Microsoft Active Server Pages ASP|tech:Microsoft SQL Server|tech:Microsoft Visual Studio|tech:MySQL|tech:PHP|tech:SQL|tech:XHTML,11,Naukri India IT Posting
+REAL_0851,Computer Programmers,tech:CSS|tech:HTML|tech:Linux|tech:MySQL|tech:PHP|tech:Tailwind CSS,6,Naukri India IT Posting
+REAL_0852,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Selenium,2,Naukri India IT Posting
+REAL_0853,Computer Programmers,tech:Microsoft Visual Basic|tech:PHP|tech:SQL,3,Naukri India IT Posting
+REAL_0854,Database Administrators,skill:Speaking|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0855,Database Administrators,tech:C++|tech:Teradata Database,2,Naukri India IT Posting
+REAL_0856,Machine Learning Engineers,knowledge:Mathematics|skill:Mathematics,2,Naukri India IT Posting
+REAL_0857,Computer Systems Analysts,skill:Speaking|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0858,Data Engineers,skill:Critical Thinking|tech:Java,2,Naukri India IT Posting
+REAL_0859,Data Engineers,tech:Hadoop|tech:Linux,2,Naukri India IT Posting
+REAL_0860,Computer Programmers,tech:C#|tech:CSS|tech:HTML|tech:JavaScript|tech:Microsoft SQL Server|tech:NoSQL|tech:SQL|tech:Tailwind CSS,8,Naukri India IT Posting
+REAL_0861,Database Administrators,tech:Oracle PL/SQL|tech:SQL|tech:UNIX,3,Naukri India IT Posting
+REAL_0862,Software Quality Assurance Analysts and Testers,tech:Appium|tech:Cisco IOS|tech:Selenium,3,Naukri India IT Posting
+REAL_0863,Software Quality Assurance Analysts and Testers,tech:Appium|tech:C#|tech:Selenium,3,Naukri India IT Posting
+REAL_0864,Computer User Support Specialists,skill:Critical Thinking|skill:Speaking|tech:Java|tech:Microsoft Excel|tech:Oracle PL/SQL|tech:Perl|tech:Python|tech:SQL,8,Naukri India IT Posting
+REAL_0865,Software Quality Assurance Analysts and Testers,tech:Appium|tech:Selenium,2,Naukri India IT Posting
+REAL_0866,Software Quality Assurance Analysts and Testers,skill:Critical Thinking|tech:Java|tech:Linux|tech:Maven|tech:Selenium|tech:TestNG|tech:UNIX,7,Naukri India IT Posting
+REAL_0867,Computer User Support Specialists,skill:Speaking|tech:Atlassian JIRA|tech:Linux|tech:ServiceNow|tech:UNIX,5,Naukri India IT Posting
+REAL_0868,Computer Programmers,skill:Speaking|tech:Microsoft SQL Server|tech:Oracle PL/SQL,3,Naukri India IT Posting
+REAL_0869,Database Administrators,tech:Oracle Database|tech:SQL|tech:UNIX,3,Naukri India IT Posting
+REAL_0870,Data Engineers,tech:Hadoop|tech:Python,2,Naukri India IT Posting
+REAL_0871,Computer Systems Engineers/Architects,tech:Linux|tech:Oracle Database|tech:UNIX,3,Naukri India IT Posting
+REAL_0872,Full-Stack Developers,tech:Java|tech:MongoDB|tech:NoSQL|tech:Node.js,4,Naukri India IT Posting
+REAL_0873,Data Scientists,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0874,Computer Network Support Specialists,tech:Active directory|tech:Microsoft Active Directory|tech:UNIX,3,Naukri India IT Posting
+REAL_0875,Computer Hardware Engineers,tech:C++|tech:Linux|tech:Subversion SVN|tech:UNIX,4,Naukri India IT Posting
+REAL_0876,DevOps Engineers,tech:Java|tech:Jenkins CI|tech:Maven|tech:Subversion SVN,4,Naukri India IT Posting
+REAL_0877,Computer Systems Analysts,skill:Critical Thinking|skill:Speaking,2,Naukri India IT Posting
+REAL_0878,Software Quality Assurance Analysts and Testers,tech:JUnit|tech:Selenium|tech:TestNG,3,Naukri India IT Posting
+REAL_0879,Data Engineers,tech:Hadoop|tech:Python,2,Naukri India IT Posting
+REAL_0880,Information Security Analysts,skill:Speaking|tech:Active directory|tech:Microsoft Active Directory|tech:SQL|tech:UNIX,5,Naukri India IT Posting
+REAL_0881,Software Quality Assurance Analysts and Testers,tech:Java|tech:Selenium,2,Naukri India IT Posting
+REAL_0882,Computer Systems Engineers/Architects,tech:Java|tech:Oracle PL/SQL|tech:Spring Framework|tech:UNIX,4,Naukri India IT Posting
+REAL_0883,Database Administrators,tech:Shell script|tech:UNIX,2,Naukri India IT Posting
+REAL_0884,Computer Systems Analysts,tech:Oracle Database|tech:Oracle PL/SQL,2,Naukri India IT Posting
+REAL_0885,Data Engineers,tech:Oracle Database|tech:Shell script,2,Naukri India IT Posting
+REAL_0886,Full-Stack Developers,tech:Angular|tech:Bootstrap|tech:CSS|tech:HTML|tech:Java|tech:JavaScript|tech:PHP|tech:jQuery,8,Naukri India IT Posting
+REAL_0887,Software Quality Assurance Analysts and Testers,tech:Appium|tech:Cisco IOS|tech:Selenium,3,Naukri India IT Posting
+REAL_0888,Full-Stack Developers,tech:AWS|tech:Angular|tech:Docker|tech:MongoDB|tech:Node.js,5,Naukri India IT Posting
+REAL_0889,Data Engineers,skill:Speaking|tech:Java,2,Naukri India IT Posting
+REAL_0890,Business Intelligence Analysts,skill:Speaking|tech:Data analysis|tech:Oracle Database,3,Naukri India IT Posting
+REAL_0891,DevOps Engineers,tech:Jenkins CI|tech:Tomcat,2,Naukri India IT Posting
+REAL_0892,Data Warehousing Specialists,tech:Hadoop|tech:SQL|tech:Shell script|tech:UNIX,4,Naukri India IT Posting
+REAL_0893,Database Administrators,tech:Java|tech:SAP,2,Naukri India IT Posting
+REAL_0894,Full-Stack Developers,tech:Angular|tech:JSON|tech:Java|tech:JavaScript|tech:Node.js,5,Naukri India IT Posting
+REAL_0895,Database Administrators,tech:Microsoft SQL Server|tech:SQL,2,Naukri India IT Posting
+REAL_0896,Database Administrators,tech:Oracle Database|tech:UNIX,2,Naukri India IT Posting
+REAL_0897,Software Quality Assurance Analysts and Testers,tech:JMeter|tech:Selenium,2,Naukri India IT Posting
+REAL_0898,Computer Hardware Engineers,tech:C++|tech:Perl|tech:Shell script|tech:Verilog,4,Naukri India IT Posting
+REAL_0899,Data Engineers,tech:Oracle Database|tech:Shell script,2,Naukri India IT Posting
+REAL_0900,Software Quality Assurance Analysts and Testers,tech:C#|tech:Selenium,2,Naukri India IT Posting
+REAL_0901,Machine Learning Engineers,tech:Linux|tech:Python,2,Naukri India IT Posting
+REAL_0902,DevOps Engineers,tech:Linux|tech:UNIX,2,Naukri India IT Posting
+REAL_0903,Software Quality Assurance Analysts and Testers,tech:Appium|tech:Atlassian JIRA|tech:Cisco IOS|tech:Linux|tech:MySQL|tech:PostgreSQL|tech:Selenium|tech:UNIX,8,Naukri India IT Posting
+REAL_0904,Software Quality Assurance Analysts and Testers,tech:API|tech:RESTful API,2,Naukri India IT Posting
+REAL_0905,Software Quality Assurance Analysts and Testers,tech:Jenkins CI|tech:Selenium,2,Naukri India IT Posting
+REAL_0906,Software Quality Assurance Analysts and Testers,tech:Linux|tech:SQL,2,Naukri India IT Posting
+REAL_0907,Database Administrators,tech:Linux|tech:Oracle Database,2,Naukri India IT Posting
+REAL_0908,Software Quality Assurance Analysts and Testers,tech:Java|tech:Linux|tech:Python|tech:Selenium|tech:Shell script|tech:UNIX,6,Naukri India IT Posting
+REAL_0909,Full-Stack Developers,tech:Angular|tech:JavaScript|tech:PHP,3,Naukri India IT Posting
+REAL_0910,Full-Stack Developers,tech:API|tech:Angular|tech:PHP|tech:Python|tech:RESTful API,5,Naukri India IT Posting
+REAL_0911,Data Scientists,tech:C++|tech:Java|tech:Python,3,Naukri India IT Posting
+REAL_0912,Database Administrators,skill:Critical Thinking|skill:Speaking|tech:SQL|tech:UNIX,4,Naukri India IT Posting
+REAL_0913,Software Quality Assurance Analysts and Testers,skill:Speaking|tech:Cisco IOS,2,Naukri India IT Posting
+REAL_0914,Computer Hardware Engineers,tech:C++|tech:Verilog,2,Naukri India IT Posting
+REAL_0915,Data Engineers,tech:Hadoop|tech:Python|tech:Shell script,3,Naukri India IT Posting
+REAL_0916,Database Administrators,tech:Oracle Database|tech:Oracle PL/SQL,2,Naukri India IT Posting
+REAL_0917,Data Engineers,tech:Hadoop|tech:Java|tech:Python|tech:Spring Framework,4,Naukri India IT Posting
+REAL_0918,Software Quality Assurance Analysts and Testers,tech:API|tech:Cisco IOS|tech:RESTful API,3,Naukri India IT Posting
+REAL_0919,Software Quality Assurance Analysts and Testers,tech:Appium|tech:C#|tech:Java|tech:Selenium,4,Naukri India IT Posting
+REAL_0920,Database Administrators,tech:Linux|tech:MySQL|tech:SQL|tech:UNIX,4,Naukri India IT Posting
+REAL_0921,Machine Learning Engineers,knowledge:Mathematics|skill:Mathematics,2,Naukri India IT Posting
+REAL_0922,Computer Hardware Engineers,skill:Speaking|tech:Microsoft PowerShell,2,Naukri India IT Posting
+REAL_0923,Data Engineers,tech:Hadoop|tech:Java,2,Naukri India IT Posting
+REAL_0924,Data Warehousing Specialists,tech:SAP|tech:UNIX,2,Naukri India IT Posting
+REAL_0925,Database Administrators,skill:Speaking|tech:C#|tech:Microsoft .NET Framework,3,Naukri India IT Posting
+REAL_0926,Software Quality Assurance Analysts and Testers,tech:Java|tech:Selenium,2,Naukri India IT Posting

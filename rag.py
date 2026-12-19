@@ -235,8 +235,9 @@ class JobIndex:
 
     @property
     def label(self) -> str:
+        kind = "real postings" if "imported" in set(self.df.get("source_type", [])) else "sample postings"
         return (("MiniLM sentence embeddings" if self.backend == "minilm" else "TF-IDF vectors")
-                + f" - {len(self.docs)} sample postings")
+                + f" - {len(self.docs)} {kind}")
 
     def _embed_query(self, q: str) -> np.ndarray:
         if self.backend == "minilm":

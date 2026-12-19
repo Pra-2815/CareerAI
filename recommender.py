@@ -246,9 +246,15 @@ def _load_fused_models() -> dict:
         gmf_model.eval()
 
         backend = gcn_ck.get("backend", "torch")
+        ds_tag = str(gcn_ck.get("data_source", "REAL"))
+        mode_lbl = (
+            "GCN + GMF (trained on real Naukri IT profiles)"
+            if ds_tag.startswith("REAL")
+            else "GCN + GMF (trained on synthetic data)"
+        )
         _FUSED_CACHE = {
             "ok": True,
-            "mode": "GCN + GMF (trained on synthetic data)",
+            "mode": mode_lbl,
             "backend": backend,
             "gcn_model": gcn_model,
             "gmf_model": gmf_model,

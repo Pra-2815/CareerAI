@@ -1,0 +1,94 @@
+section,item,subgroup,value,unit,note
+meta,aggregated_on,,2026-11-27,date,PrepNPlaced job corpus; method at https://www.prepnplaced.com/india-tech-hiring-report-2026#methodology
+meta,window,,2026-10-27..2026-11-27,dates,posted_at of the India-focused sources
+headline,postings_total,,17723,count,"India-focused sources (LinkedIn company feeds 16,044; Naukri company 1,674; promoted 5), posted 27 Oct-27 Nov 2026"
+headline,entry_or_junior,,654,count,seniority entry 31 + junior 623
+headline,entry_or_junior_pct,,3.7,percent,
+headline,senior,,9688,count,
+headline,senior_pct,,54.7,percent,
+headline,lead,,404,count,
+headline,mid,,6977,count,
+headline,remote_flagged,,76,count,
+headline,remote_pct,,0.4,percent,
+role_family,software_engineer,,3902,count,22.0% of postings
+role_family,data_analyst,,2594,count,14.6% of postings
+role_family,other_unclassified,,1965,count,11.1% of postings
+role_family,devops,,1666,count,9.4% of postings
+role_family,data_engineer,,1419,count,8.0% of postings
+role_family,qa,,1034,count,5.8% of postings
+role_family,program_manager,,872,count,4.9% of postings
+role_family,fullstack,,859,count,4.8% of postings
+role_family,data_scientist,,848,count,4.8% of postings
+skill_mention_all,Python,,5168,count,29.2% of all postings (word-boundary match in title+description)
+skill_mention_all,SQL,,3855,count,21.8% of all postings (word-boundary match in title+description)
+skill_mention_all,Azure,,3445,count,19.4% of all postings (word-boundary match in title+description)
+skill_mention_all,AWS,,2958,count,16.7% of all postings (word-boundary match in title+description)
+skill_mention_all,Java,,2684,count,15.1% of all postings (word-boundary match in title+description)
+skill_mention_all,Kubernetes,,1903,count,10.7% of all postings (word-boundary match in title+description)
+skill_mention_all,Excel,,1775,count,10.0% of all postings (word-boundary match in title+description)
+skill_mention_all,Machine Learning,,1666,count,9.4% of all postings (word-boundary match in title+description)
+skill_mention_all,GCP,,1593,count,9.0% of all postings (word-boundary match in title+description)
+skill_mention_all,Docker,,1512,count,8.5% of all postings (word-boundary match in title+description)
+skill_mention_all,Power BI,,1206,count,6.8% of all postings (word-boundary match in title+description)
+skill_mention_all,Databricks,,894,count,5.0% of all postings (word-boundary match in title+description)
+skill_mention_all,Kafka,,849,count,4.8% of all postings (word-boundary match in title+description)
+skill_mention_all,Spark,,793,count,4.5% of all postings (word-boundary match in title+description)
+skill_mention_all,Tableau,,713,count,4.0% of all postings (word-boundary match in title+description)
+skill_mention_all,Snowflake,,694,count,3.9% of all postings (word-boundary match in title+description)
+skill_mention_all,Airflow,,337,count,1.9% of all postings (word-boundary match in title+description)
+skill_mention_all,dbt,,200,count,1.1% of all postings (word-boundary match in title+description)
+skill_mention_data_engineer,Python,,612,count,43.1% of 1419 data-engineer postings
+skill_mention_data_engineer,SQL,,608,count,42.8% of 1419 data-engineer postings
+skill_mention_data_engineer,Azure,,489,count,34.5% of 1419 data-engineer postings
+skill_mention_data_engineer,AWS,,398,count,28.0% of 1419 data-engineer postings
+skill_mention_data_engineer,Databricks,,262,count,18.5% of 1419 data-engineer postings
+skill_mention_data_engineer,GCP,,243,count,17.1% of 1419 data-engineer postings
+skill_mention_data_engineer,Machine Learning,,234,count,16.5% of 1419 data-engineer postings
+skill_mention_data_engineer,Spark,,232,count,16.3% of 1419 data-engineer postings
+skill_mention_data_engineer,Java,,198,count,14.0% of 1419 data-engineer postings
+skill_mention_data_engineer,Snowflake,,187,count,13.2% of 1419 data-engineer postings
+skill_mention_data_engineer,Kubernetes,,175,count,12.3% of 1419 data-engineer postings
+skill_mention_data_engineer,Kafka,,154,count,10.9% of 1419 data-engineer postings
+skill_mention_data_engineer,Power BI,,146,count,10.3% of 1419 data-engineer postings
+skill_mention_data_engineer,Docker,,135,count,9.5% of 1419 data-engineer postings
+skill_mention_data_engineer,Airflow,,121,count,8.5% of 1419 data-engineer postings
+skill_mention_data_engineer,Excel,,90,count,6.3% of 1419 data-engineer postings
+skill_mention_data_engineer,dbt,,89,count,6.3% of 1419 data-engineer postings
+skill_mention_data_engineer,Tableau,,81,count,5.7% of 1419 data-engineer postings
+skill_mention_data_analyst,SQL,,860,count,33.2% of 2594 data-analyst postings
+skill_mention_data_analyst,Excel,,685,count,26.4% of 2594 data-analyst postings
+skill_mention_data_analyst,Python,,526,count,20.3% of 2594 data-analyst postings
+skill_mention_data_analyst,Power BI,,515,count,19.9% of 2594 data-analyst postings
+skill_mention_data_analyst,Tableau,,348,count,13.4% of 2594 data-analyst postings
+skill_mention_data_analyst,Azure,,248,count,9.6% of 2594 data-analyst postings
+skill_mention_data_analyst,Machine Learning,,194,count,7.5% of 2594 data-analyst postings
+skill_mention_data_analyst,AWS,,172,count,6.6% of 2594 data-analyst postings
+skill_mention_data_analyst,Snowflake,,152,count,5.9% of 2594 data-analyst postings
+skill_mention_data_analyst,Databricks,,147,count,5.7% of 2594 data-analyst postings
+skill_mention_data_analyst,Spark,,107,count,4.1% of 2594 data-analyst postings
+skill_mention_data_analyst,GCP,,98,count,3.8% of 2594 data-analyst postings
+skill_mention_data_analyst,Java,,71,count,2.7% of 2594 data-analyst postings
+skill_mention_data_analyst,dbt,,46,count,1.8% of 2594 data-analyst postings
+skill_mention_data_analyst,Airflow,,42,count,1.6% of 2594 data-analyst postings
+skill_mention_data_analyst,Kafka,,35,count,1.3% of 2594 data-analyst postings
+skill_mention_data_analyst,Kubernetes,,21,count,0.8% of 2594 data-analyst postings
+skill_mention_data_analyst,Docker,,20,count,0.8% of 2594 data-analyst postings
+city,Bengaluru,,6801,count,"bengaluru 5,765 + bengaluru east 631 + bangalore urban 340 + greater bengaluru area 61 + bengaluru south 2 + bengaluru north 2"
+city,Hyderabad,,2711,count,"hyderabad 2,291 + greater hyderabad area 420"
+city,Pune,,2159,count,"pune division 1,472 + pune/pimpri-chinchwad 358 + pune 177 + pune city 140 + pune district 12"
+city,Chennai,,1549,count,"chennai 1,516 + greater chennai area 33"
+city,Mumbai,,1136,count,mumbai metropolitan region 556 + mumbai 510 + navi mumbai 70
+city,Gurugram,,1043,count,gurugram 796 + gurgaon 247
+city,Noida,,501,count,
+city,Kolkata,,170,count,greater kolkata area 113 + kolkata 57
+city,Delhi,,137,count,delhi 93 + new delhi 30 + greater delhi area 9 + delhi cantonment 5
+top_poster,Wipro,,1130,count,company name as shown on the posting
+top_poster,EXL,,477,count,company name as shown on the posting
+top_poster,NTT DATA North America,,474,count,company name as shown on the posting
+top_poster,Oracle,,408,count,company name as shown on the posting
+top_poster,UPS,,361,count,company name as shown on the posting
+top_poster,Cognizant,,358,count,company name as shown on the posting
+top_poster,Qualcomm,,299,count,company name as shown on the posting
+top_poster,Birlasoft,,273,count,company name as shown on the posting
+top_poster,BNP Paribas,,263,count,company name as shown on the posting
+top_poster,Bajaj Finserv,,262,count,company name as shown on the posting

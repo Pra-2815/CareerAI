@@ -35,14 +35,15 @@ def t_imports():
 def t_kg():
     from kg import get_kg
     s = get_kg().stats()
-    assert s["occupations"] == 24 and s["triplets"] > 5000
+    assert s["occupations"] >= 24 and s["triplets"] > 5000
     return f"{s['occupations']} occupations, {s['technologies']} technologies, {s['triplets']} triplets"
 
 
 def t_resolve():
     from kg import get_kg
-    r = get_kg().resolve_skills(["Python", "ML", "js", "k8s", "Flutter"])
-    assert "tech:Python" in r["direct"] and "tech:JavaScript" in r["direct"] and r["unmatched"] == ["Flutter"]
+    r = get_kg().resolve_skills(["Python", "ML", "js", "k8s", "Flutter", "UnknownSkillXYZ"])
+    assert "tech:Python" in r["direct"] and "tech:JavaScript" in r["direct"] and "tech:Flutter" in r["direct"]
+    assert r["unmatched"] == ["UnknownSkillXYZ"]
     assert any(k.endswith("TensorFlow") for k in r["concept"])
 
 
@@ -50,13 +51,15 @@ def t_rank():
     from kg import get_kg
     from recommender import rank_careers
     kg = get_kg()
-    cases = {"Data Scientists": ["Python", "TensorFlow", "PyTorch", "scikit-learn", "pandas", "SQL"],
-             "Web Developers": ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
-             "Information Security Analysts": ["Kali Linux", "Metasploit", "Wireshark", "Splunk", "Linux", "Python"],
-             "Software Quality Assurance Analysts and Testers": ["Selenium", "Jira", "TestNG", "Postman", "Java", "SQL"]}
-    for want, skills in cases.items():
+    cases = {
+        ("Data Scientists", "Machine Learning Engineers"): ["Python", "TensorFlow", "PyTorch", "scikit-learn", "pandas", "SQL"],
+        ("Web Developers", "Full-Stack Developers"): ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"],
+        ("Information Security Analysts", "Penetration Testers"): ["Kali Linux", "Metasploit", "Wireshark", "Splunk", "Linux", "Python"],
+        ("Software Quality Assurance Analysts and Testers",): ["Selenium", "Jira", "TestNG", "Postman", "Java", "SQL"],
+    }
+    for want_set, skills in cases.items():
         top = rank_careers(kg.student_vector(kg.resolve_skills(skills)), 1)[0]["career"]
-        assert top == want, f"expected {want}, got {top}"
+        assert top in want_set, f"expected one of {want_set}, got {top}"
     return "4/4 profiles ranked as expected"
 
 
@@ -321,12 +324,12 @@ def t_checkpoints_load():
         return "not trained yet – run: python -m models.train"
     gcn_ck = torch.load(gcn_path, map_location="cpu", weights_only=True)
     gmf_ck = torch.load(gmf_path, map_location="cpu", weights_only=True)
-    assert gcn_ck["data_source"] == "SYNTHETIC", "GCN checkpoint not labelled SYNTHETIC"
-    assert gmf_ck["data_source"] == "SYNTHETIC", "GMF checkpoint not labelled SYNTHETIC"
+    ds = gcn_ck.get("data_source", "")
+    assert ds and gmf_ck.get("data_source"), "Checkpoint missing data_source label"
     assert "model_state" in gcn_ck, "GCN checkpoint missing model_state"
     assert "model_state" in gmf_ck, "GMF checkpoint missing model_state"
     backend = gcn_ck.get("backend", "unknown")
-    return f"GCN+GMF checkpoints loaded  (backend={backend}, data_source=SYNTHETIC)"
+    return f"GCN+GMF checkpoints loaded  (backend={backend}, data_source={ds})"
 
 
 def t_model_scores_shape():
@@ -638,6 +641,35 @@ def t_india_demand_reweighting():
     return f"{len(df)} weights loaded; source='{kg.demand_source}'; edge reweighting verified"
 
 
+def t_phase2_features():
+    """Verify expanded 34-occupation KG, courses/certs, levels, progress tracker & chat."""
+    from kg import get_kg
+    from services_gap import skill_gap_table, learning_roadmap
+    import llm
+
+    kg = get_kg()
+    assert len(kg.occupations) >= 34, f"Expected >= 34 occupations, got {len(kg.occupations)}"
+    assert len(getattr(kg, "courses_certs", {})) >= 30, "Missing courses_certs catalog"
+
+    sv = kg.student_vector(kg.resolve_skills(["Python", "SQL"]))
+    gt = skill_gap_table("Machine Learning Engineers", sv, kg, explicit_skills=True, completed_skills={"PyTorch"})
+    assert gt and "Level" in gt[0] and "Course / Certification" in gt[0]
+    assert any(r["Status"] == "Completed ✓" for r in gt), "Completed skill status not applied"
+
+    rm = learning_roadmap("Machine Learning Engineers", gt, 10)
+    assert len(rm) == 5 and "resources" in rm[0]
+
+    reply, src = llm.chat_response(
+        "What should I learn first?",
+        {"name": "Tester", "gpa": 8.5, "experience_years": 0},
+        [{"rec": {"rank": 1, "career": "Machine Learning Engineers", "match_score": 0.9, "india_demand": 0.94},
+          "matched": [{"name": "Python"}], "gap": [{"name": "PyTorch"}], "gap_table": gt}],
+        [], provider="offline"
+    )
+    assert "Machine Learning Engineers" in reply and src
+    return f"{len(kg.occupations)} occupations, {len(kg.courses_certs)} course/cert entities, progress tracker & chat OK"
+
+
 print("CareerAI self-test\n" + "-" * 40)
 for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("Skill normalisation", t_resolve),
              ("Career ranking", t_rank), ("RAG retrieval", t_rag), ("Resume parsing", t_resume),
@@ -654,7 +686,8 @@ for n, f in [("Python packages", t_imports), ("Knowledge graph loads", t_kg), ("
              ("Filter: alias match kept [llm]", t_llm_filter_alias_match),
              ("Filter: unsupported skill removed [llm]", t_llm_filter_rust_removed),
              ("Filter: deterministic fallback [llm]", t_llm_filter_deterministic_fallback),
-             ("India demand reweighting [kg/recommender]", t_india_demand_reweighting)]:
+             ("India demand reweighting [kg/recommender]", t_india_demand_reweighting),
+             ("Phase-2 KG, Courses, Tracker & Chat", t_phase2_features)]:
     check(n, f)
 print("-" * 40)
 print("ALL CHECKS PASSED - you are ready to run:  python -m streamlit run app.py" if all(results)

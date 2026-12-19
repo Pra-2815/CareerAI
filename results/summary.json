@@ -1,0 +1,7 @@
+{
+  "n_profiles": 207,
+  "top3_hit_pct": 61.8,
+  "top5_hit_pct": 73.0,
+  "mrr": 0.4948,
+  "ndcg5": 0.5323
+}

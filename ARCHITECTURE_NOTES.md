@@ -1,0 +1,9 @@
+# CareerAI Architecture Notes
+
+- **Knowledge Graph (`kg.py`)**: `KnowledgeGraph` loads `data/occupations.csv` (34 occupations), `data/kg_edges.csv` (8,464 edges), `data/courses_certs.csv` (53 courses/certs), and `data/india_demand_weights.csv` (344 weights). Core methods: `resolve_skills()`, `student_vector()`, `career_profile()`, `matched_entities()`, `skill_gap()`, `core_stack()`, `readiness()`, `subgraph_dot()`.
+- **Ranking (`recommender.py`, `models/`)**: `rank_careers_fused(student_vec, top_k, alpha, w_demand, beta)` fuses `GCNModel` (`models/gcn_model.py`) + `GMFModel` (`models/gmf_model.py`) trained via `models/train.py` on `data/real_interactions.csv` (926 real Naukri IT profiles). Falls back to `rank_careers()` (IDF cosine + 3-hop propagation + India demand prior).
+- **Skill-Gap & Roadmap (`services_gap.py`)**: `skill_gap_table(career, student_vec, kg, explicit_skills, n_rows, completed_skills)` builds priority-ranked rows with `Level`, `Status`, `Priority`, `Course / Certification`, `Recommended action`. `learning_roadmap(career, gap_rows, hours_per_week)` builds 5 time-scaled phases.
+- **Retrieval (`rag.py`)**: `retrieve_for_career()` queries `ChromaIndex` (`chroma_db/`, `all-MiniLM-L6-v2`, 1,473 chunks) or `JobIndex` (`data/job_postings.csv`, 1,439 postings, TF-IDF fallback).
+- **Explanations & Chat (`llm.py`)**: `generate_explanation()` and `chat_response()` build delimited prompts, call Ollama/Gemini/Claude or offline templates (English/Telugu/Hindi), and enforce `filter_unsupported_action_steps()`.
+- **Resume & PDF (`resume_parser.py`, `report_pdf.py`)**: `extract_text()` + `parse_resume()` handle PDF/DOCX/TXT; `build_pdf(res)` compiles ReportLab PDF in memory.
+- **UI (`app.py`)**: Streamlit frontend with 3 tabs, sidebar preferences, manual/resume setup, comparison, progress tracker, and feedback logger (`data/user_feedback.csv`).

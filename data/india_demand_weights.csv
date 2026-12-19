@@ -1,154 +1,345 @@
 entity,career,frequency,source
-tech:Oracle Database,Clinical Data Managers,1.0,sample postings
-tech:R,Clinical Data Managers,1.0,sample postings
-tech:SAS,Clinical Data Managers,1.0,sample postings
-tech:SQL,Clinical Data Managers,1.0,sample postings
-tech:C,Computer Hardware Engineers,1.0,sample postings
-tech:C++,Computer Hardware Engineers,1.0,sample postings
-tech:MATLAB,Computer Hardware Engineers,1.0,sample postings
-tech:Python,Computer Hardware Engineers,1.0,sample postings
-tech:Ansible,Computer Network Architects,1.0,sample postings
-tech:BGP,Computer Network Architects,1.0,sample postings
-tech:Cisco IOS,Computer Network Architects,1.0,sample postings
-tech:Firewall,Computer Network Architects,1.0,sample postings
-tech:Linux,Computer Network Architects,1.0,sample postings
-tech:Cisco IOS,Computer Network Support Specialists,1.0,sample postings
-tech:Connectivity,Computer Network Support Specialists,1.0,sample postings
-tech:Firewall,Computer Network Support Specialists,1.0,sample postings
-tech:Linux,Computer Network Support Specialists,1.0,sample postings
-tech:Wireshark,Computer Network Support Specialists,1.0,sample postings
-tech:C++,Computer Programmers,1.0,sample postings
-tech:Git,Computer Programmers,1.0,sample postings
-tech:Java,Computer Programmers,1.0,sample postings
-tech:Linux,Computer Programmers,1.0,sample postings
-tech:Python,Computer Programmers,1.0,sample postings
-tech:Version control,Computer Programmers,1.0,sample postings
-knowledge:Mathematics,"Computer Science Teachers, Postsecondary",1.0,sample postings
-skill:Mathematics,"Computer Science Teachers, Postsecondary",1.0,sample postings
-skill:Science,"Computer Science Teachers, Postsecondary",1.0,sample postings
-tech:Java,"Computer Science Teachers, Postsecondary",1.0,sample postings
-tech:Python,"Computer Science Teachers, Postsecondary",1.0,sample postings
-tech:SQL,"Computer Science Teachers, Postsecondary",1.0,sample postings
-tech:Atlassian JIRA,Computer Systems Analysts,1.0,sample postings
-tech:Microsoft Visio,Computer Systems Analysts,1.0,sample postings
-tech:SQL,Computer Systems Analysts,1.0,sample postings
-tech:Tableau,Computer Systems Analysts,1.0,sample postings
-tech:AWS,Computer Systems Engineers/Architects,1.0,sample postings
-tech:Docker,Computer Systems Engineers/Architects,1.0,sample postings
-tech:IBM Terraform,Computer Systems Engineers/Architects,1.0,sample postings
-tech:Azure,Computer Systems Engineers/Architects,0.5,sample postings
-tech:Git,Computer Systems Engineers/Architects,0.5,sample postings
-tech:Jenkins CI,Computer Systems Engineers/Architects,0.5,sample postings
-tech:Kubernetes,Computer Systems Engineers/Architects,0.5,sample postings
-tech:Linux,Computer Systems Engineers/Architects,0.5,sample postings
-skill:Speaking,Computer User Support Specialists,1.0,sample postings
-tech:Active directory,Computer User Support Specialists,1.0,sample postings
-tech:Atlassian JIRA,Computer User Support Specialists,1.0,sample postings
-tech:Linux,Computer User Support Specialists,1.0,sample postings
-tech:Microsoft Active Directory,Computer User Support Specialists,1.0,sample postings
-tech:SQL,Computer User Support Specialists,1.0,sample postings
-knowledge:Mathematics,Computer and Information Research Scientists,1.0,sample postings
-skill:Mathematics,Computer and Information Research Scientists,1.0,sample postings
-tech:Hugging Face,Computer and Information Research Scientists,1.0,sample postings
-tech:NumPy,Computer and Information Research Scientists,1.0,sample postings
-tech:PyTorch,Computer and Information Research Scientists,1.0,sample postings
-tech:Python,Computer and Information Research Scientists,1.0,sample postings
-tech:TensorFlow,Computer and Information Research Scientists,1.0,sample postings
-tech:Python,Data Scientists,1.0,sample postings
-tech:PyTorch,Data Scientists,0.6667,sample postings
-tech:SQL,Data Scientists,0.6667,sample postings
-tech:Tableau,Data Scientists,0.6667,sample postings
-tech:AWS,Data Scientists,0.3333,sample postings
-tech:Docker,Data Scientists,0.3333,sample postings
-tech:Microsoft Power BI,Data Scientists,0.3333,sample postings
-tech:Scikit-learn,Data Scientists,0.3333,sample postings
-tech:Spark,Data Scientists,0.3333,sample postings
-tech:TensorFlow,Data Scientists,0.3333,sample postings
-tech:pandas,Data Scientists,0.3333,sample postings
-tech:Airflow,Data Warehousing Specialists,1.0,sample postings
-tech:Kafka,Data Warehousing Specialists,1.0,sample postings
-tech:Python,Data Warehousing Specialists,1.0,sample postings
-tech:SQL,Data Warehousing Specialists,1.0,sample postings
-tech:Snowflake,Data Warehousing Specialists,1.0,sample postings
-tech:Spark,Data Warehousing Specialists,1.0,sample postings
-tech:Database,Database Administrators,1.0,sample postings
-tech:Linux,Database Administrators,1.0,sample postings
-tech:MySQL,Database Administrators,1.0,sample postings
-tech:Oracle Database,Database Administrators,1.0,sample postings
-tech:PostgreSQL,Database Administrators,1.0,sample postings
-tech:SQL,Database Administrators,1.0,sample postings
-tech:Airflow,Database Architects,1.0,sample postings
-tech:Database design,Database Architects,1.0,sample postings
-tech:Oracle Database,Database Architects,1.0,sample postings
-tech:PostgreSQL,Database Architects,1.0,sample postings
-tech:SQL,Database Architects,1.0,sample postings
-tech:Snowflake,Database Architects,1.0,sample postings
-skill:Speaking,"Electronics Engineers, Except Computer",1.0,sample postings
-tech:C,"Electronics Engineers, Except Computer",1.0,sample postings
-tech:C++,"Electronics Engineers, Except Computer",1.0,sample postings
-tech:MATLAB,"Electronics Engineers, Except Computer",1.0,sample postings
-tech:Python,"Electronics Engineers, Except Computer",1.0,sample postings
-tech:Firewall,Information Security Analysts,1.0,sample postings
-tech:Linux,Information Security Analysts,1.0,sample postings
-tech:Kali Linux,Information Security Analysts,0.5,sample postings
-tech:Metasploit,Information Security Analysts,0.5,sample postings
-tech:Python,Information Security Analysts,0.5,sample postings
-tech:Splunk Enterprise,Information Security Analysts,0.5,sample postings
-tech:Tenable Nessus,Information Security Analysts,0.5,sample postings
-tech:Wireshark,Information Security Analysts,0.5,sample postings
-tech:AWS,Information Security Engineers,1.0,sample postings
-tech:IBM Terraform,Information Security Engineers,1.0,sample postings
-tech:Kubernetes,Information Security Engineers,1.0,sample postings
-tech:Linux,Information Security Engineers,1.0,sample postings
-tech:Python,Information Security Engineers,1.0,sample postings
-tech:Atlassian JIRA,Information Technology Project Managers,1.0,sample postings
-tech:Microsoft Project,Information Technology Project Managers,1.0,sample postings
-tech:Ansible,Network and Computer Systems Administrators,1.0,sample postings
-tech:Bash,Network and Computer Systems Administrators,1.0,sample postings
-tech:Linux,Network and Computer Systems Administrators,1.0,sample postings
-tech:Microsoft PowerShell,Network and Computer Systems Administrators,1.0,sample postings
-tech:VMware,Network and Computer Systems Administrators,1.0,sample postings
-tech:Docker,Software Developers,0.6667,sample postings
-tech:Git,Software Developers,0.6667,sample postings
-tech:Node.js,Software Developers,0.6667,sample postings
-tech:RESTful API,Software Developers,0.6667,sample postings
-tech:API,Software Developers,0.3333,sample postings
-tech:AWS,Software Developers,0.3333,sample postings
-tech:Java,Software Developers,0.3333,sample postings
-tech:Jenkins CI,Software Developers,0.3333,sample postings
-tech:Kubernetes,Software Developers,0.3333,sample postings
-tech:MongoDB,Software Developers,0.3333,sample postings
-tech:PostgreSQL,Software Developers,0.3333,sample postings
-tech:React,Software Developers,0.3333,sample postings
-tech:SQL,Software Developers,0.3333,sample postings
-tech:Spring Boot,Software Developers,0.3333,sample postings
-tech:TypeScript,Software Developers,0.3333,sample postings
-tech:API,Software Quality Assurance Analysts and Testers,1.0,sample postings
-tech:Atlassian JIRA,Software Quality Assurance Analysts and Testers,1.0,sample postings
-tech:Postman,Software Quality Assurance Analysts and Testers,1.0,sample postings
-tech:RESTful API,Software Quality Assurance Analysts and Testers,1.0,sample postings
-tech:Selenium,Software Quality Assurance Analysts and Testers,1.0,sample postings
-tech:BASIC,Software Quality Assurance Analysts and Testers,0.5,sample postings
-tech:Java,Software Quality Assurance Analysts and Testers,0.5,sample postings
-tech:Jenkins CI,Software Quality Assurance Analysts and Testers,0.5,sample postings
-tech:SQL,Software Quality Assurance Analysts and Testers,0.5,sample postings
-tech:TestNG,Software Quality Assurance Analysts and Testers,0.5,sample postings
-tech:Bash,Web Administrators,1.0,sample postings
-tech:Linux,Web Administrators,1.0,sample postings
-tech:MySQL,Web Administrators,1.0,sample postings
-tech:Splunk Enterprise,Web Administrators,1.0,sample postings
-tech:Tomcat,Web Administrators,1.0,sample postings
-tech:CSS,Web Developers,1.0,sample postings
-tech:HTML,Web Developers,1.0,sample postings
-tech:JavaScript,Web Developers,1.0,sample postings
-tech:Git,Web Developers,0.5,sample postings
-tech:MySQL,Web Developers,0.5,sample postings
-tech:PHP,Web Developers,0.5,sample postings
-tech:RESTful API,Web Developers,0.5,sample postings
-tech:React,Web Developers,0.5,sample postings
-tech:WordPress,Web Developers,0.5,sample postings
-tech:Adobe Photoshop,Web and Digital Interface Designers,1.0,sample postings
-tech:Adobe XD,Web and Digital Interface Designers,1.0,sample postings
-tech:CSS,Web and Digital Interface Designers,1.0,sample postings
-tech:Figma,Web and Digital Interface Designers,1.0,sample postings
-tech:HTML,Web and Digital Interface Designers,1.0,sample postings
+tech:Python,Web Developers,0.2276,imported
+tech:PHP,Web Developers,0.465,imported
+tech:MySQL,Web Developers,0.2771,imported
+tech:jQuery,Web Developers,0.2739,imported
+tech:Tailwind CSS,Web Developers,0.3312,imported
+tech:Node.js,Web Developers,0.0287,imported
+tech:HTML,Web Developers,0.4108,imported
+tech:Java,Web Developers,0.1961,imported
+tech:Angular,Web Developers,0.1338,imported
+tech:CSS,Web Developers,0.3854,imported
+tech:JavaScript,Web Developers,0.3471,imported
+skill:Speaking,Web Developers,0.0573,imported
+tech:WordPress,Web Developers,0.1879,imported
+tech:JSON,Web Developers,0.0318,imported
+tech:Microsoft SQL Server,Web Developers,0.0318,imported
+tech:Bootstrap,Web Developers,0.0446,imported
+tech:Drupal,Web Developers,0.0924,imported
+tech:XML,Web Developers,0.0955,imported
+tech:SQL,Web Developers,0.2077,imported
+tech:Linux,Web Developers,0.0446,imported
+skill:Critical Thinking,Web Developers,0.035,imported
+tech:Object oriented programming,Web Developers,0.0255,imported
+tech:AWS,Web Developers,0.1274,imported
+tech:UNIX,Web Developers,0.0223,imported
+tech:Cisco IOS,Mobile Application Developers,0.365,imported
+tech:API,Mobile Application Developers,0.054,imported
+tech:AWS,Mobile Application Developers,0.127,imported
+tech:Git,Mobile Application Developers,0.0334,imported
+tech:Java,Mobile Application Developers,0.2449,imported
+tech:JSON,Mobile Application Developers,0.1594,imported
+tech:XML,Mobile Application Developers,0.1131,imported
+tech:RESTful API,Mobile Application Developers,0.0951,imported
+tech:CSS,Mobile Application Developers,0.0463,imported
+tech:HTML,Mobile Application Developers,0.0463,imported
+tech:JavaScript,Mobile Application Developers,0.0334,imported
+skill:Critical Thinking,Mobile Application Developers,0.0514,imported
+tech:Tailwind CSS,Mobile Application Developers,0.0206,imported
+skill:Speaking,Mobile Application Developers,0.0694,imported
+tech:SQL,Mobile Application Developers,0.1757,imported
+tech:MySQL,Mobile Application Developers,0.0257,imported
+tech:Python,Mobile Application Developers,0.2241,imported
+tech:PHP,Full-Stack Developers,0.0732,imported
+tech:Spring Framework,Full-Stack Developers,0.0732,imported
+tech:Java,Full-Stack Developers,0.2502,imported
+tech:JavaScript,Full-Stack Developers,0.2195,imported
+tech:Angular,Full-Stack Developers,0.2195,imported
+tech:jQuery,Full-Stack Developers,0.122,imported
+tech:PostgreSQL,Full-Stack Developers,0.0488,imported
+tech:C#,Full-Stack Developers,0.0244,imported
+tech:SQL,Full-Stack Developers,0.2314,imported
+tech:Node.js,Full-Stack Developers,0.1463,imported
+tech:HTML,Full-Stack Developers,0.1951,imported
+tech:Linux,Full-Stack Developers,0.0488,imported
+tech:Bootstrap,Full-Stack Developers,0.0732,imported
+tech:CSS,Full-Stack Developers,0.1951,imported
+tech:C++,Full-Stack Developers,0.0244,imported
+tech:UNIX,Full-Stack Developers,0.0488,imported
+tech:Python,Full-Stack Developers,0.287,imported
+tech:Tailwind CSS,Full-Stack Developers,0.122,imported
+tech:Git,Full-Stack Developers,0.0244,imported
+tech:Tomcat,Full-Stack Developers,0.0488,imported
+tech:Maven,Full-Stack Developers,0.0244,imported
+tech:JSON,Full-Stack Developers,0.0732,imported
+tech:JUnit,Full-Stack Developers,0.0244,imported
+tech:RESTful API,Full-Stack Developers,0.0488,imported
+tech:MySQL,Full-Stack Developers,0.0732,imported
+tech:Object oriented programming,Full-Stack Developers,0.0244,imported
+tech:NoSQL,Full-Stack Developers,0.0244,imported
+tech:Nginx,Full-Stack Developers,0.0244,imported
+tech:Spring Boot,Full-Stack Developers,0.0244,imported
+tech:Hadoop,Full-Stack Developers,0.0244,imported
+tech:XML,Full-Stack Developers,0.0244,imported
+tech:MongoDB,Full-Stack Developers,0.0732,imported
+tech:Redis,Full-Stack Developers,0.0244,imported
+tech:Flask,Full-Stack Developers,0.0244,imported
+tech:Django,Full-Stack Developers,0.0244,imported
+tech:Java,Software Developers,0.3209,imported
+tech:C#,Software Developers,0.0904,imported
+tech:C++,Software Developers,0.0301,imported
+tech:SQL,Software Developers,0.2163,imported
+tech:RESTful API,Software Developers,0.0472,imported
+tech:Spring Framework,Software Developers,0.1062,imported
+tech:Tailwind CSS,Software Developers,0.0564,imported
+tech:HTML,Software Developers,0.097,imported
+tech:CSS,Software Developers,0.0655,imported
+tech:JavaScript,Software Developers,0.1048,imported
+tech:Angular,Software Developers,0.0341,imported
+tech:Linux,Software Developers,0.059,imported
+tech:XML,Software Developers,0.0472,imported
+tech:jQuery,Software Developers,0.0878,imported
+tech:Microsoft SQL Server,Software Developers,0.0773,imported
+tech:PHP,Software Developers,0.0629,imported
+tech:Python,Software Developers,0.2462,imported
+skill:Critical Thinking,Software Developers,0.0406,imported
+tech:API,Software Developers,0.0223,imported
+skill:Speaking,Software Developers,0.0747,imported
+tech:AWS,Software Developers,0.1334,imported
+tech:Azure,Software Developers,0.1485,imported
+tech:Oracle Database,Software Developers,0.0498,imported
+tech:MySQL,Software Developers,0.076,imported
+tech:Kafka,Software Developers,0.0368,imported
+tech:Docker,Software Developers,0.0649,imported
+tech:Hadoop,Data Engineers,0.33,imported
+tech:NoSQL,Data Engineers,0.05,imported
+tech:MongoDB,Data Engineers,0.03,imported
+tech:SQL,Data Engineers,0.2191,imported
+tech:Python,Data Engineers,0.2677,imported
+tech:Java,Data Engineers,0.2256,imported
+tech:Oracle Database,Data Engineers,0.05,imported
+tech:Kafka,Data Engineers,0.0569,imported
+tech:Linux,Data Engineers,0.06,imported
+tech:UNIX,Data Engineers,0.02,imported
+tech:AWS,Data Engineers,0.1392,imported
+skill:Speaking,Data Engineers,0.03,imported
+tech:jQuery,Data Engineers,0.02,imported
+tech:Spring Framework,Data Engineers,0.04,imported
+tech:Tableau,Data Engineers,0.0372,imported
+tech:Perl,Data Engineers,0.02,imported
+tech:API,Software Quality Assurance Analysts and Testers,0.0463,imported
+tech:Linux,Software Quality Assurance Analysts and Testers,0.039,imported
+tech:Java,Software Quality Assurance Analysts and Testers,0.158,imported
+tech:RESTful API,Software Quality Assurance Analysts and Testers,0.0488,imported
+tech:Python,Software Quality Assurance Analysts and Testers,0.2477,imported
+tech:Selenium,Software Quality Assurance Analysts and Testers,0.1293,imported
+tech:Perl,Software Quality Assurance Analysts and Testers,0.0244,imported
+skill:Speaking,Software Quality Assurance Analysts and Testers,0.0927,imported
+tech:JMeter,Software Quality Assurance Analysts and Testers,0.0341,imported
+tech:SQL,Software Quality Assurance Analysts and Testers,0.2041,imported
+skill:Critical Thinking,Software Quality Assurance Analysts and Testers,0.0268,imported
+tech:Tableau,Software Quality Assurance Analysts and Testers,0.0319,imported
+tech:Oracle Database,Database Administrators,0.3534,imported
+tech:Microsoft SQL Server,Database Administrators,0.1207,imported
+skill:Speaking,Database Administrators,0.0603,imported
+tech:SQL,Database Administrators,0.3291,imported
+tech:Oracle PL/SQL,Database Administrators,0.056,imported
+tech:MySQL,Database Administrators,0.0216,imported
+tech:Tableau,Database Administrators,0.0362,imported
+tech:Linux,Database Administrators,0.0517,imported
+tech:UNIX,Database Administrators,0.0302,imported
+tech:Java,Database Administrators,0.1377,imported
+tech:Azure,Database Administrators,0.1518,imported
+tech:Python,Database Administrators,0.2278,imported
+tech:Snowflake,Database Administrators,0.0324,imported
+tech:Java,DevOps Engineers,0.1824,imported
+tech:Python,DevOps Engineers,0.2531,imported
+tech:Jenkins CI,DevOps Engineers,0.1148,imported
+tech:Nginx,DevOps Engineers,0.0328,imported
+tech:Tomcat,DevOps Engineers,0.0492,imported
+tech:Linux,DevOps Engineers,0.1803,imported
+tech:SAP,DevOps Engineers,0.0492,imported
+tech:AWS,DevOps Engineers,0.194,imported
+tech:Git,DevOps Engineers,0.0492,imported
+tech:Maven,DevOps Engineers,0.0492,imported
+tech:Perl,DevOps Engineers,0.082,imported
+tech:XML,DevOps Engineers,0.0328,imported
+tech:HTML,DevOps Engineers,0.0328,imported
+tech:JavaScript,DevOps Engineers,0.0328,imported
+tech:UNIX,DevOps Engineers,0.0656,imported
+tech:Ansible,DevOps Engineers,0.0492,imported
+tech:Docker,DevOps Engineers,0.0755,imported
+tech:SQL,Data Warehousing Specialists,0.3576,imported
+tech:UNIX,Data Warehousing Specialists,0.1944,imported
+tech:Cassandra,Data Warehousing Specialists,0.0278,imported
+tech:Oracle PL/SQL,Data Warehousing Specialists,0.0556,imported
+tech:Java,Data Warehousing Specialists,0.133,imported
+tech:MongoDB,Data Warehousing Specialists,0.0278,imported
+tech:Oracle Database,Data Warehousing Specialists,0.1667,imported
+skill:Critical Thinking,Data Warehousing Specialists,0.0278,imported
+skill:Speaking,Data Warehousing Specialists,0.0833,imported
+tech:Data analysis,Data Warehousing Specialists,0.0278,imported
+tech:Linux,Data Warehousing Specialists,0.0278,imported
+tech:SAS,Data Warehousing Specialists,0.0278,imported
+tech:Tableau,Data Warehousing Specialists,0.0496,imported
+tech:Shell script,Data Warehousing Specialists,0.0278,imported
+tech:Hadoop,Data Warehousing Specialists,0.0278,imported
+tech:Teradata Database,Data Warehousing Specialists,0.0278,imported
+skill:Speaking,UI/UX Designers,0.1146,imported
+tech:HTML,UI/UX Designers,0.2812,imported
+tech:Java,UI/UX Designers,0.1792,imported
+tech:JSON,UI/UX Designers,0.0417,imported
+tech:Angular,UI/UX Designers,0.0521,imported
+tech:JavaScript,UI/UX Designers,0.1771,imported
+tech:Tailwind CSS,UI/UX Designers,0.1354,imported
+tech:Django,UI/UX Designers,0.0208,imported
+tech:CSS,UI/UX Designers,0.2083,imported
+tech:Python,UI/UX Designers,0.2406,imported
+tech:Bootstrap,UI/UX Designers,0.0625,imported
+tech:Adobe Photoshop,UI/UX Designers,0.0521,imported
+tech:jQuery,UI/UX Designers,0.1146,imported
+tech:PHP,UI/UX Designers,0.0417,imported
+tech:XML,UI/UX Designers,0.0208,imported
+tech:Cisco IOS,UI/UX Designers,0.0417,imported
+tech:Data analysis,UI/UX Designers,0.0208,imported
+tech:Microsoft SQL Server,Computer Programmers,0.1304,imported
+tech:C++,Computer Programmers,0.0217,imported
+tech:Linux,Computer Programmers,0.0761,imported
+skill:Critical Thinking,Computer Programmers,0.0217,imported
+skill:Speaking,Computer Programmers,0.1522,imported
+tech:Java,Computer Programmers,0.2049,imported
+tech:Tailwind CSS,Computer Programmers,0.1413,imported
+tech:HTML,Computer Programmers,0.2609,imported
+tech:PHP,Computer Programmers,0.1957,imported
+tech:CSS,Computer Programmers,0.1957,imported
+tech:MySQL,Computer Programmers,0.1304,imported
+tech:Oracle Database,Computer Programmers,0.1304,imported
+tech:JavaScript,Computer Programmers,0.2174,imported
+tech:Azure,Computer Programmers,0.1534,imported
+tech:C#,Computer Programmers,0.0978,imported
+tech:XML,Computer Programmers,0.0978,imported
+tech:SAS,Computer Programmers,0.0217,imported
+tech:SQL,Computer Programmers,0.2088,imported
+tech:Microsoft .NET Framework,Computer Programmers,0.0326,imported
+tech:jQuery,Computer Programmers,0.1087,imported
+tech:Angular,Computer Programmers,0.0217,imported
+tech:WordPress,Computer Programmers,0.0217,imported
+tech:Drupal,Computer Programmers,0.0217,imported
+tech:Bootstrap,Computer Programmers,0.0217,imported
+tech:Microsoft Visual Basic,Computer Programmers,0.0435,imported
+tech:SAS,Data Scientists,0.1875,imported
+tech:Data analysis,Data Scientists,0.0625,imported
+skill:Speaking,Data Scientists,0.0625,imported
+tech:Microsoft Excel,Data Scientists,0.0312,imported
+skill:Critical Thinking,Data Scientists,0.0312,imported
+tech:Python,Data Scientists,0.2406,imported
+tech:SQL,Data Scientists,0.185,imported
+tech:UNIX,Data Scientists,0.0312,imported
+tech:MATLAB,Data Scientists,0.0312,imported
+knowledge:Mathematics,Data Scientists,0.0938,imported
+skill:Mathematics,Data Scientists,0.0938,imported
+tech:Hadoop,Data Scientists,0.0312,imported
+tech:NoSQL,Data Scientists,0.0312,imported
+tech:PostgreSQL,Data Scientists,0.0312,imported
+tech:Oracle Database,Data Scientists,0.0312,imported
+tech:MySQL,Data Scientists,0.0312,imported
+tech:C++,Computer Hardware Engineers,0.0656,imported
+tech:Linux,Computer Hardware Engineers,0.1189,imported
+tech:Python,Computer Hardware Engineers,0.2359,imported
+skill:Speaking,Computer Hardware Engineers,0.0533,imported
+tech:Java,Computer Hardware Engineers,0.1279,imported
+tech:Verilog,Computer Hardware Engineers,0.1189,imported
+skill:Critical Thinking,Computer Hardware Engineers,0.0246,imported
+tech:SQL,Computer Hardware Engineers,0.166,imported
+skill:Mathematics,Machine Learning Engineers,0.0455,imported
+skill:Critical Thinking,Machine Learning Engineers,0.0455,imported
+knowledge:Mathematics,Machine Learning Engineers,0.0455,imported
+tech:Data analysis,Machine Learning Engineers,0.0455,imported
+tech:Java,Machine Learning Engineers,0.1454,imported
+tech:Python,Machine Learning Engineers,0.2823,imported
+skill:Active Listening,Computer Systems Engineers/Architects,0.04,imported
+tech:Python,Computer Systems Engineers/Architects,0.2747,imported
+tech:PHP,Computer Systems Engineers/Architects,0.04,imported
+tech:Linux,Computer Systems Engineers/Architects,0.16,imported
+tech:Java,Computer Systems Engineers/Architects,0.2256,imported
+tech:C++,Computer Systems Engineers/Architects,0.08,imported
+tech:Ansible,Computer Systems Engineers/Architects,0.04,imported
+tech:Perl,Computer Systems Engineers/Architects,0.04,imported
+skill:Speaking,Computer Systems Engineers/Architects,0.04,imported
+tech:Microsoft SQL Server,Computer Systems Engineers/Architects,0.04,imported
+tech:VMware,Computer Systems Engineers/Architects,0.04,imported
+tech:SQL,Computer Systems Engineers/Architects,0.2191,imported
+tech:HTML,Computer Systems Engineers/Architects,0.04,imported
+tech:UNIX,Computer Systems Engineers/Architects,0.12,imported
+tech:XML,Computer Systems Engineers/Architects,0.04,imported
+tech:Oracle Database,Computer Systems Engineers/Architects,0.04,imported
+skill:Speaking,Information Technology Project Managers,0.109,imported
+tech:Oracle Database,Information Technology Project Managers,0.0385,imported
+tech:Java,Information Technology Project Managers,0.1405,imported
+tech:SAP,Information Technology Project Managers,0.0321,imported
+tech:HTML,Information Technology Project Managers,0.0449,imported
+tech:JavaScript,Information Technology Project Managers,0.0256,imported
+tech:SQL,Information Technology Project Managers,0.1766,imported
+tech:C#,Information Technology Project Managers,0.0385,imported
+tech:Microsoft SQL Server,Information Technology Project Managers,0.0321,imported
+tech:jQuery,Information Technology Project Managers,0.0256,imported
+tech:SAP,Computer Systems Analysts,0.1046,imported
+skill:Speaking,Computer Systems Analysts,0.085,imported
+tech:AWS,Computer Systems Analysts,0.1343,imported
+tech:Java,Computer Systems Analysts,0.1456,imported
+tech:Oracle Database,Computer Systems Analysts,0.1307,imported
+tech:SQL,Computer Systems Analysts,0.1769,imported
+tech:Active directory,Computer User Support Specialists,0.0263,imported
+tech:Microsoft Active Directory,Computer User Support Specialists,0.0263,imported
+skill:Speaking,Computer User Support Specialists,0.1711,imported
+skill:Critical Thinking,Computer User Support Specialists,0.0263,imported
+tech:Microsoft Office,Computer User Support Specialists,0.0395,imported
+tech:SQL,Computer User Support Specialists,0.1816,imported
+tech:Linux,Computer User Support Specialists,0.0658,imported
+tech:Oracle Database,Computer User Support Specialists,0.0395,imported
+tech:CSS,Computer User Support Specialists,0.0263,imported
+tech:Tailwind CSS,Computer User Support Specialists,0.0263,imported
+tech:HTML,Computer User Support Specialists,0.0263,imported
+tech:Microsoft .NET Framework,Computer User Support Specialists,0.0263,imported
+tech:Java,Computer User Support Specialists,0.132,imported
+tech:Linux,Information Security Engineers,0.0385,imported
+skill:Speaking,Information Security Engineers,0.0769,imported
+skill:Active Listening,Information Security Engineers,0.0385,imported
+skill:Critical Thinking,Information Security Engineers,0.0385,imported
+tech:Penetration testing,Information Security Engineers,0.0385,imported
+tech:SAS,Business Intelligence Analysts,0.0615,imported
+skill:Speaking,Business Intelligence Analysts,0.1,imported
+tech:SAP,Business Intelligence Analysts,0.0231,imported
+skill:Critical Thinking,Business Intelligence Analysts,0.0308,imported
+tech:Tableau,Business Intelligence Analysts,0.0679,imported
+tech:SQL,Business Intelligence Analysts,0.2385,imported
+tech:Oracle Database,Business Intelligence Analysts,0.0538,imported
+tech:Data analysis,Business Intelligence Analysts,0.0462,imported
+tech:Microsoft SQL Server,Business Intelligence Analysts,0.0231,imported
+tech:Snowflake,Business Intelligence Analysts,0.0348,imported
+tech:Microsoft Excel,Business Intelligence Analysts,0.0231,imported
+skill:Speaking,Computer Network Support Specialists,0.0238,imported
+tech:Linux,Computer Network Support Specialists,0.0476,imported
+tech:Active directory,Computer Network Support Specialists,0.0476,imported
+tech:Microsoft Active Directory,Computer Network Support Specialists,0.0476,imported
+tech:Cisco IOS,Computer Network Support Specialists,0.0238,imported
+tech:BGP,Computer Network Support Specialists,0.0238,imported
+skill:Critical Thinking,Computer Network Support Specialists,0.0238,imported
+tech:SQL,Cloud Solutions Architects,0.2681,imported
+tech:Microsoft .NET Framework,Cloud Solutions Architects,0.05,imported
+tech:Microsoft SQL Server,Cloud Solutions Architects,0.25,imported
+tech:C#,Cloud Solutions Architects,0.2,imported
+tech:Microsoft Visual Studio,Cloud Solutions Architects,0.1,imported
+tech:Azure,Cloud Solutions Architects,0.4258,imported
+tech:AWS,Cloud Solutions Architects,0.1952,imported
+tech:PostgreSQL,Cloud Solutions Architects,0.05,imported
+tech:Oracle Database,Cloud Solutions Architects,0.05,imported
+tech:MySQL,Cloud Solutions Architects,0.05,imported
+tech:VMware,Network and Computer Systems Administrators,0.0417,imported
+tech:UNIX,Network and Computer Systems Administrators,0.0833,imported
+tech:Linux,Network and Computer Systems Administrators,0.4167,imported
+tech:Shell script,Network and Computer Systems Administrators,0.0833,imported
+tech:AWS,Network and Computer Systems Administrators,0.1543,imported
+skill:Speaking,Network and Computer Systems Administrators,0.0833,imported
+tech:Python,Network and Computer Systems Administrators,0.2479,imported
+tech:Bash,Network and Computer Systems Administrators,0.0417,imported
+tech:Jenkins CI,Network and Computer Systems Administrators,0.0417,imported
+tech:Perl,Network and Computer Systems Administrators,0.0417,imported
+tech:Tomcat,Network and Computer Systems Administrators,0.0417,imported
+skill:Critical Thinking,Network and Computer Systems Administrators,0.0417,imported
+tech:Active directory,Network and Computer Systems Administrators,0.0833,imported
+tech:Microsoft Active Directory,Network and Computer Systems Administrators,0.0833,imported
+tech:Active directory,Information Security Analysts,0.1,imported
+tech:Microsoft Active Directory,Information Security Analysts,0.1,imported
+tech:Penetration testing,Information Security Analysts,0.1,imported
+tech:Microsoft SQL Server,Database Architects,1.0,imported

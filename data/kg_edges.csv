@@ -8144,3 +8144,322 @@ LMS,IS_A,Computer based training software,1.0,0,0
 Object oriented programming,IS_A,Object oriented data base management software,1.0,0,0
 Programming languages,IS_A,Development environment software,1.0,0,0
 Sakai CLE,IS_A,Computer based training software,1.0,0,0
+FastAPI,IS_A,Web platform development software,1.0,0,0
+MLflow,IS_A,Development environment software,1.0,0,0
+Databricks,IS_A,Data base management system software,1.0,0,0
+dbt,IS_A,Data base user interface and query software,1.0,0,0
+GitHub Actions,IS_A,Configuration management software,1.0,0,0
+Grafana,IS_A,Business intelligence and data analysis software,1.0,0,0
+Nginx,IS_A,Application server software,1.0,0,0
+Next.js,IS_A,Web platform development software,1.0,0,0
+Tailwind CSS,IS_A,Web platform development software,1.0,0,0
+Nmap,IS_A,Network monitoring software,1.0,0,0
+OWASP ZAP,IS_A,Network security or virtual private network VPN management software,1.0,0,0
+Solidity,IS_A,Object or component oriented development software,1.0,0,0
+Web3.js,IS_A,Web platform development software,1.0,0,0
+Rust,IS_A,Object or component oriented development software,1.0,0,0
+Flutter,IS_A,Web platform development software,1.0,0,0
+Firebase,IS_A,Cloud-based data access and sharing software,1.0,0,0
+Machine Learning Engineers,HAS_SKILL,Programming,4.6,0,0
+Machine Learning Engineers,HAS_SKILL,Critical Thinking,4.5,0,0
+Machine Learning Engineers,HAS_SKILL,Complex Problem Solving,4.5,0,0
+Machine Learning Engineers,HAS_SKILL,Systems Analysis,4.2,0,0
+Machine Learning Engineers,HAS_SKILL,Mathematics,4.4,0,0
+Machine Learning Engineers,HAS_SKILL,Active Learning,4.3,0,0
+Machine Learning Engineers,HAS_KNOWLEDGE,Computers and Electronics,4.8,0,0
+Machine Learning Engineers,HAS_KNOWLEDGE,Mathematics,4.6,0,0
+Machine Learning Engineers,HAS_KNOWLEDGE,Engineering and Technology,4.2,0,0
+Machine Learning Engineers,HAS_KNOWLEDGE,English Language,3.8,0,0
+Machine Learning Engineers,USES_TECHNOLOGY,Python,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,PyTorch,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,TensorFlow,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,Scikit-learn,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,Hugging Face,4.2,1,1
+Machine Learning Engineers,USES_SOFTWARE,Analytical or scientific software,1.0,0,0
+Machine Learning Engineers,USES_TECHNOLOGY,LangChain,4.2,1,1
+Machine Learning Engineers,USES_SOFTWARE,Development environment software,1.0,0,0
+Machine Learning Engineers,USES_TECHNOLOGY,FastAPI,4.2,1,1
+Machine Learning Engineers,USES_SOFTWARE,Web platform development software,1.0,0,0
+Machine Learning Engineers,USES_TECHNOLOGY,Docker,4.2,1,1
+Machine Learning Engineers,USES_SOFTWARE,Configuration management software,1.0,0,0
+Machine Learning Engineers,USES_TECHNOLOGY,Kubernetes,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,MLflow,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,SQL,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,Git,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,AWS,4.2,1,1
+Machine Learning Engineers,USES_SOFTWARE,Cloud-based management software,1.0,0,0
+Machine Learning Engineers,USES_TECHNOLOGY,pandas,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,NumPy,4.2,1,1
+Machine Learning Engineers,USES_TECHNOLOGY,Spark,3.5,0,1
+Machine Learning Engineers,USES_SOFTWARE,Data base management system software,1.0,0,0
+Data Engineers,HAS_SKILL,Programming,4.4,0,0
+Data Engineers,HAS_SKILL,Systems Analysis,4.3,0,0
+Data Engineers,HAS_SKILL,Complex Problem Solving,4.3,0,0
+Data Engineers,HAS_SKILL,Critical Thinking,4.2,0,0
+Data Engineers,HAS_SKILL,Systems Evaluation,4.0,0,0
+Data Engineers,HAS_KNOWLEDGE,Computers and Electronics,4.7,0,0
+Data Engineers,HAS_KNOWLEDGE,Mathematics,4.0,0,0
+Data Engineers,HAS_KNOWLEDGE,Engineering and Technology,4.0,0,0
+Data Engineers,HAS_KNOWLEDGE,English Language,3.6,0,0
+Data Engineers,USES_TECHNOLOGY,Python,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,SQL,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,Spark,4.2,1,1
+Data Engineers,USES_SOFTWARE,Data base management system software,1.0,0,0
+Data Engineers,USES_TECHNOLOGY,Kafka,4.2,1,1
+Data Engineers,USES_SOFTWARE,Communications server software,1.0,0,0
+Data Engineers,USES_TECHNOLOGY,Airflow,4.2,1,1
+Data Engineers,USES_SOFTWARE,Configuration management software,1.0,0,0
+Data Engineers,USES_TECHNOLOGY,Snowflake,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,Databricks,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,dbt,4.2,1,1
+Data Engineers,USES_SOFTWARE,Data base user interface and query software,1.0,0,0
+Data Engineers,USES_TECHNOLOGY,AWS,4.2,1,1
+Data Engineers,USES_SOFTWARE,Cloud-based management software,1.0,0,0
+Data Engineers,USES_TECHNOLOGY,Azure,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,Google Cloud,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,Docker,4.2,1,1
+Data Engineers,USES_TECHNOLOGY,PostgreSQL,3.5,0,1
+Data Engineers,USES_TECHNOLOGY,Hadoop,3.5,0,1
+Data Engineers,USES_TECHNOLOGY,Git,3.5,0,1
+Data Engineers,USES_TECHNOLOGY,Linux,3.5,0,1
+DevOps Engineers,HAS_SKILL,Systems Analysis,4.5,0,0
+DevOps Engineers,HAS_SKILL,Programming,4.2,0,0
+DevOps Engineers,HAS_SKILL,Complex Problem Solving,4.4,0,0
+DevOps Engineers,HAS_SKILL,Troubleshooting,4.5,0,0
+DevOps Engineers,HAS_SKILL,Operations Monitoring,4.4,0,0
+DevOps Engineers,HAS_KNOWLEDGE,Computers and Electronics,4.8,0,0
+DevOps Engineers,HAS_KNOWLEDGE,Engineering and Technology,4.3,0,0
+DevOps Engineers,HAS_KNOWLEDGE,Telecommunications,3.9,0,0
+DevOps Engineers,HAS_KNOWLEDGE,English Language,3.7,0,0
+DevOps Engineers,USES_TECHNOLOGY,Docker,4.2,1,1
+DevOps Engineers,USES_SOFTWARE,Configuration management software,1.0,0,0
+DevOps Engineers,USES_TECHNOLOGY,Kubernetes,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,IBM Terraform,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Jenkins CI,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,GitHub Actions,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Ansible,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,AWS,4.2,1,1
+DevOps Engineers,USES_SOFTWARE,Cloud-based management software,1.0,0,0
+DevOps Engineers,USES_TECHNOLOGY,Azure,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Linux,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Bash,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Python,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Git,4.2,1,1
+DevOps Engineers,USES_TECHNOLOGY,Prometheus,4.2,1,1
+DevOps Engineers,USES_SOFTWARE,Network monitoring software,1.0,0,0
+DevOps Engineers,USES_TECHNOLOGY,Grafana,4.2,1,1
+DevOps Engineers,USES_SOFTWARE,Business intelligence and data analysis software,1.0,0,0
+DevOps Engineers,USES_TECHNOLOGY,GitLab,3.5,0,1
+DevOps Engineers,USES_TECHNOLOGY,Nginx,3.5,0,1
+DevOps Engineers,USES_SOFTWARE,Application server software,1.0,0,0
+Cloud Solutions Architects,HAS_SKILL,Systems Analysis,4.7,0,0
+Cloud Solutions Architects,HAS_SKILL,Complex Problem Solving,4.6,0,0
+Cloud Solutions Architects,HAS_SKILL,Critical Thinking,4.5,0,0
+Cloud Solutions Architects,HAS_SKILL,Judgment and Decision Making,4.5,0,0
+Cloud Solutions Architects,HAS_SKILL,Systems Evaluation,4.4,0,0
+Cloud Solutions Architects,HAS_KNOWLEDGE,Computers and Electronics,4.9,0,0
+Cloud Solutions Architects,HAS_KNOWLEDGE,Engineering and Technology,4.4,0,0
+Cloud Solutions Architects,HAS_KNOWLEDGE,Telecommunications,4.1,0,0
+Cloud Solutions Architects,HAS_KNOWLEDGE,Administration and Management,3.9,0,0
+Cloud Solutions Architects,USES_TECHNOLOGY,AWS,4.2,1,1
+Cloud Solutions Architects,USES_SOFTWARE,Cloud-based management software,1.0,0,0
+Cloud Solutions Architects,USES_TECHNOLOGY,Azure,4.2,1,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Google Cloud,4.2,1,1
+Cloud Solutions Architects,USES_TECHNOLOGY,IBM Terraform,4.2,1,1
+Cloud Solutions Architects,USES_SOFTWARE,Configuration management software,1.0,0,0
+Cloud Solutions Architects,USES_TECHNOLOGY,Kubernetes,4.2,1,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Docker,4.2,1,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Linux,4.2,1,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Python,3.5,0,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Ansible,3.5,0,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Firewall,3.5,0,1
+Cloud Solutions Architects,USES_TECHNOLOGY,SQL,3.5,0,1
+Cloud Solutions Architects,USES_TECHNOLOGY,Git,3.5,0,1
+Full-Stack Developers,HAS_SKILL,Programming,4.6,0,0
+Full-Stack Developers,HAS_SKILL,Complex Problem Solving,4.3,0,0
+Full-Stack Developers,HAS_SKILL,Systems Analysis,4.1,0,0
+Full-Stack Developers,HAS_SKILL,Critical Thinking,4.1,0,0
+Full-Stack Developers,HAS_SKILL,Active Learning,4.2,0,0
+Full-Stack Developers,HAS_KNOWLEDGE,Computers and Electronics,4.7,0,0
+Full-Stack Developers,HAS_KNOWLEDGE,Design,3.8,0,0
+Full-Stack Developers,HAS_KNOWLEDGE,Engineering and Technology,3.9,0,0
+Full-Stack Developers,HAS_KNOWLEDGE,English Language,3.8,0,0
+Full-Stack Developers,USES_TECHNOLOGY,JavaScript,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,TypeScript,4.2,1,1
+Full-Stack Developers,USES_SOFTWARE,Object or component oriented development software,1.0,0,0
+Full-Stack Developers,USES_TECHNOLOGY,React,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,Next.js,4.2,1,1
+Full-Stack Developers,USES_SOFTWARE,Web platform development software,1.0,0,0
+Full-Stack Developers,USES_TECHNOLOGY,Node.js,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,Python,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,FastAPI,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,HTML,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,CSS,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,PostgreSQL,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,MongoDB,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,Redis,4.2,1,1
+Full-Stack Developers,USES_SOFTWARE,Data base management system software,1.0,0,0
+Full-Stack Developers,USES_TECHNOLOGY,Docker,4.2,1,1
+Full-Stack Developers,USES_SOFTWARE,Configuration management software,1.0,0,0
+Full-Stack Developers,USES_TECHNOLOGY,Git,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,RESTful API,4.2,1,1
+Full-Stack Developers,USES_TECHNOLOGY,Tailwind CSS,3.5,0,1
+Business Intelligence Analysts,HAS_SKILL,Critical Thinking,4.4,0,0
+Business Intelligence Analysts,HAS_SKILL,Active Listening,4.2,0,0
+Business Intelligence Analysts,HAS_SKILL,Complex Problem Solving,4.2,0,0
+Business Intelligence Analysts,HAS_SKILL,Systems Analysis,4.1,0,0
+Business Intelligence Analysts,HAS_SKILL,Writing,4.0,0,0
+Business Intelligence Analysts,HAS_KNOWLEDGE,Computers and Electronics,4.3,0,0
+Business Intelligence Analysts,HAS_KNOWLEDGE,Mathematics,4.2,0,0
+Business Intelligence Analysts,HAS_KNOWLEDGE,Economics and Accounting,3.9,0,0
+Business Intelligence Analysts,HAS_KNOWLEDGE,English Language,4.0,0,0
+Business Intelligence Analysts,USES_TECHNOLOGY,SQL,4.2,1,1
+Business Intelligence Analysts,USES_TECHNOLOGY,Microsoft Power BI,4.2,1,1
+Business Intelligence Analysts,USES_TECHNOLOGY,Tableau,4.2,1,1
+Business Intelligence Analysts,USES_TECHNOLOGY,Python,4.2,1,1
+Business Intelligence Analysts,USES_TECHNOLOGY,Google Looker Analytics,4.2,1,1
+Business Intelligence Analysts,USES_TECHNOLOGY,Snowflake,4.2,1,1
+Business Intelligence Analysts,USES_SOFTWARE,Data base management system software,1.0,0,0
+Business Intelligence Analysts,USES_TECHNOLOGY,pandas,4.2,1,1
+Business Intelligence Analysts,USES_TECHNOLOGY,PostgreSQL,3.5,0,1
+Business Intelligence Analysts,USES_TECHNOLOGY,MySQL,3.5,0,1
+Business Intelligence Analysts,USES_TECHNOLOGY,Microsoft SQL Server,3.5,0,1
+Business Intelligence Analysts,USES_TECHNOLOGY,R,3.5,0,1
+Penetration Testers,HAS_SKILL,Complex Problem Solving,4.6,0,0
+Penetration Testers,HAS_SKILL,Critical Thinking,4.6,0,0
+Penetration Testers,HAS_SKILL,Systems Analysis,4.5,0,0
+Penetration Testers,HAS_SKILL,Troubleshooting,4.4,0,0
+Penetration Testers,HAS_SKILL,Programming,4.1,0,0
+Penetration Testers,HAS_KNOWLEDGE,Computers and Electronics,4.9,0,0
+Penetration Testers,HAS_KNOWLEDGE,Telecommunications,4.3,0,0
+Penetration Testers,HAS_KNOWLEDGE,Law and Government,3.6,0,0
+Penetration Testers,HAS_KNOWLEDGE,English Language,3.9,0,0
+Penetration Testers,USES_TECHNOLOGY,Kali Linux,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Metasploit,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Portswigger BurP Suite,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Wireshark,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Nmap,4.2,1,1
+Penetration Testers,USES_SOFTWARE,Network monitoring software,1.0,0,0
+Penetration Testers,USES_TECHNOLOGY,OWASP ZAP,4.2,1,1
+Penetration Testers,USES_SOFTWARE,Network security or virtual private network VPN management software,1.0,0,0
+Penetration Testers,USES_TECHNOLOGY,Python,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Linux,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Bash,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,Tenable Nessus,4.2,1,1
+Penetration Testers,USES_TECHNOLOGY,SQL,3.5,0,1
+Blockchain Engineers,HAS_SKILL,Programming,4.6,0,0
+Blockchain Engineers,HAS_SKILL,Complex Problem Solving,4.5,0,0
+Blockchain Engineers,HAS_SKILL,Critical Thinking,4.4,0,0
+Blockchain Engineers,HAS_SKILL,Systems Analysis,4.3,0,0
+Blockchain Engineers,HAS_SKILL,Mathematics,4.2,0,0
+Blockchain Engineers,HAS_KNOWLEDGE,Computers and Electronics,4.8,0,0
+Blockchain Engineers,HAS_KNOWLEDGE,Mathematics,4.4,0,0
+Blockchain Engineers,HAS_KNOWLEDGE,Engineering and Technology,4.0,0,0
+Blockchain Engineers,USES_TECHNOLOGY,Solidity,4.2,1,1
+Blockchain Engineers,USES_SOFTWARE,Object or component oriented development software,1.0,0,0
+Blockchain Engineers,USES_TECHNOLOGY,Web3.js,4.2,1,1
+Blockchain Engineers,USES_SOFTWARE,Web platform development software,1.0,0,0
+Blockchain Engineers,USES_TECHNOLOGY,JavaScript,4.2,1,1
+Blockchain Engineers,USES_TECHNOLOGY,TypeScript,4.2,1,1
+Blockchain Engineers,USES_TECHNOLOGY,Rust,4.2,1,1
+Blockchain Engineers,USES_TECHNOLOGY,Go,4.2,1,1
+Blockchain Engineers,USES_TECHNOLOGY,Python,3.5,0,1
+Blockchain Engineers,USES_TECHNOLOGY,Node.js,3.5,0,1
+Blockchain Engineers,USES_TECHNOLOGY,Docker,3.5,0,1
+Blockchain Engineers,USES_SOFTWARE,Configuration management software,1.0,0,0
+Blockchain Engineers,USES_TECHNOLOGY,Git,3.5,0,1
+Blockchain Engineers,USES_TECHNOLOGY,Linux,3.5,0,1
+Mobile Application Developers,HAS_SKILL,Programming,4.5,0,0
+Mobile Application Developers,HAS_SKILL,Complex Problem Solving,4.2,0,0
+Mobile Application Developers,HAS_SKILL,Critical Thinking,4.1,0,0
+Mobile Application Developers,HAS_SKILL,Active Learning,4.1,0,0
+Mobile Application Developers,HAS_KNOWLEDGE,Computers and Electronics,4.6,0,0
+Mobile Application Developers,HAS_KNOWLEDGE,Design,3.9,0,0
+Mobile Application Developers,HAS_KNOWLEDGE,Engineering and Technology,3.8,0,0
+Mobile Application Developers,USES_TECHNOLOGY,Flutter,4.2,1,1
+Mobile Application Developers,USES_SOFTWARE,Web platform development software,1.0,0,0
+Mobile Application Developers,USES_TECHNOLOGY,React Native,4.2,1,1
+Mobile Application Developers,USES_TECHNOLOGY,Kotlin,4.2,1,1
+Mobile Application Developers,USES_SOFTWARE,Object or component oriented development software,1.0,0,0
+Mobile Application Developers,USES_TECHNOLOGY,Swift,4.2,1,1
+Mobile Application Developers,USES_TECHNOLOGY,Firebase,4.2,1,1
+Mobile Application Developers,USES_SOFTWARE,Cloud-based data access and sharing software,1.0,0,0
+Mobile Application Developers,USES_TECHNOLOGY,Java,4.2,1,1
+Mobile Application Developers,USES_TECHNOLOGY,TypeScript,4.2,1,1
+Mobile Application Developers,USES_TECHNOLOGY,JavaScript,4.2,1,1
+Mobile Application Developers,USES_TECHNOLOGY,RESTful API,4.2,1,1
+Mobile Application Developers,USES_TECHNOLOGY,Git,3.5,0,1
+Mobile Application Developers,USES_TECHNOLOGY,SQL,3.5,0,1
+UI/UX Designers,HAS_SKILL,Active Listening,4.4,0,0
+UI/UX Designers,HAS_SKILL,Critical Thinking,4.3,0,0
+UI/UX Designers,HAS_SKILL,Complex Problem Solving,4.1,0,0
+UI/UX Designers,HAS_SKILL,Writing,4.0,0,0
+UI/UX Designers,HAS_SKILL,Speaking,4.1,0,0
+UI/UX Designers,HAS_KNOWLEDGE,Design,4.8,0,0
+UI/UX Designers,HAS_KNOWLEDGE,Computers and Electronics,4.1,0,0
+UI/UX Designers,HAS_KNOWLEDGE,Psychology,3.9,0,0
+UI/UX Designers,HAS_KNOWLEDGE,Communications and Media,4.0,0,0
+UI/UX Designers,USES_TECHNOLOGY,Figma,4.2,1,1
+UI/UX Designers,USES_SOFTWARE,Graphics or photo imaging software,1.0,0,0
+UI/UX Designers,USES_TECHNOLOGY,Adobe XD,4.2,1,1
+UI/UX Designers,USES_TECHNOLOGY,Sketch,4.2,1,1
+UI/UX Designers,USES_TECHNOLOGY,InVision,4.2,1,1
+UI/UX Designers,USES_TECHNOLOGY,Adobe Photoshop,4.2,1,1
+UI/UX Designers,USES_TECHNOLOGY,Adobe Illustrator,4.2,1,1
+UI/UX Designers,USES_TECHNOLOGY,HTML,3.5,0,1
+UI/UX Designers,USES_TECHNOLOGY,CSS,3.5,0,1
+UI/UX Designers,USES_TECHNOLOGY,Tailwind CSS,3.5,0,1
+UI/UX Designers,USES_SOFTWARE,Web platform development software,1.0,0,0
+Python,RECOMMENDED_COURSE,Python for Everybody Specialization (Coursera (Univ. of Michigan)),1.0,0,1
+Python,CERTIFIED_BY,PCEP / PCAP Certified Python Programmer (Python Institute),1.0,1,1
+SQL,RECOMMENDED_COURSE,Databases and SQL for Data Science with Python (Coursera (IBM)),1.0,0,1
+SQL,CERTIFIED_BY,Oracle Database SQL Certified Associate (Oracle),1.0,1,1
+PyTorch,RECOMMENDED_COURSE,Deep Learning with PyTorch (DeepLearning.AI / PyTorch),1.0,1,1
+TensorFlow,RECOMMENDED_COURSE,TensorFlow Developer Professional Certificate (DeepLearning.AI),1.0,1,1
+TensorFlow,CERTIFIED_BY,TensorFlow Developer Certificate (Google),1.0,0,1
+Scikit-learn,RECOMMENDED_COURSE,Machine Learning with Python (IBM / Coursera),1.0,0,1
+Hugging Face,RECOMMENDED_COURSE,Hugging Face NLP & LLM Course (Hugging Face),1.0,1,1
+LangChain,RECOMMENDED_COURSE,LangChain for LLM Application Development (DeepLearning.AI),1.0,1,1
+FastAPI,RECOMMENDED_COURSE,FastAPI Complete Course & Production APIs (freeCodeCamp / Official Docs),1.0,1,1
+MLflow,RECOMMENDED_COURSE,MLOps Specialization (MLflow & Model Serving) (DeepLearning.AI),1.0,0,1
+Spark,RECOMMENDED_COURSE,Apache Spark & PySpark for Big Data (Databricks Academy),1.0,1,1
+Kafka,RECOMMENDED_COURSE,Apache Kafka Fundamentals (Confluent Developer),1.0,1,1
+Airflow,RECOMMENDED_COURSE,Apache Airflow Fundamentals (Astronomer Academy),1.0,1,1
+Snowflake,CERTIFIED_BY,SnowPro Core Certification (Snowflake),1.0,1,1
+Databricks,CERTIFIED_BY,Databricks Certified Data Engineer Associate (Databricks),1.0,1,1
+dbt,RECOMMENDED_COURSE,dbt Fundamentals (Analytics Engineering) (dbt Learn),1.0,1,1
+Docker,RECOMMENDED_COURSE,Docker & Containers for Beginners (freeCodeCamp / Docker),1.0,0,1
+Docker,CERTIFIED_BY,Docker Certified Associate (DCA) (Mirantis),1.0,0,1
+Kubernetes,RECOMMENDED_COURSE,Introduction to Kubernetes (LFS158) (Linux Foundation / edX),1.0,1,1
+Kubernetes,CERTIFIED_BY,Certified Kubernetes Administrator (CKA) (CNCF / Linux Foundation),1.0,0,1
+IBM Terraform,CERTIFIED_BY,HashiCorp Certified: Terraform Associate (HashiCorp),1.0,1,1
+Jenkins CI,RECOMMENDED_COURSE,CI/CD Pipelines with Jenkins & GitHub Actions (Linux Foundation),1.0,1,1
+GitHub Actions,CERTIFIED_BY,GitHub Actions Certification (GitHub),1.0,1,1
+Prometheus,RECOMMENDED_COURSE,Monitoring Systems with Prometheus & Grafana (Linux Foundation),1.0,1,1
+Grafana,RECOMMENDED_COURSE,Grafana Observability Dashboards (Grafana Labs),1.0,0,1
+AWS,RECOMMENDED_COURSE,AWS Cloud Practitioner Essentials (AWS Skill Builder),1.0,0,1
+AWS,CERTIFIED_BY,AWS Certified Solutions Architect - Associate (Amazon Web Services),1.0,1,1
+Azure,CERTIFIED_BY,Microsoft Certified: Azure Fundamentals (AZ-900) / Administrator (AZ-104) (Microsoft Learn),1.0,1,1
+Google Cloud,CERTIFIED_BY,Google Cloud Associate Cloud Engineer (Google Cloud),1.0,1,1
+JavaScript,RECOMMENDED_COURSE,JavaScript Algorithms and Data Structures (freeCodeCamp),1.0,0,1
+TypeScript,RECOMMENDED_COURSE,TypeScript Handbook & Full-Stack TS (Microsoft / Total TypeScript),1.0,1,1
+React,RECOMMENDED_COURSE,Meta Front-End Developer (React) (Meta / Coursera),1.0,1,1
+Next.js,RECOMMENDED_COURSE,Next.js App Router Foundations (Vercel Learn),1.0,1,1
+Node.js,RECOMMENDED_COURSE,Meta Back-End & Node.js APIs (freeCodeCamp / Meta),1.0,1,1
+PostgreSQL,RECOMMENDED_COURSE,PostgreSQL for Everybody (Coursera (Univ. of Michigan)),1.0,0,1
+MongoDB,CERTIFIED_BY,MongoDB Associate Developer (MongoDB University),1.0,1,1
+Microsoft Power BI,CERTIFIED_BY,Microsoft Certified: Power BI Data Analyst Associate (PL-300) (Microsoft Learn),1.0,1,1
+Tableau,CERTIFIED_BY,Tableau Desktop Specialist (Salesforce / Tableau),1.0,1,1
+Kali Linux,RECOMMENDED_COURSE,Ethical Hacking & Kali Linux Essentials (NPTEL / TryHackMe),1.0,0,1
+Portswigger BurP Suite,RECOMMENDED_COURSE,Web Security Academy (Burp Suite) (PortSwigger),1.0,1,1
+Wireshark,RECOMMENDED_COURSE,Network Packet Analysis with Wireshark (Cisco Networking Academy),1.0,0,1
+Metasploit,CERTIFIED_BY,CompTIA PenTest+ / eJPT (CompTIA / INE),1.0,0,1
+Nmap,RECOMMENDED_COURSE,Network Scanning & Enumeration with Nmap (TryHackMe / Hack The Box),1.0,0,1
+Solidity,RECOMMENDED_COURSE,Blockchain & Smart Contracts with Solidity (Cyfrin Updraft),1.0,1,1
+Flutter,RECOMMENDED_COURSE,Flutter & Dart Complete Development Guide (Google / AppBrewery),1.0,0,1
+Kotlin,CERTIFIED_BY,Associate Android Developer (Kotlin) (Google),1.0,1,1
+Figma,RECOMMENDED_COURSE,Google UX Design Professional Certificate (Figma) (Google / Coursera),1.0,0,1
+Linux,CERTIFIED_BY,Linux Foundation Certified System Administrator (LFCS) (Linux Foundation),1.0,1,1
+Git,RECOMMENDED_COURSE,Version Control with Git (Atlassian / Meta Coursera),1.0,0,1
+Java,RECOMMENDED_COURSE,Programming in Java (NPTEL (IIT Kharagpur)),1.0,0,1
+C++,RECOMMENDED_COURSE,Programming in Modern C++ (NPTEL (IIT Kharagpur)),1.0,1,1

@@ -1,0 +1,54 @@
+entity,type,title,provider,level,code_or_url
+Python,course,Python for Everybody Specialization,Coursera (Univ. of Michigan),Beginner,Coursera
+Python,certification,PCEP / PCAP Certified Python Programmer,Python Institute,Intermediate,PCAP
+SQL,course,Databases and SQL for Data Science with Python,Coursera (IBM),Beginner,Coursera
+SQL,certification,Oracle Database SQL Certified Associate,Oracle,Intermediate,1Z0-071
+PyTorch,course,Deep Learning with PyTorch,DeepLearning.AI / PyTorch,Intermediate,DeepLearning.AI
+TensorFlow,course,TensorFlow Developer Professional Certificate,DeepLearning.AI,Intermediate,Coursera
+TensorFlow,certification,TensorFlow Developer Certificate,Google,Advanced,TF-Dev
+Scikit-learn,course,Machine Learning with Python,IBM / Coursera,Beginner,Coursera
+Hugging Face,course,Hugging Face NLP & LLM Course,Hugging Face,Intermediate,huggingface.co/learn
+LangChain,course,LangChain for LLM Application Development,DeepLearning.AI,Intermediate,DeepLearning.AI
+FastAPI,course,FastAPI Complete Course & Production APIs,freeCodeCamp / Official Docs,Intermediate,fastapi.tiangolo.com
+MLflow,course,MLOps Specialization (MLflow & Model Serving),DeepLearning.AI,Advanced,Coursera
+Spark,course,Apache Spark & PySpark for Big Data,Databricks Academy,Intermediate,Databricks
+Kafka,course,Apache Kafka Fundamentals,Confluent Developer,Intermediate,developer.confluent.io
+Airflow,course,Apache Airflow Fundamentals,Astronomer Academy,Intermediate,Astronomer
+Snowflake,certification,SnowPro Core Certification,Snowflake,Intermediate,COF-C02
+Databricks,certification,Databricks Certified Data Engineer Associate,Databricks,Intermediate,Databricks-DE
+dbt,course,dbt Fundamentals (Analytics Engineering),dbt Learn,Intermediate,courses.getdbt.com
+Docker,course,Docker & Containers for Beginners,freeCodeCamp / Docker,Beginner,docs.docker.com
+Docker,certification,Docker Certified Associate (DCA),Mirantis,Advanced,DCA
+Kubernetes,course,Introduction to Kubernetes (LFS158),Linux Foundation / edX,Intermediate,LFS158
+Kubernetes,certification,Certified Kubernetes Administrator (CKA),CNCF / Linux Foundation,Advanced,CKA
+IBM Terraform,certification,HashiCorp Certified: Terraform Associate,HashiCorp,Intermediate,TA-003
+Jenkins CI,course,CI/CD Pipelines with Jenkins & GitHub Actions,Linux Foundation,Intermediate,LF
+GitHub Actions,certification,GitHub Actions Certification,GitHub,Intermediate,GH-200
+Prometheus,course,Monitoring Systems with Prometheus & Grafana,Linux Foundation,Intermediate,LFS241
+Grafana,course,Grafana Observability Dashboards,Grafana Labs,Beginner,grafana.com/tutorials
+AWS,course,AWS Cloud Practitioner Essentials,AWS Skill Builder,Beginner,AWS-CLF
+AWS,certification,AWS Certified Solutions Architect - Associate,Amazon Web Services,Intermediate,SAA-C03
+Azure,certification,Microsoft Certified: Azure Fundamentals (AZ-900) / Administrator (AZ-104),Microsoft Learn,Intermediate,AZ-104
+Google Cloud,certification,Google Cloud Associate Cloud Engineer,Google Cloud,Intermediate,GCP-ACE
+JavaScript,course,JavaScript Algorithms and Data Structures,freeCodeCamp,Beginner,freeCodeCamp
+TypeScript,course,TypeScript Handbook & Full-Stack TS,Microsoft / Total TypeScript,Intermediate,typescriptlang.org
+React,course,Meta Front-End Developer (React),Meta / Coursera,Intermediate,Coursera
+Next.js,course,Next.js App Router Foundations,Vercel Learn,Intermediate,nextjs.org/learn
+Node.js,course,Meta Back-End & Node.js APIs,freeCodeCamp / Meta,Intermediate,freeCodeCamp
+PostgreSQL,course,PostgreSQL for Everybody,Coursera (Univ. of Michigan),Beginner,Coursera
+MongoDB,certification,MongoDB Associate Developer,MongoDB University,Intermediate,MDB-Dev
+Microsoft Power BI,certification,Microsoft Certified: Power BI Data Analyst Associate (PL-300),Microsoft Learn,Intermediate,PL-300
+Tableau,certification,Tableau Desktop Specialist,Salesforce / Tableau,Intermediate,TDS
+Kali Linux,course,Ethical Hacking & Kali Linux Essentials,NPTEL / TryHackMe,Beginner,TryHackMe
+Portswigger BurP Suite,course,Web Security Academy (Burp Suite),PortSwigger,Intermediate,portswigger.net/web-security
+Wireshark,course,Network Packet Analysis with Wireshark,Cisco Networking Academy,Beginner,NetAcad
+Metasploit,certification,CompTIA PenTest+ / eJPT,CompTIA / INE,Advanced,PT0-002
+Nmap,course,Network Scanning & Enumeration with Nmap,TryHackMe / Hack The Box,Beginner,TryHackMe
+Solidity,course,Blockchain & Smart Contracts with Solidity,Cyfrin Updraft,Intermediate,updraft.cyfrin.io
+Flutter,course,Flutter & Dart Complete Development Guide,Google / AppBrewery,Beginner,flutter.dev
+Kotlin,certification,Associate Android Developer (Kotlin),Google,Intermediate,AAD-Kotlin
+Figma,course,Google UX Design Professional Certificate (Figma),Google / Coursera,Beginner,Coursera
+Linux,certification,Linux Foundation Certified System Administrator (LFCS),Linux Foundation,Intermediate,LFCS
+Git,course,Version Control with Git,Atlassian / Meta Coursera,Beginner,Coursera
+Java,course,Programming in Java,NPTEL (IIT Kharagpur),Beginner,NPTEL
+C++,course,Programming in Modern C++,NPTEL (IIT Kharagpur),Intermediate,NPTEL

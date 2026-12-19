@@ -24,7 +24,9 @@ DB = os.getenv("NEO4J_DB", "career")
 # relation -> (source label, target label)
 SCHEMA = {"HAS_SKILL": ("Occupation", "Skill"), "HAS_KNOWLEDGE": ("Occupation", "Knowledge"),
           "USES_SOFTWARE": ("Occupation", "Category"), "USES_TECHNOLOGY": ("Occupation", "Technology"),
-          "IS_A": ("Technology", "Category")}
+          "IS_A": ("Technology", "Category"),
+          "RECOMMENDED_COURSE": ("Technology", "Course"),
+          "CERTIFIED_BY": ("Technology", "Certification")}
 
 if not PASSWORD:
     raise SystemExit("Set the NEO4J_PASSWORD environment variable first.")

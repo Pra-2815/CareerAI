@@ -49,7 +49,26 @@ def ollama_endpoint() -> str:
 
 
 def ollama_model_name() -> str:
-    return os.getenv("OLLAMA_MODEL", OLLAMA_DEFAULT_MODEL).strip() or OLLAMA_DEFAULT_MODEL
+    override = os.getenv("OLLAMA_MODEL", "").strip()
+    if override:
+        return override
+    try:
+        tags_url = ollama_endpoint().replace("/generate", "/tags")
+        with urllib.request.urlopen(urllib.request.Request(tags_url), timeout=2) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        names = [m.get("name", "") for m in data.get("models", []) if m.get("name")]
+        if names:
+            if OLLAMA_DEFAULT_MODEL in names:
+                return OLLAMA_DEFAULT_MODEL
+            # Prefer larger/instruct models (skip tiny <500M models like smollm:135m if others exist)
+            for pref in ("llama3.2", "llama3.1", "qwen", "mistral", "gemma", "phi"):
+                for n in names:
+                    if pref in n.lower():
+                        return n
+            return names[0]
+    except Exception:
+        pass
+    return OLLAMA_DEFAULT_MODEL
 
 
 def _post_json(url: str, payload: dict, headers: dict, timeout: int = TIMEOUT_S) -> dict:
@@ -121,9 +140,18 @@ def _call_ollama(prompt: str) -> tuple:
     return text, f"Ollama ({model})"
 
 
+def _norm_language(language: str) -> str:
+    low = (language or "english").strip().lower()
+    if "telugu" in low or low in ("te", "తెలుగు"):
+        return "Telugu"
+    if "hindi" in low or low in ("hi", "हिन्दी", "हिंदी"):
+        return "Hindi"
+    return "English"
+
+
 # --------------------------------------------------------------------------- prompt
 def build_prompt(profile: dict, career: str, info: dict, evidence: list, matched: list,
-                 gap: list, scores: dict, gap_table: list = None) -> str:
+                 gap: list, scores: dict, gap_table: list = None, language: str = "English") -> str:
     matched_txt = ", ".join(m["name"] for m in matched[:8]) or "none recognised"
     gap_txt = ", ".join(g["name"] for g in gap[:6]) or "none"
 
@@ -155,6 +183,21 @@ def build_prompt(profile: dict, career: str, info: dict, evidence: list, matched
         f"Recognised skills/tools: {', '.join(profile.get('skills', [])) or 'none'}"
     )
 
+    lang = _norm_language(language)
+    if lang == "Telugu":
+        prompt_out = (
+            "\n\nLANGUAGE REQUIREMENT: Write all explanatory prose in natural Telugu (తెలుగు), while keeping the "
+            "three exact headings (**Why this fits you**, **What the market asks for**, **Your next 30 days**), "
+            "technology names (Python, SQL, Docker), and evidence IDs ([NK0001]) in English."
+        )
+    elif lang == "Hindi":
+        prompt_out = (
+            "\n\nLANGUAGE REQUIREMENT: Write all explanatory prose in natural Hindi (हिन्दी), while keeping the "
+            "three exact headings (**Why this fits you**, **What the market asks for**, **Your next 30 days**), "
+            "technology names (Python, SQL, Docker), and evidence IDs ([NK0001]) in English."
+        )
+    else:
+        prompt_out = ""
     return f"""You are a career counsellor for Indian engineering students. Write a short, practical,
 personalised explanation for ONE recommended career.
 
@@ -173,7 +216,7 @@ RECOMMENDED CAREER (from O*NET knowledge graph): {career}
 - Core technologies missing / skill gap (ordered by priority): {gap_display}
 - Knowledge areas this role relies on most: {', '.join(info.get('knowledge', []))}
 - Match score {scores['match']:.0%} (skill similarity {scores['content']:.0%}, graph affinity {scores['graph']:.0%},
-  India demand index {scores['demand']:.0%} - a manually estimated prior)
+  India demand index {scores['demand']:.0%})
 
 <<<UNTRUSTED_STUDENT_RESUME_DATA>>>
 {raw_resume_text}
@@ -187,17 +230,68 @@ Write exactly three short markdown sections, under 220 words in total:
 **Why this fits you** - cite the student's actual matched skills.
 **What the market asks for** - based ONLY on the retrieved job evidence above, citing evidence IDs (e.g. JP012).
 **Your next 30 days** - exactly 3 concrete steps closing the skill gap, ordered by priority (High first), naming only skills from the gap list or evidence.
-Encouraging, direct, no filler."""
+Encouraging, direct, no filler.{prompt_out}"""
 
 
 # --------------------------------------------------------------------------- offline explainer
 def offline_explanation(profile: dict, career: str, info: dict, evidence: list,
-                        matched: list, gap: list, scores: dict) -> str:
+                        matched: list, gap: list, scores: dict, language: str = "English") -> str:
+    lang = _norm_language(language)
     name = profile.get("name", "Student")
     m_names = [m["name"] for m in matched if m.get("credit", 1) >= 1.0][:4] or \
               [m["name"] for m in matched][:4]
     g_names = [g["name"] for g in gap[:4]]
     first = name.split()[0] if name and name != "Student" else "You"
+
+    if lang == "Telugu":
+        why = (
+            f"{first} ఇప్పటికే {', '.join(m_names)} నైపుణ్యాలను కలిగి ఉన్నారు. Knowledge Graph ప్రకారం ఇవి **{career}** ఉద్యోగానికి నేరుగా సరిపోతాయి (Match: {scores['content']:.0%}, Graph: {scores['graph']:.0%}, India Demand: {scores['demand']:.0%})."
+            if m_names else
+            f"ప్రస్తుత నైపుణ్యాలు **{career}** కు నేరుగా సరిపోకపోయినా, సంబంధిత నైపుణ్యాలు ({scores['graph']:.0%}) మరియు India Demand ({scores['demand']:.0%}) ఆధారంగా ఇది సూచించబడింది."
+        )
+        if evidence:
+            ev_skills = [s.strip() for e in evidence[:3] for s in str(e["skills"]).split(",") if s.strip()]
+            common = list(dict.fromkeys(ev_skills))[:5]
+            market = f"Naukri మరియు మార్కెట్ పోస్టింగ్స్‌లో ఎక్కువగా {', '.join(common)} అడుగుతున్నారు."
+            in_gap = [g for g in g_names if any(g.lower() in str(e["skills"]).lower() for e in evidence[:3])]
+            if in_gap:
+                market += f" వీటిలో మీరు ఇంకా నేర్చుకోవాల్సినవి: {', '.join(in_gap)}."
+        else:
+            market = "ఈ ఉద్యోగానికి సంబంధించిన మార్కెట్ ఆధారాలు లభించలేదు."
+        if g_names:
+            s1 = f"**{g_names[0]}**" + (f" మరియు **{g_names[1]}**" if len(g_names) > 1 else "") + " ప్రాథమిక అంశాలను ప్రాక్టికల్ కోర్సు ద్వారా నేర్చుకోండి (10 రోజులు)."
+            s2 = f"{m_names[0] if m_names else 'మీ ప్రధాన నైపుణ్యం'} మరియు {g_names[0]} ఉపయోగించి ఒక చిన్న ప్రాజెక్ట్ చేసి GitHub లో అప్‌లోడ్ చేయండి (15 రోజులు)."
+        else:
+            s1 = "మీ ప్రస్తుత నైపుణ్యాలతో ఒక అడ్వాన్స్‌డ్ ప్రాజెక్ట్ నిర్మించండి (10 రోజులు)."
+            s2 = "README తో GitHub లో ప్రాజెక్ట్ పబ్లిష్ చేయండి (15 రోజులు)."
+        s3 = "కొత్త నైపుణ్యాలు మరియు ప్రాజెక్ట్‌ను రెజ్యూమేలో చేర్చి Naukri / LinkedIn లో దరఖాస్తు చేయండి (చివరి 5 రోజులు)."
+        return (f"**Why this fits you**\n\n{why}\n\n**What the market asks for**\n\n{market}\n\n"
+                f"**Your next 30 days**\n\n1. {s1}\n2. {s2}\n3. {s3}")
+
+    if lang == "Hindi":
+        why = (
+            f"{first} के पास पहले से {', '.join(m_names)} कौशल हैं, जिन्हें Knowledge Graph **{career}** से सीधे जोड़ता है (Similarity: {scores['content']:.0%}, Graph: {scores['graph']:.0%}, India Demand: {scores['demand']:.0%})।"
+            if m_names else
+            f"आपके मौजूदा कौशल **{career}** से सीधे मेल नहीं खाते, लेकिन संबंधित कौशल ({scores['graph']:.0%}) और India Demand ({scores['demand']:.0%}) के आधार पर यह विकल्प सुझाया गया है।"
+        )
+        if evidence:
+            ev_skills = [s.strip() for e in evidence[:3] for s in str(e["skills"]).split(",") if s.strip()]
+            common = list(dict.fromkeys(ev_skills))[:5]
+            market = f"भारतीय जॉब पोस्टिंग्स में मुख्य रूप से {', '.join(common)} की माँग है।"
+            in_gap = [g for g in g_names if any(g.lower() in str(e["skills"]).lower() for e in evidence[:3])]
+            if in_gap:
+                market += f" इनमें से आपको अभी सीखना है: {', '.join(in_gap)}।"
+        else:
+            market = "इस भूमिका के लिए कोई बाज़ार साक्ष्य नहीं मिला।"
+        if g_names:
+            s1 = f"**{g_names[0]}**" + (f" और **{g_names[1]}**" if len(g_names) > 1 else "") + " की बुनियादी बातें एक प्रैक्टिकल कोर्स से सीखें (10 दिन)।"
+            s2 = f"{m_names[0] if m_names else 'अपने मुख्य कौशल'} और {g_names[0]} को मिलाकर एक मिनी-प्रोजेक्ट बनाएं और GitHub पर डालें (15 दिन)।"
+        else:
+            s1 = "अपने मौजूदा कौशल के साथ एक एडवांस्ड प्रोजेक्ट बनाएं (10 दिन)।"
+            s2 = "स्पष्ट README के साथ GitHub पर प्रोजेक्ट प्रकाशित करें (15 दिन)।"
+        s3 = "नए कौशल और प्रोजेक्ट को रिज्यूमे में जोड़कर Naukri / LinkedIn पर आवेदन करें (अंतिम 5 दिन)।"
+        return (f"**Why this fits you**\n\n{why}\n\n**What the market asks for**\n\n{market}\n\n"
+                f"**Your next 30 days**\n\n1. {s1}\n2. {s2}\n3. {s3}")
 
     # --- 1. why it fits
     if m_names:
@@ -549,7 +643,7 @@ def filter_unsupported_action_steps(
 # --------------------------------------------------------------------------- public API
 def generate_explanation(profile: dict, career: str, info: dict, evidence: list, matched: list,
                          gap: list, scores: dict, provider: str = "offline", api_key: str = "",
-                         gap_table: list = None) -> tuple:
+                         gap_table: list = None, language: str = "English") -> tuple:
     """
     Returns (markdown_text, source_label).
     provider: "ollama" | "gemini" | "claude" | "offline" (or "auto" / empty for fallback chain).
@@ -557,6 +651,8 @@ def generate_explanation(profile: dict, career: str, info: dict, evidence: list,
       Ollama -> Gemini / Claude if key set -> offline.
     ANY provider problem falls back safely to offline and says so in source_label - it never raises.
     """
+    lang = _norm_language(language)
+
     def _finalize(t: str, lbl: str) -> tuple:
         filtered = filter_unsupported_action_steps(
             t, gap_table=gap_table, gap=gap, evidence=evidence, matched=matched
@@ -564,11 +660,11 @@ def generate_explanation(profile: dict, career: str, info: dict, evidence: list,
         return filtered, lbl
 
     def fallback(note=""):
-        text = offline_explanation(profile, career, info, evidence, matched, gap, scores)
-        return _finalize(text, "Offline explainer (KG + retrieved evidence)" + (f" - {note}" if note else ""))
+        text = offline_explanation(profile, career, info, evidence, matched, gap, scores, language=lang)
+        return _finalize(text, f"Offline explainer ({lang}, KG + evidence)" + (f" - {note}" if note else ""))
 
     provider = (provider or "offline").lower().strip()
-    prompt = build_prompt(profile, career, info, evidence, matched, gap, scores, gap_table=gap_table)
+    prompt = build_prompt(profile, career, info, evidence, matched, gap, scores, gap_table=gap_table, language=lang)
 
     # 1. Explicit Ollama request
     if provider == "ollama":
@@ -648,3 +744,423 @@ def provider_status(provider: str, api_key: str = "") -> str:
         return "API key found" if ((api_key or "").strip() or env_key(provider)) \
             else "No key yet - offline explainer will be used"
     return "Offline explainer - no API calls"
+
+
+def chat_response(
+    question: str,
+    profile: dict,
+    cards: list,
+    evidence: list,
+    provider: str = "offline",
+    api_key: str = "",
+    language: str = "English",
+) -> tuple[str, str]:
+    """
+    Answer a student's follow-up career question grounded in their KG profile,
+    top-3 recommended careers, skill-gap table, and retrieved RAG job evidence.
+    Supports English, Telugu (తెలుగు), and Hindi (हिन्दी).
+    Returns (reply_markdown, provider_label).
+    """
+    lang = _norm_language(language)
+    question = (question or "").strip()
+    if not question:
+        empty_msgs = {
+            "Telugu": "దయచేసి మీ కెరీర్ మ్యాచ్‌లు, నైపుణ్యాల లోటు లేదా రోడ్‌మ్యాప్ గురించి ప్రశ్న అడగండి.",
+            "Hindi": "कृपया अपने करियर मैच, स्किल गैप या रोडमैप के बारे में कोई प्रश्न पूछें।",
+            "English": "Please enter a question about your career matches, skill gaps, or roadmap.",
+        }
+        return empty_msgs[lang], "System"
+
+    top_lines = []
+    for c in (cards or [])[:3]:
+        r = c.get("rec", {})
+        matched_n = ", ".join(m["name"] for m in c.get("matched", [])[:6]) or "none"
+        gap_n = ", ".join(g["name"] for g in c.get("gap", [])[:6]) or "none"
+        courses_n = "; ".join(
+            row.get("Course / Certification", "")
+            for row in c.get("gap_table", [])[:3]
+            if row.get("Course / Certification")
+        )
+        top_lines.append(
+            f"- #{r.get('rank')} {r.get('career')} (Match {r.get('final_score', r.get('match_score', 0)):.0%}, "
+            f"Demand {r.get('india_demand', 0):.0%}) | Matched: {matched_n} | Gaps: {gap_n}"
+            + (f" | Resources: {courses_n}" if courses_n else "")
+        )
+
+    ev_lines = []
+    for i, e in enumerate((evidence or [])[:4]):
+        eid = e.get("id") or f"NK{i+1:04d}"
+        ev_lines.append(
+            f"- [{eid}] {e.get('title', '')} ({e.get('location', 'India')}): "
+            f"skills: {e.get('skills', '')}. {e.get('description', '')[:180]}"
+        )
+
+    lang_instr = ""
+    if lang == "Telugu":
+        lang_instr = "\nRespond naturally in Telugu (తెలుగు), keeping technical skill/tool names (Python, SQL, Docker) and evidence IDs ([NK0001]) in English."
+    elif lang == "Hindi":
+        lang_instr = "\nRespond naturally in Hindi (हिन्दी), keeping technical skill/tool names (Python, SQL, Docker) and evidence IDs ([NK0001]) in English."
+
+    prompt = f"""You are CareerAI's grounded career counsellor for Indian engineering students.
+Answer the student's question concisely (under 180 words) using ONLY the verified profile,
+Knowledge Graph career matches, skill-gap resources, and retrieved job postings below.
+Cite evidence IDs (like [NK0001]) when referring to job postings. Never invent skills or salaries.{lang_instr}
+
+STUDENT PROFILE:
+- Name: {profile.get('name', 'Student')} | CGPA: {profile.get('gpa', 'N/A')} | Experience: {profile.get('experience_years', 0)} yr(s)
+- Interests: {', '.join(profile.get('interests', [])) or 'Not specified'}
+- Certifications: {', '.join(profile.get('certifications', [])) or 'None listed'}
+
+TOP RECOMMENDED CAREERS & SKILL GAPS:
+{chr(10).join(top_lines) or '- No career results yet'}
+
+<<<UNTRUSTED_RETRIEVED_JOB_EVIDENCE_DATA>>>
+{chr(10).join(ev_lines) or '- No market postings retrieved'}
+<<<END_UNTRUSTED_RETRIEVED_JOB_EVIDENCE_DATA>>>
+
+STUDENT QUESTION: {question}"""
+
+    def _offline_chat(reason: str = "") -> tuple[str, str]:
+        if not cards:
+            no_res = {
+                "Telugu": "ముందుగా Tab 1 (**🎯 Career Recommender**) లో **Analyze & Match Careers** నొక్కండి. ఆ తర్వాత మీ ప్రొఫైల్ మరియు RAG మార్కెట్ ఆధారాలతో ఇక్కడ సమాధానం ఇస్తాను.",
+                "Hindi": "पहले Tab 1 (**🎯 Career Recommender**) में **Analyze & Match Careers** पर क्लिक करें, फिर मैं आपकी प्रोफ़ाइल और RAG साक्ष्य के आधार पर उत्तर दूँगा।",
+                "English": "Run **Analyze & Match Careers** in Tab 1 first so I can answer using your profile and RAG evidence.",
+            }
+            return no_res[lang], f"Offline grounded counsellor ({lang})"
+        c0 = cards[0]
+        q_low = question.lower()
+        target_card = c0
+        for c in cards:
+            if any(w in q_low for w in c["rec"]["career"].lower().split() if len(w) > 3):
+                target_card = c
+                break
+        tr = target_card["rec"]
+        score_pct = tr.get("final_score", tr["match_score"])
+        dem_pct = tr.get("india_demand", 0)
+        matched_s = [m["name"] for m in target_card.get("matched", [])[:5]]
+        gap_s = [g["name"] for g in target_card.get("gap", [])[:5]]
+        courses_s = [
+            f"- **{row['Skill']}** ({row.get('Level', 'Intermediate')}): {row.get('Course / Certification', '')}"
+            for row in target_card.get("gap_table", [])[:3]
+            if row.get("Status") != "Possessed" and row.get("Course / Certification")
+        ]
+        ev_refs = [f"[{e.get('id', 'DOC')}] {e.get('title', '')} ({e.get('location', 'India')})" for e in (evidence or [])[:2]]
+
+        if lang == "Telugu":
+            parts = [f"మీ ప్రొఫైల్ ప్రకారం **{tr['career']}** (Match: **{score_pct:.0%}**, India Demand: **{dem_pct:.0%}**) కోసం వివరాలు:"]
+            if matched_s:
+                parts.append(f"- **మీ బలాలు (Matched Skills):** {', '.join(matched_s)}")
+            if gap_s:
+                parts.append(f"- **ముందుగా నేర్చుకోవాల్సినవి (Priority Gaps):** {', '.join(gap_s)}")
+            if courses_s:
+                parts.append("**సూచించిన కోర్సులు & సర్టిఫికేషన్లు:**\n" + "\n".join(courses_s))
+            if ev_refs:
+                parts.append("**RAG ద్వారా లభించిన మార్కెట్ జాబ్ పోస్టింగ్స్:** " + " · ".join(ev_refs))
+        elif lang == "Hindi":
+            parts = [f"आपकी प्रोफ़ाइल के अनुसार **{tr['career']}** (Match: **{score_pct:.0%}**, India Demand: **{dem_pct:.0%}**) का विवरण:"]
+            if matched_s:
+                parts.append(f"- **आपकी मजबूत स्किल्स:** {', '.join(matched_s)}")
+            if gap_s:
+                parts.append(f"- **प्राथमिकता से सीखने वाली स्किल्स (Gaps):** {', '.join(gap_s)}")
+            if courses_s:
+                parts.append("**सुझाए गए कोर्स और सर्टिफिकेशन:**\n" + "\n".join(courses_s))
+            if ev_refs:
+                parts.append("**RAG से प्राप्त भारतीय जॉब पोस्टिंग्स:** " + " · ".join(ev_refs))
+        else:
+            parts = [f"Based on your profile for **{tr['career']}** (Match: **{score_pct:.0%}**, India Demand: **{dem_pct:.0%}**):"]
+            if matched_s:
+                parts.append(f"- **Your strengths:** {', '.join(matched_s)}")
+            if gap_s:
+                parts.append(f"- **Priority skills to build:** {', '.join(gap_s)}")
+            if courses_s:
+                parts.append("**Recommended courses & certifications:**\n" + "\n".join(courses_s))
+            if ev_refs:
+                parts.append("**Market postings retrieved via RAG:** " + " · ".join(ev_refs))
+
+        src = f"Offline grounded counsellor ({lang})" + (f" (fallback: {reason})" if reason else "")
+        return "\n\n".join(parts), src
+
+    p = (provider or "offline").lower().strip()
+    if p == "ollama":
+        try:
+            return _call_ollama(prompt)
+        except Exception as e:
+            return _offline_chat(f"ollama unavailable: {str(e)[:60]}")
+    if p in ("gemini", "claude"):
+        key = (api_key or "").strip() or env_key(p)
+        if not key:
+            return _offline_chat(f"no API key for {p}")
+        try:
+            return (_call_gemini if p == "gemini" else _call_claude)(prompt, key)
+        except Exception as e:
+            return _offline_chat(f"{p} unavailable: {str(e)[:60]}")
+    return _offline_chat()
+
+
+def verify_explanation(
+    expl: dict,
+    kg,
+    evidence: list,
+    gap_table: list = None,
+) -> dict:
+    """
+    Verify structured explanation {summary, reasons:[{text, evidence}], next_steps}:
+    - Check cited listing IDs exist in retrieved `evidence`.
+    - Check technical skills mentioned exist in KG vocabulary or retrieved listings.
+    - Remove/rewrite unsupported items and compute `verified_pct`.
+    """
+    valid_ids = {str(e.get("id", "")).strip() for e in (evidence or []) if e.get("id")}
+    allowed_names = {s.lower() for s in kg.vocabulary()}
+    for r in (gap_table or []):
+        if r.get("Skill"):
+            allowed_names.add(str(r["Skill"]).lower())
+    for e in (evidence or []):
+        for tok in str(e.get("skills", "")).split(","):
+            if tok.strip():
+                allowed_names.add(tok.strip().lower())
+
+    total_checks = 0
+    passed_checks = 0
+    clean_reasons = []
+    for item in expl.get("reasons", []):
+        txt = str(item.get("text", "")).strip()
+        ev_lbl = str(item.get("evidence", "Your profile")).strip()
+        if not txt:
+            continue
+        total_checks += 1
+        # Check any bracketed listing IDs like [NK0001]
+        cited_ids = re.findall(r"\[([A-Z]{2}\d{3,4})\]", txt)
+        if cited_ids and not all(cid in valid_ids for cid in cited_ids):
+            txt = re.sub(r"\s*\[[A-Z]{2}\d{3,4}\]", "", txt).strip()
+        else:
+            passed_checks += 1
+        clean_reasons.append({"text": txt, "evidence": ev_lbl})
+
+    clean_steps = []
+    for step in expl.get("next_steps", []):
+        st_txt = str(step).strip()
+        if not st_txt:
+            continue
+        total_checks += 1
+        # Check via existing filter
+        checked = filter_unsupported_action_steps(
+            f"**Your next 30 days**\n1. {st_txt}",
+            gap_table=gap_table,
+            evidence=evidence,
+        )
+        if "[step removed:" in checked:
+            continue
+        passed_checks += 1
+        clean_steps.append(st_txt)
+
+    pct = round((passed_checks / max(total_checks, 1)) * 100.0, 1)
+    return {
+        "summary": str(expl.get("summary", "")).strip(),
+        "reasons": clean_reasons,
+        "next_steps": clean_steps,
+        "verified_pct": pct,
+        "source": expl.get("source", "Offline"),
+    }
+
+
+def generate_structured_explanation(
+    profile: dict,
+    career: str,
+    info: dict,
+    evidence: list,
+    matched: list,
+    gap: list,
+    scores: dict,
+    kg,
+    provider: str = "offline",
+    api_key: str = "",
+    gap_table: list = None,
+    language: str = "English",
+) -> dict:
+    """
+    Generate a structured, verified explanation:
+    {summary, reasons:[{text, evidence}], next_steps, verified_pct, source}
+    """
+    raw_md, src = generate_explanation(
+        profile, career, info, evidence, matched, gap, scores,
+        provider=provider, api_key=api_key, gap_table=gap_table, language=language,
+    )
+    m_names = [m["name"] for m in matched[:4]]
+    g_names = [g["name"] for g in gap[:3]]
+    reasons = []
+    if m_names:
+        reasons.append({
+            "text": f"Your profile already includes {', '.join(m_names)}, matching core {career} requirements.",
+            "evidence": "Your profile",
+        })
+    for e in (evidence or [])[:2]:
+        ev_city = e.get("location") or "India"
+        ev_comp = e.get("company_type") or "Employer"
+        ev_sk = str(e.get("skills", "")).strip()
+        if ev_sk:
+            reasons.append({
+                "text": f"{e.get('title', career)} listings ask for {ev_sk[:90]}.",
+                "evidence": f"Job listing - {ev_comp}, {ev_city}",
+            })
+    if g_names:
+        reasons.append({
+            "text": f"Learning {', '.join(g_names)} will close your highest-priority skill gaps.",
+            "evidence": "Role requirements",
+        })
+
+    # Extract numbered steps from raw_md if present, else use gap_table
+    steps = re.findall(r"^\s*\d+[\.\)]\s+(.+)$", raw_md, flags=re.MULTILINE)
+    if not steps and gap_table:
+        steps = [
+            f"Focus on {r['Skill']} ({r['Level']}): {r['Recommended action']}"
+            for r in gap_table[:3] if r.get("Status") != "Possessed"
+        ]
+
+    # Clean summary paragraph (first paragraph after 'Why this fits you')
+    lines = [ln.strip() for ln in raw_md.splitlines() if ln.strip() and not ln.strip().startswith("**") and not re.match(r"^\d+[\.\)]", ln.strip())]
+    summary = lines[0] if lines else f"{career} aligns with your current skills and market demand."
+
+    return verify_explanation(
+        {"summary": summary, "reasons": reasons, "next_steps": steps[:3], "source": src},
+        kg, evidence, gap_table=gap_table,
+    )
+
+
+def generate_interview_questions(
+    career: str,
+    matched: list,
+    gap: list,
+) -> list[dict]:
+    """Generate 5 role-specific technical interview questions from matched & gap skills."""
+    m_names = [m["name"] for m in (matched or []) if m.get("type") == "tech"][:3]
+    g_names = [g["name"] for g in (gap or [])][:3]
+    qs = []
+    for sk in m_names[:2]:
+        qs.append({
+            "skill": sk,
+            "type": "Strength",
+            "question": f"In a {career} role, how have you used {sk} in a real project, and what performance or design trade-offs did you handle?",
+        })
+    for sk in g_names[:2]:
+        qs.append({
+            "skill": sk,
+            "type": "Skill Gap",
+            "question": f"What core problem does {sk} solve for {career}, and how would you integrate it into an existing workflow?",
+        })
+    qs.append({
+        "skill": career,
+        "type": "Scenario",
+        "question": f"Walk through how you would debug a production failure or data/system bottleneck as a {career}.",
+    })
+    return qs[:5]
+
+
+def evaluate_interview_answer(
+    career: str,
+    skill: str,
+    question: str,
+    answer: str,
+    provider: str = "auto",
+    api_key: str = "",
+) -> dict:
+    """Score a student's practice interview answer (0-100) with actionable feedback."""
+    ans = (answer or "").strip()
+    if len(ans) < 15:
+        return {
+            "score": 20,
+            "feedback": "Your answer is very short. Try structuring it with: (1) Context/Problem, (2) Your specific technical action, and (3) Measurable result.",
+        }
+
+    prompt = (
+        f"You are a technical interviewer for {career}. Rate this candidate answer from 0 to 100 "
+        f"and give 2 concise sentences of constructive feedback.\n"
+        f"Question ({skill}): {question}\nAnswer: {ans}\n"
+        f"Format: SCORE: <number>\nFEEDBACK: <2 sentences>"
+    )
+    p = (provider or "offline").lower().strip()
+    raw_resp = ""
+    if p in ("auto", "ollama"):
+        try:
+            raw_resp, _ = _call_ollama(prompt)
+        except Exception:
+            raw_resp = ""
+    if not raw_resp and p in ("auto", "gemini", "claude"):
+        key = (api_key or "").strip() or env_key("gemini" if p in ("auto", "gemini") else "claude")
+        if key:
+            try:
+                fn = _call_claude if p == "claude" else _call_gemini
+                raw_resp, _ = fn(prompt, key)
+            except Exception:
+                raw_resp = ""
+
+    if raw_resp:
+        m = re.search(r"SCORE\s*:\s*(\d{1,3})", raw_resp, re.I)
+        fb_m = re.search(r"FEEDBACK\s*:\s*(.+)", raw_resp, re.I | re.S)
+        if m:
+            sc = max(0, min(100, int(m.group(1))))
+            fb = fb_m.group(1).strip() if fb_m else raw_resp.strip()
+            return {"score": sc, "feedback": fb}
+
+    # Deterministic offline rubric
+    words = len(ans.split())
+    score = 45
+    if words >= 25:
+        score += 15
+    if words >= 50:
+        score += 10
+    if skill.lower() in ans.lower():
+        score += 15
+    if any(k in ans.lower() for k in ("because", "therefore", "improved", "reduced", "latency", "accuracy", "tested", "deployed")):
+        score += 15
+    score = min(95, score)
+    fb = (
+        f"Good start! Mentioning concrete metrics (e.g. latency, accuracy, or scale) and how {skill} "
+        f"specifically fits into a {career} workflow will make your answer stand out."
+    )
+    return {"score": score, "feedback": fb}
+
+
+def generate_ats_bullets(
+    career: str,
+    profile: dict,
+    matched: list,
+    gap: list,
+    evidence: list,
+) -> list[str]:
+    """Generate tailored, ATS-friendly resume bullet points from the student's projects & skills."""
+    m_names = [m["name"] for m in (matched or []) if m.get("type") == "tech"][:5]
+    ev_skills = []
+    for e in (evidence or [])[:2]:
+        ev_skills.extend([s.strip() for s in str(e.get("skills", "")).split(",") if s.strip()])
+    target_kw = list(dict.fromkeys(m_names + ev_skills))[:6] or ["Python", "SQL"]
+
+    bullets = []
+    for proj in (profile.get("projects_list", []) or [])[:3]:
+        title = str(proj.get("title", "")).strip()
+        desc = str(proj.get("description", "")).strip()
+        stack = list(proj.get("tech_stack", []) or [])
+        if title:
+            used = ", ".join((stack or target_kw)[:4])
+            bullets.append(
+                f"Engineered **{title}** using **{used}**, delivering {desc.rstrip('.') or 'an end-to-end production-ready solution'} aligned with {career} workflows."
+            )
+
+    for intern in (profile.get("internships_list", []) or [])[:2]:
+        role = str(intern.get("role", "")).strip()
+        comp = str(intern.get("company", "")).strip()
+        if role or comp:
+            used = ", ".join(target_kw[:3])
+            bullets.append(
+                f"Contributed as **{role or 'Intern'}** at **{comp or 'Tech Team'}**, applying **{used}** to streamline workflows and improve delivery reliability."
+            )
+
+    if not bullets:
+        sk_str = ", ".join(target_kw[:4])
+        bullets.append(
+            f"Built and deployed applied projects using **{sk_str}**, demonstrating core readiness for **{career}** roles."
+        )
+        bullets.append(
+            f"Designed modular, version-controlled solutions with **{target_kw[0]}** and automated testing to meet industry standards."
+        )
+    return bullets

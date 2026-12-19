@@ -253,6 +253,97 @@ def _is_near_duplicate(name: str, accepted: list) -> bool:
 
 
 # ---------------------------------------------------------------------------
+# Phase-2 Helpers: Difficulty Level & Course/Certification Recommendations
+# ---------------------------------------------------------------------------
+
+def _skill_level(name: str, entity_type: str, priority: str, kg: "KnowledgeGraph") -> str:
+    """Classify a skill into Beginner, Intermediate, or Advanced."""
+    entries = getattr(kg, "courses_certs", {}).get(name, [])
+    if entries:
+        levels = [e.get("level", "") for e in entries if e.get("level")]
+        if levels:
+            if "Beginner" in levels:
+                return "Beginner"
+            if "Intermediate" in levels:
+                return "Intermediate"
+            return "Advanced"
+    arch = _tech_archetype(name, kg) if entity_type == "tech" else entity_type
+    if arch in ("language", "database", "skill") and priority == "High":
+        return "Beginner"
+    if arch in ("cloud", "devops", "security") or priority == "Low":
+        return "Advanced"
+    return "Intermediate"
+
+
+def _format_resource_link(ref: str) -> str:
+    """Return an https URL if ref is a real domain/URL, else 'Information unavailable'."""
+    r = str(ref or "").strip()
+    if not r:
+        return "Information unavailable"
+    if r.startswith(("http://", "https://")):
+        return r
+    if "." in r and " " not in r:
+        return f"https://{r}"
+    return "Information unavailable"
+
+
+def _skill_resource_details(name: str, entity_type: str, level: str, kg: "KnowledgeGraph") -> dict:
+    """
+    Build strictly grounded course/certification metadata from kg.courses_certs.
+    Never fabricates providers, durations, prices, or links.
+    """
+    entries = getattr(kg, "courses_certs", {}).get(name, [])
+    courses = []
+    certs = []
+    providers = []
+    links = []
+
+    for e in entries:
+        item = {
+            "title": str(e.get("title", "")).strip() or "Information unavailable",
+            "provider": str(e.get("provider", "")).strip() or "Information unavailable",
+            "level": str(e.get("level", "")).strip() or level,
+            "link": _format_resource_link(e.get("ref", "")),
+        }
+        if item["provider"] != "Information unavailable" and item["provider"] not in providers:
+            providers.append(item["provider"])
+        if item["link"] != "Information unavailable" and item["link"] not in links:
+            links.append(item["link"])
+        if e.get("type") == "certification":
+            certs.append(item)
+        else:
+            courses.append(item)
+
+    return {
+        "courses": courses,
+        "certifications": certs,
+        "provider": ", ".join(providers) if providers else "Information unavailable",
+        "duration": "Information unavailable",
+        "free_or_paid": "Information unavailable",
+        "link": links[0] if links else "Information unavailable",
+    }
+
+
+def _recommended_course_cert(name: str, entity_type: str, level: str, kg: "KnowledgeGraph") -> str:
+    """Return a concrete course/certification from the KG catalog or 'Information unavailable'."""
+    entries = getattr(kg, "courses_certs", {}).get(name, [])
+    if entries:
+        parts = []
+        for e in entries[:2]:
+            tag = "Cert" if e.get("type") == "certification" else "Course"
+            parts.append(f"[{tag}] {e.get('title')} ({e.get('provider')})")
+        return " | ".join(parts)
+
+    courses = getattr(kg, "courses", {}).get(name, [])
+    certs = getattr(kg, "certifications", {}).get(name, [])
+    if courses or certs:
+        items = [f"[Course] {c}" for c in courses[:1]] + [f"[Cert] {c}" for c in certs[:1]]
+        return " | ".join(items)
+
+    return "Information unavailable"
+
+
+# ---------------------------------------------------------------------------
 # skill_gap_table
 # ---------------------------------------------------------------------------
 
@@ -263,6 +354,8 @@ def skill_gap_table(
     *,
     explicit_skills: bool = False,
     n_rows: int = _DEFAULT_ROWS,
+    completed_skills: set | list | None = None,
+    prioritize_high_demand: bool = True,
 ) -> list:
     """
     Build the skill-gap table for one career.
@@ -277,16 +370,19 @@ def skill_gap_table(
                       When False, absence of a skill -> UNKNOWN_STATUS
                       When True,  absence of a skill -> MISSING_STATUS
     n_rows          : max rows returned (default 12)
+    completed_skills: optional set/list of skill names marked completed in Progress Tracker
 
     Returns
     -------
     list of dicts with keys:
-        Skill | Type | Status | Priority | Recommended action
+        Skill | Type | Level | Status | Priority | Course / Certification | Recommended action
     """
     if career not in kg.occ_info:
         return []
 
-    career_prof = kg.career_profile(career)   # entity_key -> weight; trivial already filtered
+    done_set = {str(s).strip().lower() for s in (completed_skills or []) if str(s).strip()}
+    beta_val = 0.5 if prioritize_high_demand else 0.0
+    career_prof = kg.career_profile(career, beta=beta_val)   # entity_key -> weight; trivial already filtered
 
     # ---- Step 1: sort all entities by KG composite weight desc ----------------
     sorted_ents = sorted(career_prof.items(), key=lambda kv: -kv[1])
@@ -305,7 +401,7 @@ def skill_gap_table(
 
     # ---- Step 3: build rows (pre-dedup) --------------------------------------
     status_order = {MISSING_STATUS: 0, UNKNOWN_STATUS: 1,
-                    "Needs improvement": 2, "Possessed": 3}
+                    "Needs improvement": 2, "Completed ✓": 3, "Possessed": 4}
     priority_order = {"High": 0, "Medium": 1, "Low": 2}
 
     raw_rows = []
@@ -313,7 +409,9 @@ def skill_gap_table(
         entity_type, name = kg.split_key(key)
         credit = student_vec.get(key, 0.0)
 
-        if credit >= _PARTIAL_HI:
+        if name.lower() in done_set:
+            status = "Completed ✓"
+        elif credit >= _PARTIAL_HI:
             status = "Possessed"
         elif credit > _PARTIAL_LO:
             status = "Needs improvement"
@@ -323,21 +421,32 @@ def skill_gap_table(
             status = UNKNOWN_STATUS
 
         pri = rank_priority[key]
-        action = _recommended_action(status, name, entity_type, pri, kg)
+        level = _skill_level(name, entity_type, pri, kg)
+        course_cert = _recommended_course_cert(name, entity_type, level, kg)
+        demand_freq = float(kg.demand_weights.get((career, key), 0.0)) if hasattr(kg, "demand_weights") else 0.0
+        action = (
+            f"Completed via progress tracker — apply {name} in your capstone project."
+            if status == "Completed ✓"
+            else _recommended_action(status, name, entity_type, pri, kg)
+        )
 
         raw_rows.append({
             "Skill": name,
             "Type": entity_type,
+            "Level": level,
             "Status": status,
             "Priority": pri,
+            "Course / Certification": course_cert,
             "Recommended action": action,
             "_weight": weight,
+            "_demand": demand_freq,
         })
 
-    # ---- Step 4: sort for display (gap first, then High->Low, then weight) ---
+    # ---- Step 4: sort for display (gap first, High->Low, demand if enabled) ---
     raw_rows.sort(key=lambda r: (
         status_order[r["Status"]],
         priority_order[r["Priority"]],
+        -(r["_demand"] if prioritize_high_demand else 0.0),
         -r["_weight"],
         r["Skill"],
     ))
@@ -351,11 +460,75 @@ def skill_gap_table(
         accepted_names.append(r["Skill"])
         deduped.append(r)
 
-    # ---- Step 6: strip internal key and cap ----------------------------------
+    # ---- Step 6: strip internal keys, keep Completed rows visible, and cap ---
     for r in deduped:
         r.pop("_weight", None)
+        r.pop("_demand", None)
 
-    return deduped[:n_rows]
+    completed_rows = [r for r in deduped if r["Status"] == "Completed ✓"]
+    other_rows = [r for r in deduped if r["Status"] != "Completed ✓"]
+    keep_other = max(0, n_rows - len(completed_rows))
+    return (other_rows[:keep_other] + completed_rows)[:n_rows]
+
+
+def rich_gap_details(
+    career: str,
+    student_vec: dict,
+    kg: "KnowledgeGraph",
+    *,
+    explicit_skills: bool = False,
+    n_rows: int = 18,
+    completed_skills: set | list | None = None,
+    prioritize_high_demand: bool = True,
+) -> dict:
+    """
+    Return Beginner / Intermediate / Advanced grouped gap details with real
+    course/certification metadata and 'Information unavailable' when absent.
+    """
+    rows = skill_gap_table(
+        career,
+        student_vec,
+        kg,
+        explicit_skills=explicit_skills,
+        n_rows=n_rows,
+        completed_skills=completed_skills,
+        prioritize_high_demand=prioritize_high_demand,
+    )
+    grouped = {"Beginner": [], "Intermediate": [], "Advanced": []}
+    for r in rows:
+        if r["Status"] == "Possessed":
+            continue
+        name = r["Skill"]
+        etype = r["Type"]
+        level = r["Level"]
+        res_info = _skill_resource_details(name, etype, level, kg)
+        hot, ind = _tech_flags(career, name, kg) if etype == "tech" else (False, False)
+        demand_freq = float(kg.demand_weights.get((career, f"{etype}:{name}"), 0.0)) if hasattr(kg, "demand_weights") else 0.0
+        why_parts = [f"Core requirement for {career} ({r['Priority']} priority)"]
+        if hot:
+            why_parts.append("flagged Hot Technology in O*NET")
+        if ind:
+            why_parts.append("In-Demand role requirement")
+        if demand_freq > 0:
+            why_parts.append(f"seen in {demand_freq:.0%} of job listings for this role")
+
+        grouped.setdefault(level, []).append({
+            "skill": name,
+            "type": etype,
+            "level": level,
+            "status": r["Status"],
+            "priority": r["Priority"],
+            "why_required": "; ".join(why_parts) + ".",
+            "courses": res_info["courses"],
+            "certifications": res_info["certifications"],
+            "provider": res_info["provider"],
+            "duration": res_info["duration"],
+            "free_or_paid": res_info["free_or_paid"],
+            "link": res_info["link"],
+            "mini_project": r["Recommended action"],
+            "demand_freq": demand_freq,
+        })
+    return {"grouped": grouped, "rows": rows}
 
 
 # ---------------------------------------------------------------------------
@@ -453,10 +626,18 @@ def learning_roadmap(
         portfolio_task str
         milestone     str
     """
-    high   = [r["Skill"] for r in gap_rows if r["Priority"] == "High"   and r["Status"] != "Possessed"]
-    medium = [r["Skill"] for r in gap_rows if r["Priority"] == "Medium" and r["Status"] != "Possessed"]
-    low    = [r["Skill"] for r in gap_rows if r["Priority"] == "Low"    and r["Status"] != "Possessed"]
-    have   = [r["Skill"] for r in gap_rows if r["Status"] == "Possessed"]
+    _DONE_STATUSES = {"Possessed", "Completed ✓"}
+    pending = [r for r in gap_rows if r.get("Status") not in _DONE_STATUSES]
+    high   = [r["Skill"] for r in pending if r["Priority"] == "High"]
+    medium = [r["Skill"] for r in pending if r["Priority"] == "Medium"]
+    low    = [r["Skill"] for r in pending if r["Priority"] == "Low"]
+    have   = [r["Skill"] for r in gap_rows if r.get("Status") in _DONE_STATUSES]
+
+    # Lookup map for course/certification recommendations per skill
+    resource_map = {
+        r["Skill"]: r.get("Course / Certification", "")
+        for r in gap_rows if r.get("Course / Certification")
+    }
 
     phase_skills = [
         (high[:3] or medium[:2] or ["core tools for " + career])[:4],
@@ -486,12 +667,23 @@ def learning_roadmap(
 
         week_end = week_start + pw - 1
         label = f"Weeks {week_start}-{week_end}" if pw > 1 else f"Week {week_start}"
+        phase_resources = [resource_map[sk] for sk in skills_here if sk in resource_map and resource_map[sk] != "Information unavailable"][:3]
+        done_lower = {h.lower() for h in have}
+        completed_here = [sk for sk in skills_here if sk.lower() in done_lower]
+        upcoming_here = [sk for sk in skills_here if sk.lower() not in done_lower]
+        ph_status = "Completed" if (skills_here and not upcoming_here) else ("In Progress" if completed_here else "Upcoming")
 
         phases.append({
             "phase": idx + 1,
             "label": label,
+            "weeks": pw,
+            "estimated_hours": pw * max(hours_per_week, 1),
             "goal": tmpl["goal"],
             "core_skills": skills_here,
+            "completed_skills": completed_here,
+            "upcoming_skills": upcoming_here,
+            "status": ph_status,
+            "resources": phase_resources,
             "project": fmt(tmpl["project"]),
             "practice_tasks": [fmt(t) for t in tmpl["practice"]],
             "portfolio_task": fmt(tmpl["portfolio_task"]),

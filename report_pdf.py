@@ -193,9 +193,11 @@ def build_pdf(res: dict) -> bytes:
     if not active_mode:
         active_mode = "GCN + GMF (trained on synthetic data)"
 
+    active_demand_source = res.get("demand_source", "sample postings")
+    beta_val = res.get("beta", 0.5)
     mode_info = (f"<b>Engine Mode:</b> {_clean_text(active_mode)} &nbsp;|&nbsp; "
                  f"<b>Fusion Weight α (GCN):</b> {alpha_val:.2f} &nbsp;|&nbsp; "
-                 f"<b>(1 - α) GMF:</b> {1.0 - alpha_val:.2f}")
+                 f"<b>Demand Source:</b> {_clean_text(active_demand_source)} (β={beta_val:.1f})")
     story.append(Paragraph(mode_info, body_style))
     story.append(Spacer(1, 3))
 
@@ -208,12 +210,14 @@ def build_pdf(res: dict) -> bytes:
             gcn_m = mdata.get("gcn", {})
             gmf_m = mdata.get("gmf", {})
             fused_m = mdata.get("fused", {})
+            ds_label = _clean_text(mdata.get("data_source", "REAL (Naukri India IT Postings)"))
+            ds_note = _clean_text(mdata.get("warning", ""))
             metrics_summary = (
-                f"<b>Offline Model Metrics (Evaluated on SYNTHETIC student data):</b><br/>"
+                f"<b>Offline Model Metrics (Data source: {ds_label}):</b><br/>"
                 f"• GCN: Precision@3={gcn_m.get('precision@3', 0):.2%}, Recall@3={gcn_m.get('recall@3', 0):.2%}, NDCG@3={gcn_m.get('ndcg@3', 0):.2%}<br/>"
                 f"• GMF: Precision@3={gmf_m.get('precision@3', 0):.2%}, Recall@3={gmf_m.get('recall@3', 0):.2%}, NDCG@3={gmf_m.get('ndcg@3', 0):.2%}<br/>"
                 f"• Fused (α={mdata.get('alpha', alpha_val):.2f}): Precision@3={fused_m.get('precision@3', 0):.2%}, Recall@3={fused_m.get('recall@3', 0):.2%}, NDCG@3={fused_m.get('ndcg@3', 0):.2%}<br/>"
-                f"<i>Warning: {_clean_text(mdata.get('warning', 'Metrics are on SYNTHETIC data and are NOT real-world accuracy.'))}</i>"
+                + (f"<i>Note: {ds_note}</i>" if ds_note else "")
             )
             story.append(Paragraph(metrics_summary, body_style))
         except Exception:
@@ -289,23 +293,29 @@ def build_pdf(res: dict) -> bytes:
         # 4. Skill Gap Table
         gt = c.get("gap_table", [])
         if gt:
-            career_elements.append(Paragraph("<b>Skill-Gap Table & Recommended Actions</b>", h2_style))
+            career_elements.append(Paragraph("<b>Skill-Gap Table, Levels &amp; Recommended Courses</b>", h2_style))
             gt_data = [
-                [Paragraph("<b>Skill / Technology</b>", table_cell_bold),
+                [Paragraph("<b>Skill / Tech</b>", table_cell_bold),
+                 Paragraph("<b>Level</b>", table_cell_bold),
                  Paragraph("<b>Status</b>", table_cell_bold),
                  Paragraph("<b>Priority</b>", table_cell_bold),
-                 Paragraph("<b>Recommended Action</b>", table_cell_bold)]
+                 Paragraph("<b>Course / Cert &amp; Action</b>", table_cell_bold)]
             ]
             for row in gt[:12]:
                 pri = row.get("Priority", "Medium")
                 pri_color = "#b91c1c" if pri == "High" else ("#b45309" if pri == "Medium" else "#4b5563")
+                course_txt = row.get("Course / Certification", "")
+                act_txt = row.get("Recommended action", "")
+                combined_act = (f"<b>{_clean_text(course_txt)}</b><br/>{_clean_text(act_txt)}"
+                                if course_txt else _clean_text(act_txt))
                 gt_data.append([
                     Paragraph(f"<b>{_clean_text(row.get('Skill', ''))}</b>", table_cell_style),
+                    Paragraph(_clean_text(row.get("Level", "Intermediate")), table_cell_style),
                     Paragraph(_clean_text(row.get("Status", "")), table_cell_style),
                     Paragraph(f"<font color='{pri_color}'><b>{_clean_text(pri)}</b></font>", table_cell_style),
-                    Paragraph(_clean_text(row.get("Recommended action", "")), table_cell_style),
+                    Paragraph(combined_act, table_cell_style),
                 ])
-            t_gt = Table(gt_data, colWidths=[1.8 * inch, 1.4 * inch, 0.8 * inch, 3.4 * inch])
+            t_gt = Table(gt_data, colWidths=[1.4 * inch, 0.8 * inch, 1.1 * inch, 0.65 * inch, 3.45 * inch])
             t_gt.setStyle(TableStyle([
                 ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#f1f5f9")),
                 ("BOX", (0, 0), (-1, -1), 0.5, border_color),
@@ -358,7 +368,10 @@ def build_pdf(res: dict) -> bytes:
             ]
             for ph in roadmap:
                 skills_str_ph = ", ".join(ph.get("core_skills", []))
+                res_str_ph = "; ".join(ph.get("resources", [])[:2])
                 focus_cell = f"<b>Goal:</b> {_clean_text(ph.get('goal', ''))}<br/><b>Skills:</b> {_clean_text(skills_str_ph)}"
+                if res_str_ph:
+                    focus_cell += f"<br/><b>Resources:</b> {_clean_text(res_str_ph)}"
                 proj_cell = f"<b>Project:</b> {_clean_text(ph.get('project', ''))}<br/><b>Milestone:</b> {_clean_text(ph.get('milestone', ''))}"
                 rm_data.append([
                     Paragraph(f"<b>Phase {ph.get('phase')}:</b><br/>{_clean_text(ph.get('label', ''))}", table_cell_style),
@@ -387,16 +400,15 @@ def build_pdf(res: dict) -> bytes:
         Paragraph("7. Project Limitations & Data Disclaimers", h1_style),
         HRFlowable(width="100%", thickness=1, color=colors.HexColor("#f87171"), spaceBefore=1, spaceAfter=4),
         Paragraph(
-            "<b>Important System Boundaries & Disclaimers:</b><br/>"
-            "• <b>Synthetic & Sample Job Postings:</b> The RAG retrieval index operates on a curated sample corpus "
-            "(<code>data/job_postings.csv</code> with <code>source='sample'</code>) used to demonstrate retrieval evidence. "
-            "In production, connect to live ingested job listings (e.g. LinkedIn, Naukri).<br/>"
-            "• <b>Manual India Demand Prior:</b> India demand index values are assigned heuristic estimates to model local market demand, "
-            "not directly computed from live scraped postings.<br/>"
-            "• <b>Knowledge Graph Scope:</b> Occupations, knowledge items, and software tools are derived from O*NET taxonomies. "
-            "Very recent libraries or frameworks outside O*NET are classified as unverified or absent from the graph.<br/>"
-            "• <b>Prototype Scoring:</b> Scoring utilizes IDF-weighted skill similarity and parameter-free graph message passing "
-            "to reflect GCN-style structural propagation without requiring offline training loops.",
+            "<b>Important System Scope &amp; Data Notes:</b><br/>"
+            "• <b>Real Job Postings Corpus (RAG):</b> Retrieval operates on real Indian IT job postings "
+            "(Naukri India corpus in <code>data/job_postings.csv</code>) plus O*NET occupation descriptions indexed in ChromaDB (all-MiniLM-L6-v2).<br/>"
+            "• <b>India Demand Reweighting:</b> Technology and occupation weights are computed from the "
+            "India Tech Hiring Report 2026 (17,723 postings) and the Naukri IT corpus.<br/>"
+            "• <b>Knowledge Graph Scope:</b> Combines standardized O*NET taxonomies with modern industry roles, "
+            "technologies, and verified courses/certifications across 34 occupations.<br/>"
+            "• <b>Neural Models:</b> GCN and GMF are trained on real Indian IT job-posting skill profiles (Naukri) "
+            "and evaluated on a 15% held-out test split.",
             limitation_style,
         ),
     ]

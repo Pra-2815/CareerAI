@@ -1,0 +1,13 @@
+query_id,query,career,relevant_doc_ids
+Q01,Java Spring Boot developer REST API microservices Docker,Software Developers,JP001;JP002
+Q02,Full stack web developer React Node.js TypeScript PostgreSQL,Software Developers,JP003;JP012
+Q03,Data scientist machine learning predictive models Python scikit-learn TensorFlow,Data Scientists,JP005;JP006;JP008
+Q04,Data analyst business intelligence SQL Tableau pandas Power BI,Data Scientists,JP007;JP005
+Q05,Information security analyst SOC SIEM Splunk Wireshark incident triage,Information Security Analysts,JP009;JP010;JP011
+Q06,Cloud security engineer AWS Terraform Kubernetes infrastructure as code,Information Security Engineers,JP011;JP024;JP025
+Q07,Frontend developer UI HTML CSS JavaScript React responsive design,Web Developers,JP012;JP003;JP014
+Q08,Database administrator Oracle Database PostgreSQL MySQL backup replication,Database Administrators,JP016;JP017
+Q09,Data engineer ETL ELT pipelines Spark Kafka Airflow Snowflake,Data Warehousing Specialists,JP018;JP006;JP017
+Q10,QA automation engineer Selenium Java TestNG Postman Jira test suites,Software Quality Assurance Analysts and Testers,JP027;JP028
+Q11,Hardware embedded engineer C C++ firmware microcontrollers MATLAB,Computer Hardware Engineers,JP029;JP030
+Q12,DevOps engineer Docker Kubernetes Jenkins CI/CD pipeline automation,Computer Systems Engineers/Architects,JP024;JP002;JP025
